@@ -31,6 +31,7 @@ X = [
  ("debora","Debora Salvi","Debora","deborista",True),
  ("pedro","Pedro Menezes","Pedro",None,False),
  ("akeem","Akeem","Akeem",None,False),  # sem foto e sem @ ainda
- ("rafaelalba","Rafael Alba","Rafael","rafa.alba",False),  # sócio da Chosen; foto do print dele  # "PH Menezes"; foto mandada por ele  # foto: print do Instagram mandado por ele
+ ("rafaelalba","Rafael Alba","Rafael","rafa.alba",False),  # sócio da Chosen; foto do print dele
+ ("joana","Joana Luna","Joana",None,True),  # imprensa, Jornal do Comércio (rótulo trocado no HTML)  # "PH Menezes"; foto mandada por ele  # foto: print do Instagram mandado por ele
 ]
 # R. Dalla = Rafael Dalla (planilha DE RUA_Lançamento 99 no Drive)
