@@ -28,12 +28,11 @@ def page(nome, primeiro, handle, foto, fem=True):
     P = []
     # 1 capa
     P.append(f'''<section class="pg pgcx" id="p1">
- <div class="ph cxph"><img src="../img/rua.jpg" alt=""></div>
+ <div class="ph cxph"><img src="../img/rua.jpg" alt=""><div class="cxn"><span>Para</span><b class="sf">{e(nome)}</b></div></div>
  <div class="cx1"><span>Guia do convidado</span>
   <h1 class="sf">Dez anos<br>de Chosen</h1>
   <p class="cxt sf">Dez anos cabem em doze horas.</p>
   <p class="cxd">Sábado, 12 de dezembro, 17h</p></div>
- <p class="cxf sf">Para {e(nome)}</p>
 </section>''')
     # 2 boas-vindas · um bilhete: quem recebe (foto) → saudação → a noite e o guia → quem assina
     P.append(f'''<section class="pg pgme" id="p2">{head(2)}
@@ -151,7 +150,7 @@ def page(nome, primeiro, handle, foto, fem=True):
     # 11 fechamento · como o relatório do Hilton
     P.append(f'''<section class="pg pgfim" id="p11">
  <div class="wm20"><img src="../img/xarao.png" alt="xarão"><p>Comunicação e Relações Públicas</p></div>
- <div class="fim2"><span class="fl">Assessoria de imprensa do evento</span>
+ <div class="fim2">
   <div class="fg"><div><b class="sf">Xarão</b><i>Direção</i><a href="mailto:xarao@xarao.com.br">xarao@xarao.com.br</a><a href="{WA_X}" target="_blank" rel="noopener">+55 21 97521-1952</a></div><div><b class="sf">Rogério Potter</b><i>Atendimento e RP</i><a href="mailto:rogeriopotter.rp@gmail.com">rogeriopotter.rp@gmail.com</a><a href="{WA_P}" target="_blank" rel="noopener">+55 51 99438-4419</a></div></div>
  </div>
 </section>''')
@@ -773,6 +772,24 @@ html.st .pw.on .cx1>*:nth-child(4){animation-delay:.85s}
 html.st .pw.on .cxf{animation-delay:1.05s}
 @keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){html.st .pw.on,html.st .pw.on *{animation:none!important}.bars .pr,.bars .face{transition:none}}
+/* 16h25 · nome do convidado grande na capa; página 2 alinhada à esquerda; ficha final equilibrada */
+.cxph{position:relative}
+.cxph:after{content:"";position:absolute;left:0;right:0;bottom:0;height:46%;background:linear-gradient(to top,rgba(0,0,0,.62),rgba(0,0,0,0))}
+.cxn{position:absolute;left:26px;right:26px;bottom:22px;z-index:1;color:#fff}
+.cxn span{display:block;font:400 12px/1 Hk;letter-spacing:.01em;opacity:.9}
+.cxn b{display:block;font-size:40px;line-height:1.02;font-weight:300;letter-spacing:-.025em;margin-top:8px}
+.cx1{padding-top:26px}
+html.st .pw.on .cxn{animation:up 1s cubic-bezier(.2,.7,.2,1) .25s both}
+.pgme .in{text-align:left}
+.me9 img{width:112px;height:112px;margin:0}
+.me9 i{margin-top:14px}
+.pgme .h2b{font-size:50px!important;line-height:.98!important;margin:16px 0 0 -3px!important}
+.pgme .ld{font-size:18px;line-height:1.38;margin:18px 0 0;max-width:340px}
+.pgme .bd{font-size:14px;line-height:1.6;margin:12px 0 0;max-width:340px}
+.fim2{left:50%!important;right:auto!important;width:300px;transform:translateX(-50%);text-align:left!important}
+.fim2 .fg{grid-template-columns:150px 150px!important;gap:0!important;margin-top:0!important}
+.fim2 .fg b{font-size:17px!important}
+.fim2 .fg a{font-size:10.5px!important}
 '''
 
 JS = '''<div class="bars"></div><div class="hint">Toque para passar →</div><div class="nxt">Próxima →</div><script>
