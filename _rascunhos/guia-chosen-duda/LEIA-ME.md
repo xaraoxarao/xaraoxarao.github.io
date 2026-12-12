@@ -38,3 +38,4 @@ Rascunho de trabalho (branch `rascunho-guia-chosen-duda`, NÃO publicado). Estad
 - 16h: revisão de português e detalhes (página 7 intocada): página 3 sem o terceiro "seu"; páginas 9 e 10 com quebras de linha equilibradas (sem palavra sozinha, "as 5h" junto). Sócios da página 8 conferidos no Jornal do Comércio (2022).
 - 15h40: página 2 com texto novo. Ele proibiu "tudo pronto para você postar" (nunca usar). Nada de convite a postar na boas-vindas.
 - 15h45: botão da Sympla leva ao login e direto para Meus ingressos (nunca à página de compra do evento).
+- 15h50: PDF — Copiar abre o guia online na página 9 e cada @ abre o perfil no Instagram (no PDF não existe copiar). Release abre em modo leitura (/preview), sem pedir login.

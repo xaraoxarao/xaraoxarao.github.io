@@ -7,7 +7,7 @@ e = html.escape
 UBER = "https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff%5Blatitude%5D=-30.0012091&dropoff%5Blongitude%5D=-51.2047701&dropoff%5Bnickname%5D=Ferro%20Velho%20do%204%C2%BA%20Distrito&dropoff%5Bformatted_address%5D=Rua%20Doutor%20Jo%C3%A3o%20In%C3%A1cio%2C%20145%2C%20Navegantes%2C%20Porto%20Alegre"
 MAPA = "https://www.google.com/maps/search/?api=1&query=Rua%20Doutor%20Jo%C3%A3o%20In%C3%A1cio%2C%20145%2C%20Navegantes%2C%20Porto%20Alegre&query_place_id=ChIJgfajkEx5GZURRbIge6eDmfc"
 SYMPLA = "https://www.sympla.com.br/auth/v2?returnUrl=https%3A%2F%2Fwww.sympla.com.br%2Fmeus-ingressos"
-RELEASE = "https://docs.google.com/document/d/1N7zCxXmxeHTzuttr0uxHkDdSJr3KG9tp9QDFzV5vtVE/edit"
+RELEASE = "https://docs.google.com/document/d/1N7zCxXmxeHTzuttr0uxHkDdSJr3KG9tp9QDFzV5vtVE/preview"
 FOTOS = "https://drive.google.com/drive/folders/1WXP6sgJRAuJbeDXzhmu59LsnMXbqSyvt"
 WA_P = "https://wa.me/5551994384419"
 WA_X = "https://wa.me/5521975211952"
@@ -717,11 +717,14 @@ html.st .cvb5{bottom:54px}
 .pgfim .la19>div{text-align:center;margin-top:18px}
 /* 12/12 16h · revisão fina: quebras de linha equilibradas, sem palavra sozinha */
 .lgr p,.im p{text-wrap:balance}
+/* PDF: Copiar abre o guia online; @ abre o perfil */
+.lgr a.bt{margin:0!important;display:inline-flex;align-items:center;align-self:center;justify-self:end;background:var(--ink);color:#fff;border-radius:30px;padding:7px 12px 6px;font:500 10.5px/1 Hk;text-decoration:none}
+a.tp{margin:0!important;display:inline-flex;align-items:center;text-decoration:none;vertical-align:top}
 '''
 
 JS = '''<div class="bars"></div><div class="hint">Toque para passar →</div><div class="nxt">Próxima →</div><script>
 (function(){
- var pdf=/[?&]pdf/.test(location.search);if(pdf){document.body.classList.add('pdf');return}
+ var pdf=/[?&]pdf/.test(location.search);if(pdf){document.body.classList.add('pdf');var G=document.body.dataset.g||'';[].forEach.call(document.querySelectorAll('.lgr button'),function(b){var a=document.createElement('a');a.href=G+'#9';a.className='bt';a.textContent='Copiar';b.parentNode.replaceChild(a,b)});[].forEach.call(document.querySelectorAll('.tb9 .tp'),function(b){var a=document.createElement('a');a.href='https://instagram.com/'+b.dataset.t.slice(1);a.className='tp';a.textContent=b.textContent;b.parentNode.replaceChild(a,b)});[].forEach.call(document.querySelectorAll('.cx>span'),function(x){if(/^Legendas/.test(x.textContent))x.textContent='Legendas · toque em Copiar para abrir o guia online';if(/^Perfis/.test(x.textContent))x.textContent='Perfis · toque no @ para abrir o perfil'});return}
  var H=document.documentElement;H.classList.add('st');
  var P=[].slice.call(document.querySelectorAll('.pw')),n=P.length,i=0;
  var B=document.querySelector('.bars');for(var k=0;k<n;k++){B.appendChild(document.createElement('i'))}
@@ -747,7 +750,7 @@ def build(nome, primeiro, handle, foto, out, fem=True):
 <meta property="og:title" content="{e(primeiro)}, hoje é dia de festa"><meta property="og:description" content="Seu guia dos dez anos da Chosen.">
 <meta property="og:image" content="https://xarao.com.br/chosen10anos/img/rua.jpg">
 <link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<style>{CSS}</style></head><body>{pages}{JS}</body></html>'''
+<style>{CSS}</style></head><body data-g="https://xarao.com.br/chosen10anos/{os.path.basename(os.path.dirname(os.path.abspath(out)))}/">{pages}{JS}</body></html>'''
     os.makedirs(os.path.dirname(out), exist_ok=True)
     open(out, 'w', encoding='utf-8').write(doc)
 

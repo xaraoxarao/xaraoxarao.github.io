@@ -559,7 +559,10 @@ html.st .cvb5{bottom:54px}
 .pgfim .la19>div{text-align:center;margin-top:18px}
 /* 12/12 16h · revisão fina: quebras de linha equilibradas, sem palavra sozinha */
 .lgr p,.im p{text-wrap:balance}
-</style></head><body><div class="pw"><section class="pg" id="p1">
+/* PDF: Copiar abre o guia online; @ abre o perfil */
+.lgr a.bt{margin:0!important;display:inline-flex;align-items:center;align-self:center;justify-self:end;background:var(--ink);color:#fff;border-radius:30px;padding:7px 12px 6px;font:500 10.5px/1 Hk;text-decoration:none}
+a.tp{margin:0!important;display:inline-flex;align-items:center;text-decoration:none;vertical-align:top}
+</style></head><body data-g="https://xarao.com.br/chosen10anos/rafaela/"><div class="pw"><section class="pg" id="p1">
  <div class="tp12"><span>Para</span><b class="sf">Rafaela Dahlem</b></div>
  <div class="ph" style="height:336px"><img src="../img/bandeira.jpg" alt="" style="object-position:50% 40%"></div>
  <div class="cv5"><span class="lb a">Guia do convidado</span>
@@ -651,7 +654,7 @@ html.st .cvb5{bottom:54px}
   <h2 class="sf h2c">Material<br>de imprensa.</h2>
   <p class="ld5" style="margin-top:10px">Release, fotos com créditos e, depois, acesso à cobertura completa.</p>
   <div class="ims">
-   <div class="im"><div><b class="sf">Release</b><p>O texto oficial dos dez anos da Chosen.</p></div><a href="https://docs.google.com/document/d/1N7zCxXmxeHTzuttr0uxHkDdSJr3KG9tp9QDFzV5vtVE/edit" target="_blank" rel="noopener">Abrir</a></div>
+   <div class="im"><div><b class="sf">Release</b><p>O texto oficial dos dez anos da Chosen.</p></div><a href="https://docs.google.com/document/d/1N7zCxXmxeHTzuttr0uxHkDdSJr3KG9tp9QDFzV5vtVE/preview" target="_blank" rel="noopener">Abrir</a></div>
    <div class="im"><div><b class="sf">Fotos de divulgação</b><p>Sandra Sá, Di Melo e o espaço da festa.</p></div><a href="https://drive.google.com/drive/folders/1WXP6sgJRAuJbeDXzhmu59LsnMXbqSyvt" target="_blank" rel="noopener">Abrir</a></div>
    <div class="im"><div><b class="sf">Fotos da festa</b><p>A cobertura de hoje, publicada depois da festa.</p></div><a href="https://drive.google.com/drive/folders/1gmf0WJdjNxzY4SwIqPGTPPkRFfzebhLQ" target="_blank" rel="noopener">Abrir</a></div>
   </div>
@@ -663,7 +666,7 @@ html.st .cvb5{bottom:54px}
  </div>
 </section></div><div class="bars"></div><div class="hint">Toque para passar →</div><div class="nxt">Próxima →</div><script>
 (function(){
- var pdf=/[?&]pdf/.test(location.search);if(pdf){document.body.classList.add('pdf');return}
+ var pdf=/[?&]pdf/.test(location.search);if(pdf){document.body.classList.add('pdf');var G=document.body.dataset.g||'';[].forEach.call(document.querySelectorAll('.lgr button'),function(b){var a=document.createElement('a');a.href=G+'#9';a.className='bt';a.textContent='Copiar';b.parentNode.replaceChild(a,b)});[].forEach.call(document.querySelectorAll('.tb9 .tp'),function(b){var a=document.createElement('a');a.href='https://instagram.com/'+b.dataset.t.slice(1);a.className='tp';a.textContent=b.textContent;b.parentNode.replaceChild(a,b)});[].forEach.call(document.querySelectorAll('.cx>span'),function(x){if(/^Legendas/.test(x.textContent))x.textContent='Legendas · toque em Copiar para abrir o guia online';if(/^Perfis/.test(x.textContent))x.textContent='Perfis · toque no @ para abrir o perfil'});return}
  var H=document.documentElement;H.classList.add('st');
  var P=[].slice.call(document.querySelectorAll('.pw')),n=P.length,i=0;
  var B=document.querySelector('.bars');for(var k=0;k<n;k++){B.appendChild(document.createElement('i'))}
