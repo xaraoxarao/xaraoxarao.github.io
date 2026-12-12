@@ -42,3 +42,4 @@ Rascunho de trabalho (branch `rascunho-guia-chosen-duda`, NÃO publicado). Estad
 - 15h52: no PDF não há botão Copiar (não funciona em PDF); legendas com "segure o dedo no texto para copiar"; @ abrem o perfil. O guia que vai ao convidado é o link do site (as mesmas páginas); o PDF é a mesma peça, reserva sem internet.
 - 15h55: decidido enviar PDF (não o site). 21 PDFs na pasta do Drive "Guias em PDF - 21 convidados": https://drive.google.com/drive/folders/1WR5bfhdc-vdI9-uw6vUTBvs-wJtARwUD — nada publicado no xarao.com.br.
 - 15h58: rodapé todo escrito, como nos relatórios: "XARÃO — Comunicação e Relações Públicas" num peso e num tom só (sem o XARÃO em destaque). PDFs do Drive ainda sem esta correção.
+- 16h: assinatura da página 2 menor (16px). Capa: mostrei 4 fotos (1 bandeira atual, 2 rua com a faixa e gente, 3 pista com DJ, 4 bar com a bandeira); recomendei a 2. Pastas cv-* são só prévias.
