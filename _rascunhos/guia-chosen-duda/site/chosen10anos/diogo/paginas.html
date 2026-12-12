@@ -563,7 +563,7 @@ html.st .cvb5{bottom:54px}
 .lgr a.bt{margin:0!important;display:inline-flex;align-items:center;align-self:center;justify-self:end;background:var(--ink);color:#fff;border-radius:30px;padding:7px 12px 6px;font:500 10.5px/1 Hk;text-decoration:none}
 a.tp{margin:0!important;display:inline-flex;align-items:center;text-decoration:none;vertical-align:top}
 /* 12/12 16h · fechamento: ficha da assessoria no pé, como expediente de revista */
-.fim2{position:absolute;left:26px;right:26px;bottom:30px;border-top:1px solid #E6E3DD;padding-top:16px}
+.fim2{position:absolute;left:26px;right:26px;bottom:44px;text-align:center}
 .fl{display:block;font:400 10.5px/1 Hk;color:#77736B}
 .fg{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
 .fg b{display:block;font-size:19px;line-height:1.15;font-weight:400;color:var(--ink);letter-spacing:-.01em}
@@ -582,16 +582,48 @@ html.st .nxt{right:max(0px, calc(50vw - 202.5px * var(--s)))}
 .cxt{font-style:italic;font-size:15px;color:var(--tx);margin-top:12px}
 .cxd{font:400 11.5px/1 Hk;color:#4A4843;margin-top:14px}
 .cxf{position:absolute;left:0;right:0;bottom:28px;text-align:center;font-size:16px;line-height:1;color:var(--ink)}
-</style></head><body data-g="https://xarao.com.br/chosen10anos/diogo/"><div class="pw"><section class="pg pgcx" id="p1">
+/* 12/12 16h20 · capa da pessoa, carinha andando, abertura com movimento, assinatura sem fios */
+.pgme .in{text-align:center}
+.me9 img{width:132px;height:132px;border-radius:50%;object-fit:cover;object-position:50% 35%;display:block;margin:0 auto}
+.me9 i{display:block;font:400 11.5px/1 Hk;font-style:normal;color:var(--tx);margin-top:16px}
+.me9 em{display:block;font:400 11.5px/1 Hk;font-style:normal;color:#77736B;margin-top:6px}
+.pgme .h2b{font-size:44px!important;line-height:1!important;letter-spacing:-.03em!important;margin:18px 0 0!important}
+.pgme .ld{font-size:16.5px;line-height:1.4;margin:16px auto 0;max-width:330px}
+.pgme .bd{font-size:13.5px;line-height:1.6;margin:12px auto 0;max-width:340px}
+.pgme .sg22{margin-top:18px}
+.fim2 .fl{text-align:center}
+.fim2 .fg{grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.wm20{top:236px}
+/* carinha que anda */
+html.st .bars{display:block!important;height:26px;top:calc(9px + env(safe-area-inset-top));transition:opacity .4s}
+html.st .bars.off{opacity:0}
+.bars .tr,.bars .pr{position:absolute;left:0;top:12px;height:1px;background:rgba(0,0,0,.12);right:0}
+.bars .pr{right:auto;width:calc(var(--p,0)*100%);background:var(--ink);transition:width .55s cubic-bezier(.2,.7,.2,1)}
+.bars .face{position:absolute;top:0;left:calc(var(--p,0)*(100% - 25px));width:25px;height:25px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #fff;transition:left .55s cubic-bezier(.2,.7,.2,1)}
+html.st .pw{top:calc(50% + 15px)}
+/* movimento: cada página entra suave; a capa respira */
+html.st .pw.on{animation:pgin .45s ease both}
+@keyframes pgin{from{opacity:0}to{opacity:1}}
+html.st .pw.on .cxph img{animation:kb 7s ease-out both}
+@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
+html.st .pw.on .cx1>*,html.st .pw.on .cxf{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+html.st .pw.on .cx1>*:nth-child(1){animation-delay:.35s}
+html.st .pw.on .cx1>*:nth-child(2){animation-delay:.5s}
+html.st .pw.on .cx1>*:nth-child(3){animation-delay:.7s}
+html.st .pw.on .cx1>*:nth-child(4){animation-delay:.85s}
+html.st .pw.on .cxf{animation-delay:1.05s}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){html.st .pw.on,html.st .pw.on *{animation:none!important}.bars .pr,.bars .face{transition:none}}
+</style></head><body data-g="https://xarao.com.br/chosen10anos/diogo/" data-f="../convidados/vouavaliando.jpg"><div class="pw"><section class="pg pgcx" id="p1">
  <div class="ph cxph"><img src="../img/rua.jpg" alt=""></div>
  <div class="cx1"><span>Guia do convidado</span>
   <h1 class="sf">Dez anos<br>de Chosen</h1>
   <p class="cxt sf">Dez anos cabem em doze horas.</p>
   <p class="cxd">Sábado, 12 de dezembro, 17h</p></div>
  <p class="cxf sf">Para Diogo Poetsch</p>
-</section></div><div class="pw"><section class="pg" id="p2"><div class="hd2"><span>Dez anos de Chosen · Guia do convidado</span><span>Boas-vindas</span></div>
- <div class="in" style="padding-top:48px">
-  <div class="me8"><img src="../convidados/vouavaliando.jpg" alt="Diogo Poetsch"><span><i>Convidado da noite</i><em>Diogo Poetsch · @vouavaliando</em></span></div>
+</section></div><div class="pw"><section class="pg pgme" id="p2"><div class="hd2"><span>Dez anos de Chosen · Guia do convidado</span><span>Boas-vindas</span></div>
+ <div class="in" style="padding-top:30px">
+  <div class="me9"><img src="../convidados/vouavaliando.jpg" alt="Diogo Poetsch"><i>Convidado da noite</i><em>@vouavaliando</em></div>
   <h2 class="sf h2b">Diogo, seja<br>bem-vindo!</h2>
   <p class="ld">Hoje a Chosen faz dez anos, e a festa é na rua: Sandra Sá, Di Melo e pistinha até as&nbsp;5h.</p>
   <p class="bd">Obrigado por aceitar o nosso convite. Este guia foi feito para a sua noite começar sem nenhuma preocupação: o caminho até o Ferro Velho, quem sobe ao palco e a que horas, as histórias por trás das músicas e quem procurar se precisar de algo. Boa festa.</p>
@@ -690,10 +722,10 @@ html.st .nxt{right:max(0px, calc(50vw - 202.5px * var(--s)))}
  var pdf=/[?&]pdf/.test(location.search);if(pdf){document.body.classList.add('pdf');var G=document.body.dataset.g||'';[].forEach.call(document.querySelectorAll('.lgr button'),function(b){b.parentNode.removeChild(b)});[].forEach.call(document.querySelectorAll('.tb9 .tp'),function(b){var a=document.createElement('a');a.href='https://instagram.com/'+b.dataset.t.slice(1);a.className='tp';a.textContent=b.textContent;b.parentNode.replaceChild(a,b)});[].forEach.call(document.querySelectorAll('.cx>span'),function(x){if(/^Legendas/.test(x.textContent))x.textContent='Legendas · segure o dedo no texto para copiar';if(/^Perfis/.test(x.textContent))x.textContent='Perfis · toque no @ para abrir o perfil'});return}
  var H=document.documentElement;H.classList.add('st');
  var P=[].slice.call(document.querySelectorAll('.pw')),n=P.length,i=0;
- var B=document.querySelector('.bars');for(var k=0;k<n;k++){B.appendChild(document.createElement('i'))}
+ var B=document.querySelector('.bars');var F=document.body.dataset.f;B.innerHTML='<b class="tr"></b><b class="pr"></b>'+(F?'<img class="face" alt="" src="'+F+'">':'');
  var hint=document.querySelector('.hint'),nx=document.querySelector('.nxt');
- function fit(){var w=window.innerWidth,h=window.innerHeight;var m=w>h?56:0;var s=Math.min(w/405,(h-m)/720);H.style.setProperty('--s',s)}
- function show(j){i=Math.max(0,Math.min(n-1,j));P.forEach(function(p,k){p.classList.toggle('on',k===i)});[].forEach.call(B.children,function(b,k){b.classList.toggle('d',k<=i)});nx.style.display=(i===0)?'':'none';nx.textContent=i===0?'Toque para abrir →':'Próxima →';try{history.replaceState(null,'','#'+(i+1))}catch(e){}}
+ function fit(){var w=window.innerWidth,h=window.innerHeight;var m=w>h?64:46;var s=Math.min(w/405,(h-m)/720);H.style.setProperty('--s',s)}
+ function show(j){i=Math.max(0,Math.min(n-1,j));P.forEach(function(p,k){p.classList.toggle('on',k===i)});B.style.setProperty('--p',n>1?i/(n-1):0);B.classList.toggle('off',i===0);nx.style.display=(i===0)?'':'none';nx.textContent=i===0?'Toque para abrir →':'Próxima →';try{history.replaceState(null,'','#'+(i+1))}catch(e){}}
  fit();window.addEventListener('resize',fit);
  var m=parseInt((location.hash||'').slice(1),10);show(m>0?m-1:0);
  document.addEventListener('click',function(ev){var cb=ev.target.closest('.cpr button,.cxb button,.hb,.mkb,.tp,.lgr button');if(cb){try{navigator.clipboard.writeText(cb.dataset.t)}catch(e){}if(!cb.classList.contains('hb')&&!cb.classList.contains('tp'))cb.textContent='Copiado';cb.classList.add('ok');return}if(ev.target.closest('a,button'))return;var x=ev.clientX/window.innerWidth;show(x<0.3?i-1:i+1)});
