@@ -3,7 +3,7 @@
 <title>Guia da noite · Dez anos de Chosen · Duda</title>
 <meta name="robots" content="noindex"><meta name="theme-color" content="#ffffff">
 <meta property="og:title" content="Duda, hoje a Chosen faz dez anos"><meta property="og:description" content="Seu guia da noite: o que não esquecer, quem toca e com quem falar.">
-<meta property="og:image" content="https://xarao.com.br/chosen10anos/img/abertura.jpg">
+<meta property="og:image" content="https://xarao.com.br/chosen10anos/stories/duda.jpg">
 <link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
 @font-face{font-family:News;src:url(../fonts/newsreader.ttf);font-display:swap}
@@ -27,19 +27,24 @@ section.s{padding:64px 0 8px}
 /* abertura */
 .hero{position:relative;height:100svh;min-height:600px;max-height:960px;color:#fff;overflow:hidden;background:#111}
 .hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 45%}
-.hero .sh{position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.5),transparent 24%,transparent 42%,rgba(0,0,0,.85) 76%)}
+.hero .sh{position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.42),transparent 22%)}
 .hero .top{position:absolute;left:0;right:0;top:32px;text-align:center}
 .hero .top img{width:148px;margin:0 auto}
 .hero .top span{display:block;margin-top:12px;font:500 10px/1 Hk;letter-spacing:.34em;text-transform:uppercase;opacity:.9}
-.hero .bt{position:absolute;left:0;right:0;bottom:40px}
-.hero .me{display:flex;align-items:center;gap:10px;font:600 10.5px/1 Hk;letter-spacing:.16em;text-transform:uppercase}
-.hero .me img{width:40px;height:40px;border-radius:50%;object-fit:cover;border:1.5px solid #fff}
-.hero h1{font-size:48px;line-height:1;margin-top:16px}
-.hero .sub{font-size:16px;line-height:1.5;margin-top:14px;color:rgba(255,255,255,.9);max-width:30ch}
-.hero .down{display:inline-block;margin-top:22px;font:600 10.5px/1 Hk;letter-spacing:.2em;text-transform:uppercase;border-bottom:1px solid rgba(255,255,255,.6);padding-bottom:7px}
+.hero .bt{position:absolute;left:0;right:0;bottom:22px}
+.cardo{background:#EEEBE4;color:var(--ink);padding:24px 22px 22px;max-width:460px}
+.cardo .id{display:grid;grid-template-columns:78px 1fr;gap:16px;align-items:end}
+.cardo .id img{width:78px;height:98px;object-fit:cover;transform:rotate(-3deg);border:4px solid #fff}
+.cardo .id .k{font-size:10px}
+.cardo .id b{display:block;font:300 25px/1.08 News;letter-spacing:-.01em;margin-top:6px}
+.cardo .id small{display:block;font:500 12.5px/1.4 Hk;color:var(--soft);margin-top:6px}
+.hero h1{font-size:36px;line-height:1.04;margin-top:20px;padding-top:18px;border-top:1px solid #D8D3C8}
+.hero .sub{font-size:15px;line-height:1.5;margin-top:10px;color:#4A4843}
+.hero .down{display:inline-block;margin-top:16px;font:600 10.5px/1 Hk;letter-spacing:.2em;text-transform:uppercase;border-bottom:1px solid var(--ink);padding-bottom:6px}
 /* barra fixa */
 .bar{position:fixed;left:0;right:0;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:saturate(1.4) blur(8px);-webkit-backdrop-filter:saturate(1.4) blur(8px);transform:translateY(-100%);transition:transform .3s}
 .bar.on{transform:none}
+.bar:not(.on) .face{opacity:0}
 .bar .row{max-width:var(--col);margin:0 auto;padding:12px 24px 0;display:flex;justify-content:space-between;align-items:center}
 .bar .row img{height:17px}
 .bar .row span{font:600 9.5px/1 Hk;letter-spacing:.22em;text-transform:uppercase;color:var(--soft)}
@@ -52,11 +57,8 @@ section.s{padding:64px 0 8px}
 .prog .face{position:absolute;top:-15px;left:0;width:30px;height:30px;margin-left:-15px;border-radius:50%;overflow:hidden;border:2px solid #fff;box-shadow:0 1px 6px rgba(0,0,0,.18);transition:transform .2s}
 .prog .face img{width:100%;height:100%;object-fit:cover}
 /* passe */
-.tk{margin-top:26px;border:1px solid var(--line);border-radius:16px;background:var(--paper);overflow:hidden}
-.tk .r{padding:22px}
-.tk .perf{border-top:1.5px dashed #D6D1C6;margin:0 22px;position:relative}
-.tk .perf:before,.tk .perf:after{content:"";position:absolute;top:-11px;width:22px;height:22px;border-radius:50%;background:#fff;border:1px solid var(--line)}
-.tk .perf:before{left:-34px}.tk .perf:after{right:-34px}
+.tk{margin-top:28px;border-top:1px solid var(--ink)}
+.tk .r{padding:22px 0;border-bottom:1px solid var(--line)}
 .rm{display:grid;grid-template-columns:68px 1fr;gap:4px;align-items:baseline}
 .rm+.rm{margin-top:18px}
 .rm b{font:300 38px/1 News;letter-spacing:-.03em}
@@ -64,8 +66,8 @@ section.s{padding:64px 0 8px}
 .rm p{font-size:15px;line-height:1.5;color:#4A4843;margin-top:4px}
 .hrs{display:grid;grid-template-columns:1fr 1fr}
 .hrs b{display:block;font:300 52px/1 News;letter-spacing:-.03em;margin-top:6px}
-.go{display:flex;justify-content:space-between;align-items:center;width:100%;height:54px;padding:0 20px;border-radius:12px;background:var(--ink);color:#fff;font:500 15px/1 Hk;margin-top:10px}
-.go.l{background:#fff;color:var(--ink);border:1px solid #D6D1C6}
+.go{display:flex;justify-content:space-between;align-items:center;width:100%;height:52px;padding:0 18px;background:var(--ink);color:#fff;font:500 15px/1 Hk;margin-top:10px}
+.go.l{background:#fff;color:var(--ink);border:1px solid var(--ink)}
 .go2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .go2 .go{margin-top:10px}
 /* atrações */
@@ -76,7 +78,8 @@ section.s{padding:64px 0 8px}
 .ac .im.trio img{aspect-ratio:3/5}
 .ac .hr{display:flex;align-items:baseline;gap:12px;margin-top:16px}
 .ac .hr b{font:italic 300 26px/1 News}
-.ac .hr .now{display:none;font:600 10px/1 Hk;letter-spacing:.18em;text-transform:uppercase;color:#fff;background:var(--acc);padding:6px 9px;border-radius:20px}
+.ac .hr .now{display:none;font:600 10.5px/1 Hk;letter-spacing:.18em;text-transform:uppercase;color:var(--acc)}
+.ac .hr .now:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--acc);margin-right:7px;vertical-align:1px}
 .ac.on .hr .now{display:inline-block}
 .ac h3{font:400 30px/1.05 News;letter-spacing:-.015em;margin-top:6px}
 .ac p{font-size:16px;color:#4A4843;margin-top:8px}
@@ -90,12 +93,20 @@ section.s{padding:64px 0 8px}
 .cu .k{color:var(--acc)}
 .cu p{font:300 22px/1.38 News;margin-top:8px}
 /* copiar */
-.box{margin-top:16px;padding:20px;border-radius:14px;background:var(--paper)}
+.box{padding:20px 0 22px;border-top:1px solid var(--line)}
+.box:last-child{border-bottom:1px solid var(--line)}
 .box .k{display:block}
 .box p{font:300 20px/1.4 News;margin-top:8px}
 .box .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.cpb{font:500 13px/1 Hk;background:#fff;border:1px solid #D6D1C6;border-radius:30px;padding:11px 16px;color:var(--ink);cursor:pointer}
-.cpb.ok{background:var(--ink);color:#fff;border-color:var(--ink)}
+.box .acts{gap:22px}
+.cpb{font:600 11px/1 Hk;letter-spacing:.16em;text-transform:uppercase;background:none;border:0;border-bottom:1px solid var(--ink);padding:10px 0 5px;color:var(--ink);cursor:pointer;-webkit-appearance:none}
+.cpb.ok{color:var(--acc);border-color:var(--acc)}
+/* story */
+.story{margin:30px 0 34px;display:grid;grid-template-columns:44% 1fr;gap:22px;align-items:end}
+.story img{width:100%;aspect-ratio:9/16;object-fit:cover;transform:rotate(-2deg);border:5px solid #fff;outline:1px solid var(--line)}
+.story p.sf{font-size:23px;line-height:1.2;margin-top:8px}
+.story .go{margin-top:16px;font-size:14px;padding:0 14px}
+.bleed.v img{aspect-ratio:4/5}
 ol.id{list-style:none;margin-top:18px;counter-reset:i}
 ol.id li{counter-increment:i;display:grid;grid-template-columns:30px 1fr;padding:9px 0;font-size:16px;color:#3E3C38}
 ol.id li:before{content:counter(i);font:italic 300 20px/1.2 News;color:var(--soft)}
@@ -114,18 +125,18 @@ a.kv b{border-bottom:1px solid transparent}
 .sig h4{font:300 24px/1.1 News}
 .sig .r{font:600 12px/1 Hk;margin-top:6px}
 .sig .c{font-size:13px;color:#6b6b6b;margin-top:9px}
-@media (min-width:720px){h2.sf{font-size:46px}.hero h1{font-size:60px}.ac .im{margin:0}.sig .pp{grid-template-columns:1fr 1fr}}
+@media (min-width:720px){h2.sf{font-size:46px}.hero h1{font-size:40px}.hero .bt{bottom:48px}.bleed{margin-top:36px}.ac .im{margin:0}.sig .pp{grid-template-columns:1fr 1fr}}
 </style></head><body>
 <header class="hero">
  <img src="../img/abertura.jpg" alt="">
  <div class="sh"></div>
  <div class="top"><img src="../img/xarao-branco.png" alt="xarão"><span>Guia da noite</span></div>
- <div class="bt"><div class="col">
-  <div class="me"><img src="../convidados/dudabuchmann.jpg" alt="">Para Duda Buchmann</div>
-  <h1 class="sf">Duda, hoje<br>a Chosen faz<br><i>dez anos.</i></h1>
-  <p class="sub">Este é o seu guia: o que não esquecer, quem toca e com quem falar.</p>
+ <div class="bt"><div class="col"><div class="cardo">
+  <div class="id"><img src="../convidados/dudabuchmann.jpg" alt=""><div><span class="k">Guia da noite de</span><b>Duda Buchmann</b><small>Sábado, 12 de dezembro<br>Das 17h às 5h</small></div></div>
+  <h1 class="sf">Duda, hoje a Chosen faz <i>dez anos.</i></h1>
+  <p class="sub">O que não esquecer, quem toca e com quem falar.</p>
   <a class="down" href="#passe">Abrir o guia ↓</a>
- </div></div>
+ </div></div></div>
 </header>
 
 <div class="bar" id="bar">
@@ -191,11 +202,16 @@ a.kv b{border-bottom:1px solid transparent}
  <div class="cu"><span class="k">Sandra Sá</span><p>Em 1980, quem inscreveu Sandra no Festival MPB, da Rede Globo, foram os pais de Cazuza, amigos dela.</p></div>
  <div class="cu"><span class="k">Di Melo</span><p>O primeiro disco, de 1975, teve Hermeto Pascoal. Anos depois, foi redescoberto por DJs na Europa e virou cult.</p></div>
  <div class="cu"><span class="k">Di Melo</span><p>“Imorrível” é o nome do documentário sobre ele, de 2011. Por isso o @dimelo_imorrivel.</p></div>
-</div></section>
+</div>
+ <div class="bleed v"><img src="../img/pista.jpg" alt=""></div>
+</section>
 
 <section class="s" id="postar"><div class="col">
  <p class="k">05 · Para postar</p>
  <h2 class="sf">O que postar<br>e marcar.</h2>
+ <div class="story"><img src="../stories/duda.jpg" alt="Seu story">
+  <div><span class="k">Seu story</span><p class="sf">Uma imagem só sua, para postar quando chegar.</p>
+  <a class="go" href="../stories/duda.jpg" download="Dez anos da Chosen - Duda.jpg">Salvar <span>↓</span></a></div></div>
  <ol class="id">
   <li>A chegada na rua, com a bandeira da Chosen.</li>
   <li>Di Melo às 19h30, com o sol se pondo.</li>
@@ -230,6 +246,7 @@ a.kv b{border-bottom:1px solid transparent}
  </div>
 </div></section>
 
+<div class="bleed" style="margin-top:56px"><img src="../img/area-externa.jpg" alt="" style="aspect-ratio:4/5;object-position:50% 60%"></div>
 <section class="s" id="contato"><div class="col">
  <p class="k">08 · Contato</p>
  <h2 class="sf">Precisa de algo<br>durante a festa?</h2>
