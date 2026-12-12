@@ -39,8 +39,8 @@ def page(nome, primeiro, handle, foto, fem=True):
  <div class="in" style="padding-top:48px">
   <div class="me8"><img src="../convidados/{foto}" alt="{e(nome)}"><span><i>{"Convidada" if fem else "Convidado"} da noite</i><em>{e(nome)} · @{e(handle)}</em></span></div>
   <h2 class="sf h2b">{e(primeiro)}, seja<br>{"bem-vinda" if fem else "bem-vindo"}!</h2>
-  <p class="ld">Chegou o dia: os dez anos da Chosen, com Sandra Sá, Di Melo e pistinha até as 5h.</p>
-  <p class="bd">Obrigado por estar com a gente. A seguir, como chegar, quem sobe ao palco e a que horas, e tudo pronto para você postar. Estamos à disposição durante toda a noite.</p>
+  <p class="ld">Hoje a Chosen faz dez anos, e a festa é na rua: Sandra Sá, Di Melo e pistinha até as&nbsp;5h.</p>
+  <p class="bd">Obrigado por aceitar o nosso convite. Este guia foi feito para a sua noite começar sem nenhuma preocupação: o caminho até o Ferro Velho, quem sobe ao palco e a que horas, as histórias por trás das músicas e quem procurar se precisar de algo. Boa festa.</p>
   <p class="sf sg22">Beijo,<br>Xarão e Potter</p>
  </div>
  {foot(2, foto)}</section>''')
