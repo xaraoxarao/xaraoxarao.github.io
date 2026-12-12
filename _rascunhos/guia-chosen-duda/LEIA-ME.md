@@ -1,0 +1,31 @@
+# Guia do convidado · Dez anos de Chosen · Duda Buchmann
+
+Rascunho de trabalho (branch `rascunho-guia-chosen-duda`, NÃO publicado). Estado em 12/12/2026, 15h21.
+
+## Onde está cada coisa
+- `build/gera_paginas.py` — gerador das 11 páginas. Rodar de dentro de `build/`:
+  `python3 -I gera_paginas.py ../site/chosen10anos/duda/paginas.html`
+  (os caminhos de `sheet.sh` e `pdf2.js` apontavam para o scratchpad da conversa antiga; ajustar para esta pasta)
+- `site/chosen10anos/` — página gerada (`duda/paginas.html`), fotos (`img/`), fontes (`fonts/`), foto da convidada (`convidados/`)
+- `revisao/` — PDF atual e JPEG de cada página (pagina 01 a 11)
+- `referencia-guia-LA/` — o guia do LÁ (Primeira Audição), referência que o Xarão aponta
+
+## Ordem das páginas
+1 capa · 2 boas-vindas · 3 como chegar · 4 palco · 5 pistinha · 6 antes do show · 7 o fantástico mundo da Chosen · 8 quem faz a Chosen · 9 para postar · 10 material de imprensa · 11 fechamento
+
+## Decisões do Xarão (não mexer sem ele pedir)
+- Páginas brancas; cor só nas letras: vermelho #B0313A. Botões pretos.
+- Cabeçalho e rodapé em letra normal, sem versal espaçada. Rodapé: "XARÃO — Comunicação e Relações Públicas". Filete só em cabeçalho e rodapé.
+- Capa: "Para Duda Buchmann" grande no alto, foto da bandeira (bandeira.jpg), "Guia do convidado / Dez anos de Chosen", data e lugar embaixo à esquerda, logo xarão embaixo à direita.
+- Página 2: sem logo; o texto fecha só com "Xarão e Rogério Potter" (quem escreveu), logo abaixo do texto.
+- Página 9: legendas cada uma na sua caixa com "Copiar"; perfis com cada @ separado (toque para copiar).
+- Página 10: só o material (release, fotos de divulgação, fotos da festa).
+- Página 11: fechamento como o do LÁ — contatos (Xarão Direção / Rogério Potter Atendimento e RP) e logo xarão grande com @xaraoxarao. Ele ainda não aprovou esta página.
+- Nada inventado. Nada vai a convidado ou cliente sem revisão dele. Links de cliente só no xarao.com.br.
+
+## Pendências
+- Revisar com ele capa e página final.
+- Bairro: avisos da Chosen dizem São Geraldo; release e arte dizem Navegantes (guia usa São Geraldo).
+- Sócios da página 8 vêm de matéria do Jornal do Comércio (2022), não confirmados.
+- Publicar em xarao.com.br/chosen10anos/duda/ só com OK dele.
+- Outros 21 convidados só depois do OK (precisa do gênero de cada um: bem-vinda/bem-vindo).
