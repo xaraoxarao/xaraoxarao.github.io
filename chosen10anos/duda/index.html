@@ -91,6 +91,20 @@ h2.sf{font-size:36px;line-height:1.02;letter-spacing:-.02em;margin-top:10px}
 .ft .tr b img{width:100%;height:100%;object-fit:cover}
 @media print{html,body{background:#fff;padding:0}.pw{margin:0;box-shadow:none;width:405px;height:720px;page-break-after:always}.pg{transform:none}}
 body.pdf{background:#fff;padding:0}body.pdf .pw{margin:0;box-shadow:none}
+/* modo story: uma página inteira por vez, toque para passar */
+html.st,html.st body{height:100%;overflow:hidden;background:#fff;padding:0;margin:0}
+html.st .pw{position:fixed;left:50%;top:50%;margin:0;box-shadow:none;transform:translate(-50%,-50%);display:none}
+html.st .pw.on{display:block}
+.bars{position:fixed;left:10px;right:10px;top:calc(8px + env(safe-area-inset-top));display:none;gap:4px;z-index:9}
+html.st .bars{display:flex}
+.bars i{flex:1;height:2px;border-radius:2px;background:rgba(0,0,0,.14)}
+.bars i.d{background:var(--acc)}
+.hint{position:fixed;left:0;right:0;bottom:calc(14px + env(safe-area-inset-bottom));text-align:center;font:600 10px/1 Hk;letter-spacing:.2em;text-transform:uppercase;color:#fff;z-index:9;display:none;text-shadow:0 1px 6px rgba(0,0,0,.5);pointer-events:none}
+html.st .hint{display:none}
+html.st .ft span:last-child{visibility:hidden}
+.nxt{position:fixed;right:0;bottom:0;z-index:9;display:none;padding:14px 18px calc(14px + env(safe-area-inset-bottom));font:600 11px/1 Hk;letter-spacing:.16em;text-transform:uppercase;color:var(--acc);pointer-events:none}
+html.st .nxt{display:block}
+@media print{.bars,.hint,.nxt{display:none!important}}
 </style></head><body><div class="pw"><section class="pg" id="p1">
  <div class="ph" style="height:452px"><img src="../img/abertura.jpg" alt="" style="object-position:55% 40%"></div>
  <div class="cv"><span class="lb a">Guia da festa</span>
@@ -180,17 +194,20 @@ body.pdf{background:#fff;padding:0}body.pdf .pw{margin:0;box-shadow:none}
   <div class="ct"><div><b class="sf">Rogério Potter</b><span>Relações públicas</span><a href="https://wa.me/5551994384419" target="_blank" rel="noopener">WhatsApp ↗︎</a></div><div><b class="sf">Xarão</b><span>Direção</span><a href="https://wa.me/5521975211952" target="_blank" rel="noopener">WhatsApp ↗︎</a></div></div>
  </div>
  <div class="sig"><img src="../img/xarao.png" alt="xarão"><p>Comunicação e Relações Públicas</p></div>
- <div class="ft"><span>Guia da festa</span><span>09 / 09</span></div></section></div><script>
+ <div class="ft"><span>Guia da festa</span><span>09 / 09</span></div></section></div><div class="bars"></div><div class="hint">Toque para passar →</div><div class="nxt">Próxima →</div><script>
 (function(){
- var pdf=/[?&]pdf/.test(location.search);if(pdf)document.body.classList.add('pdf');
- function fit(){var s=pdf?1:Math.min((window.innerWidth-(window.innerWidth>600?0:0))/405,(window.innerWidth>600?(window.innerHeight-28)/720:9));if(window.innerWidth<=600)s=window.innerWidth/405;document.documentElement.style.setProperty('--s',s)}
+ var pdf=/[?&]pdf/.test(location.search);if(pdf){document.body.classList.add('pdf');return}
+ var H=document.documentElement;H.classList.add('st');
+ var P=[].slice.call(document.querySelectorAll('.pw')),n=P.length,i=0;
+ var B=document.querySelector('.bars');for(var k=0;k<n;k++){B.appendChild(document.createElement('i'))}
+ var hint=document.querySelector('.hint'),nx=document.querySelector('.nxt');
+ function fit(){var w=window.innerWidth,h=window.innerHeight;var s=Math.min(w/405,(h-0)/720);H.style.setProperty('--s',s)}
+ function show(j){i=Math.max(0,Math.min(n-1,j));P.forEach(function(p,k){p.classList.toggle('on',k===i)});[].forEach.call(B.children,function(b,k){b.classList.toggle('d',k<=i)});nx.style.display=(i<n-1)?'':'none';nx.textContent=i===0?'Toque para abrir →':'Próxima →';try{history.replaceState(null,'','#'+(i+1))}catch(e){}}
  fit();window.addEventListener('resize',fit);
- document.querySelectorAll('.ix a').forEach(function(a){a.addEventListener('click',function(ev){var t=document.querySelector(a.getAttribute('href'));if(t){ev.preventDefault();t.parentNode.scrollIntoView({behavior:'smooth'})}})});
- document.querySelectorAll('button[data-c]').forEach(function(b){b.addEventListener('click',function(){
-  var t=b.getAttribute('data-c'),l=b.textContent;
-  function ok(){b.textContent='Copiado';b.classList.add('ok');setTimeout(function(){b.textContent=l;b.classList.remove('ok')},1600)}
-  function fb(){var x=document.createElement('textarea');x.value=t;document.body.appendChild(x);x.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(x);ok()}
-  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,fb)}else fb();
- })});
+ var m=parseInt((location.hash||'').slice(1),10);show(m>0?m-1:0);
+ document.addEventListener('click',function(ev){if(ev.target.closest('a,button'))return;var x=ev.clientX/window.innerWidth;show(x<0.3?i-1:i+1)});
+ var sx=null;document.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
+ document.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50){show(dx<0?i+1:i-1);e.preventDefault()}sx=null});
+ document.addEventListener('keydown',function(k){if(k.key==='ArrowRight'||k.key===' ')show(i+1);if(k.key==='ArrowLeft')show(i-1)});
 })();
 </script></body></html>
