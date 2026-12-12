@@ -728,6 +728,9 @@ a.tp{margin:0!important;display:inline-flex;align-items:center;text-decoration:n
 .fg i{display:block;font:400 10.5px/1.3 Hk;font-style:normal;color:#77736B;margin-top:4px}
 .fg a{display:block;font:400 11px/1.3 Hk;color:var(--ink);text-decoration:none;margin-top:8px}
 .fg a+a{margin-top:3px}
+/* computador: tracinhos e "toque para abrir" na largura da página, com respiro em cima e embaixo */
+html.st .bars{left:50%;right:auto;width:calc(405px * var(--s) - 20px);transform:translateX(-50%)}
+html.st .nxt{right:max(0px, calc(50vw - 202.5px * var(--s)))}
 '''
 
 JS = '''<div class="bars"></div><div class="hint">Toque para passar →</div><div class="nxt">Próxima →</div><script>
@@ -737,7 +740,7 @@ JS = '''<div class="bars"></div><div class="hint">Toque para passar →</div><di
  var P=[].slice.call(document.querySelectorAll('.pw')),n=P.length,i=0;
  var B=document.querySelector('.bars');for(var k=0;k<n;k++){B.appendChild(document.createElement('i'))}
  var hint=document.querySelector('.hint'),nx=document.querySelector('.nxt');
- function fit(){var w=window.innerWidth,h=window.innerHeight;var s=Math.min(w/405,(h-0)/720);H.style.setProperty('--s',s)}
+ function fit(){var w=window.innerWidth,h=window.innerHeight;var m=w>h?56:0;var s=Math.min(w/405,(h-m)/720);H.style.setProperty('--s',s)}
  function show(j){i=Math.max(0,Math.min(n-1,j));P.forEach(function(p,k){p.classList.toggle('on',k===i)});[].forEach.call(B.children,function(b,k){b.classList.toggle('d',k<=i)});nx.style.display=(i===0)?'':'none';nx.textContent=i===0?'Toque para abrir →':'Próxima →';try{history.replaceState(null,'','#'+(i+1))}catch(e){}}
  fit();window.addEventListener('resize',fit);
  var m=parseInt((location.hash||'').slice(1),10);show(m>0?m-1:0);
