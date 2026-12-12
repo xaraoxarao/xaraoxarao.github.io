@@ -22,5 +22,6 @@ G = [
  ("andrei","Andrei Pezzi","Andrei","andreipezzii",False),
  ("marina","Marina Vaucher","Marina","marinavaucher",True),
  ("diogo","Diogo Poetsch","Diogo","vouavaliando",False),
+ ("rafael","Rafael Dalla","Rafael","r.dalla",False),
 ]
-# R. Dalla (@r.dalla) fica de fora até o Xarão dizer o primeiro nome e bem-vinda/bem-vindo
+# R. Dalla = Rafael Dalla (planilha DE RUA_Lançamento 99 no Drive)
