@@ -1,0 +1,26 @@
+# Convidados do mailing aprovado (Chosen 10 anos - Mailing para aprovacao.pdf, no Drive)
+# fem = bem-vinda/bem-vindo · CONFERIR COM O XARÃO antes de publicar
+G = [
+ ("henrique","Henrique Leivas","Henrique","henrique_leivas",False),
+ ("patrick","Patrick Hartwig","Patrick","hartwlg",False),
+ ("luane","Luane de Matos","Luane","luanedematos_",True),
+ ("isa","Isa Blame","Isa","isablames",True),
+ ("aline","Aline Machado","Aline","alinemachadoc",True),
+ ("rafaela","Rafaela Dahlem","Rafaela","rafaellabd",True),
+ ("anderson","Anderson Hartmann","Anderson","anderhartmann",False),
+ ("francine","Francine Cercal","Francine","francinecercal",True),
+ ("gabrielle","Gabrielle Passos","Gabrielle","gabriellepassos__",True),
+ ("fran","Fran Delben","Fran","frandelben_",True),
+ ("nicole","Nicole Müller","Nicole","nicoleemuller",True),
+ ("diego","Diego Machado","Diego","diegomachadoimagem",False),
+ ("ofelia","Ofélia Schneider","Ofélia","offeliars",True),
+ ("duda","Duda Buchmann","Duda","dudabuchmann",True),
+ ("manuelle","Manuelle Dias","Manuelle","manuhabit",True),
+ ("antonia","Antônia Lugris","Antônia","elevattor",True),
+ ("rafa","Rafa Bettu","Rafa","rafabettu",False),
+ ("larissa","Larissa Fortunati","Larissa","larissafortunati",True),
+ ("andrei","Andrei Pezzi","Andrei","andreipezzii",False),
+ ("marina","Marina Vaucher","Marina","marinavaucher",True),
+ ("diogo","Diogo Poetsch","Diogo","vouavaliando",False),
+]
+# R. Dalla (@r.dalla) fica de fora até o Xarão dizer o primeiro nome e bem-vinda/bem-vindo

@@ -4,8 +4,8 @@ import sys, os, html
 from urllib.parse import quote
 e = html.escape
 
-UBER = "https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff%5Bnickname%5D=Ferro%20Velho%20do%204%C2%BA%20Distrito&dropoff%5Bformatted_address%5D=Rua%20Doutor%20Jo%C3%A3o%20In%C3%A1cio%2C%20145%2C%20S%C3%A3o%20Geraldo%2C%20Porto%20Alegre"
-MAPA = "https://www.google.com/maps/search/?api=1&query=Rua%20Doutor%20Jo%C3%A3o%20In%C3%A1cio%2C%20145%2C%20S%C3%A3o%20Geraldo%2C%20Porto%20Alegre"
+UBER = "https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff%5Bnickname%5D=Ferro%20Velho%20do%204%C2%BA%20Distrito&dropoff%5Bformatted_address%5D=Rua%20Doutor%20Jo%C3%A3o%20In%C3%A1cio%2C%20145%2C%20Navegantes%2C%20Porto%20Alegre"
+MAPA = "https://www.google.com/maps/search/?api=1&query=Rua%20Doutor%20Jo%C3%A3o%20In%C3%A1cio%2C%20145%2C%20Navegantes%2C%20Porto%20Alegre"
 SYMPLA = "https://www.sympla.com.br/evento/chosen-10-anos/3655505"
 RELEASE = "https://docs.google.com/document/d/1N7zCxXmxeHTzuttr0uxHkDdSJr3KG9tp9QDFzV5vtVE/edit"
 FOTOS = "https://drive.google.com/drive/folders/1WXP6sgJRAuJbeDXzhmu59LsnMXbqSyvt"
@@ -50,7 +50,7 @@ def page(nome, primeiro, handle, foto, fem=True):
   <h2 class="sf h2c">Como chegar.</h2>
   <div class="rows">
    <div class="rw"><i>01</i><div><span>Ingresso</span><p>O seu ingresso e o do seu acompanhante já estão no seu perfil da Sympla.</p></div><nav><a href="{SYMPLA}" target="_blank" rel="noopener">Entrar na Sympla</a></nav></div>
-   <div class="rw"><i>02</i><div><span>Endereço</span><p><b>Ferro Velho do 4º Distrito</b><br>Rua Doutor João Inácio, 145<br>São Geraldo · 4º Distrito</p></div><nav><a href="{UBER}" target="_blank" rel="noopener">Uber</a><a href="{MAPA}" target="_blank" rel="noopener">Mapa</a></nav></div>
+   <div class="rw"><i>02</i><div><span>Endereço</span><p><b>Ferro Velho do 4º Distrito</b><br>Rua Doutor João Inácio, 145<br>Navegantes · 4º Distrito</p></div><nav><a href="{UBER}" target="_blank" rel="noopener">Uber</a><a href="{MAPA}" target="_blank" rel="noopener">Mapa</a></nav></div>
    <div class="rw"><i>03</i><div><span>Horário</span><p>Os portões abrem às 17h. Chegue cedo, curta o rolê e evite filas.</p></div><nav></nav></div>
    <div class="rw"><i>04</i><div><span>Na festa</span><p>Rogério Potter recebe os convidados. Qualquer coisa, é só chamar.</p></div><nav><a href="{WA_P}" target="_blank" rel="noopener">WhatsApp</a></nav></div>
   </div>
@@ -102,7 +102,7 @@ def page(nome, primeiro, handle, foto, fem=True):
   <h2 class="sf h2c">Antes do show.</h2>
   <p class="ld6">A história por trás de três músicas de Sandra Sá e Di Melo.</p>
   <div class="ms">
-   <div class="mu"><div class="mh"><b class="sf">Olhos Coloridos</b><span>Sandra Sá · 1982</span></div><a class="pl" href="https://open.spotify.com/track/3BKQEk4lDHC1gmRSxZVPN2" target="_blank" rel="noopener">Ouvir</a><p>Macau escreveu a letra depois de ser preso numa abordagem da Polícia Militar, no Rio. A música ficou mais de dez anos guardada, até a Sandra gravar.</p></div>
+   <div class="mu"><div class="mh"><b class="sf">Olhos Coloridos</b><span>Sandra Sá · 1982</span></div><a class="pl" href="https://open.spotify.com/track/3BKQEk4lDHC1gmRSxZVPN2" target="_blank" rel="noopener">Ouvir</a><p>Macau escreveu a letra depois de uma abordagem policial truculenta e a gravou numa fita em 1974. Oito anos depois, a música chegou à Sandra.</p></div>
    <div class="mu"><div class="mh"><b class="sf">Demônio Colorido</b><span>Sandra Sá · 1980</span></div><a class="pl" href="https://open.spotify.com/track/0Q3yIDotxOlTnCruYfz2Tq" target="_blank" rel="noopener">Ouvir</a><p>Os pais de Cazuza, João e Lucinha Araújo, amigos da Sandra, inscreveram a cantora no festival MPB 80, da Globo. A música ficou entre as dez finalistas e abriu a carreira dela.</p></div>
    <div class="mu"><div class="mh"><b class="sf">Kilariô</b><span>Di Melo · 1975</span></div><a class="pl" href="https://open.spotify.com/track/3LKYxRZ16ZZ1daIkThMIME" target="_blank" rel="noopener">Ouvir</a><p>Está no disco de estreia de Di Melo, com Hermeto Pascoal entre os músicos. O álbum foi redescoberto por DJs e colecionadores décadas depois.</p></div>
   </div>
@@ -728,8 +728,8 @@ JS = '''<div class="bars"></div><div class="hint">Toque para passar →</div><di
 })();
 </script>'''
 
-def build(nome, primeiro, handle, foto, out):
-    pages = ''.join(f'<div class="pw">{p}</div>' for p in page(nome, primeiro, handle, foto))
+def build(nome, primeiro, handle, foto, out, fem=True):
+    pages = ''.join(f'<div class="pw">{p}</div>' for p in page(nome, primeiro, handle, foto, fem))
     doc = f'''<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Guia do convidado · Dez anos de Chosen · {e(primeiro)}</title>

@@ -1,6 +1,6 @@
 # Guia do convidado · Dez anos de Chosen · Duda Buchmann
 
-Rascunho de trabalho (branch `rascunho-guia-chosen-duda`, NÃO publicado). Estado em 12/12/2026, 15h21.
+Rascunho de trabalho (branch `rascunho-guia-chosen-duda`, NÃO publicado). Estado em 12/12/2026, 15h40.
 
 ## Onde está cada coisa
 - `build/gera_paginas.py` — gerador das 11 páginas. Rodar de dentro de `build/`:
@@ -25,7 +25,10 @@ Rascunho de trabalho (branch `rascunho-guia-chosen-duda`, NÃO publicado). Estad
 
 ## Pendências
 - Revisar com ele capa e página final.
-- Bairro: avisos da Chosen dizem São Geraldo; release e arte dizem Navegantes (guia usa São Geraldo).
 - Sócios da página 8 vêm de matéria do Jornal do Comércio (2022), não confirmados.
 - Publicar em xarao.com.br/chosen10anos/duda/ só com OK dele.
-- Outros 21 convidados só depois do OK (precisa do gênero de cada um: bem-vinda/bem-vindo).
+- Guias dos outros convidados já gerados em rascunho (build/convidados.py, 21 pessoas). Conferir com ele bem-vinda/bem-vindo; R. Dalla fora até ele dizer o primeiro nome.
+
+## Feito em 12/12, 15h40
+- Bairro trocado para Navegantes, como na Sympla (regra dele: endereço sempre o oficial). Uber e mapa também.
+- Página 6, Olhos Coloridos: corrigido para o que as fontes dizem (abordagem policial truculenta, fita de 1974, Sandra grava oito anos depois). Antes dizia "preso" e "mais de dez anos".
