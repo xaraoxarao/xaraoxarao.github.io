@@ -6,7 +6,7 @@ e = html.escape
 
 UBER = "https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff%5Blatitude%5D=-30.0012091&dropoff%5Blongitude%5D=-51.2047701&dropoff%5Bnickname%5D=Ferro%20Velho%20do%204%C2%BA%20Distrito&dropoff%5Bformatted_address%5D=Rua%20Doutor%20Jo%C3%A3o%20In%C3%A1cio%2C%20145%2C%20Navegantes%2C%20Porto%20Alegre"
 MAPA = "https://www.google.com/maps/search/?api=1&query=Rua%20Doutor%20Jo%C3%A3o%20In%C3%A1cio%2C%20145%2C%20Navegantes%2C%20Porto%20Alegre&query_place_id=ChIJgfajkEx5GZURRbIge6eDmfc"
-SYMPLA = "https://www.sympla.com.br/evento/chosen-10-anos/3655505"
+SYMPLA = "https://www.sympla.com.br/auth/v2?returnUrl=https%3A%2F%2Fwww.sympla.com.br%2Fmeus-ingressos"
 RELEASE = "https://docs.google.com/document/d/1N7zCxXmxeHTzuttr0uxHkDdSJr3KG9tp9QDFzV5vtVE/edit"
 FOTOS = "https://drive.google.com/drive/folders/1WXP6sgJRAuJbeDXzhmu59LsnMXbqSyvt"
 WA_P = "https://wa.me/5551994384419"

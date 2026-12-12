@@ -37,3 +37,4 @@ Rascunho de trabalho (branch `rascunho-guia-chosen-duda`, NÃO publicado). Estad
 - 15h35: página 7 voltou à versão antiga (ele não aprovou a com foto). Páginas 2 e 11 aguardam o olhar dele; o bloco da assessoria na 11 fica.
 - 16h: revisão de português e detalhes (página 7 intocada): página 3 sem o terceiro "seu"; páginas 9 e 10 com quebras de linha equilibradas (sem palavra sozinha, "as 5h" junto). Sócios da página 8 conferidos no Jornal do Comércio (2022).
 - 15h40: página 2 com texto novo. Ele proibiu "tudo pronto para você postar" (nunca usar). Nada de convite a postar na boas-vindas.
+- 15h45: botão da Sympla leva ao login e direto para Meus ingressos (nunca à página de compra do evento).
