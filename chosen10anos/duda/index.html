@@ -97,6 +97,27 @@ h2.sf{font-size:42px;line-height:1.02}
 .leg .lb{color:var(--soft);font-size:9px}
 .leg p{font:300 18px/1.4 News;margin-top:8px}
 .leg .cp{border:0;padding:12px 0 0;justify-content:flex-end}
+.cu{padding:16px 0;border-top:1px solid var(--line)}
+.cu .lb{color:var(--soft);font-size:9px}
+.cu p{font:300 19px/1.4 News;margin-top:8px}
+.mt{display:block;padding:16px 0;border-top:1px solid var(--line)}
+.mt .lb{color:var(--soft);font-size:9px;display:block}
+.mt b{display:block;font:400 19px/1.3 News;margin-top:6px}
+.all{margin-top:30px;padding:22px;border-radius:14px;background:var(--ink);color:#fff}
+.all .lb{font-size:9px;opacity:.7}
+.all p{font:300 21px/1.35 News;margin-top:10px}
+.all .loc{font:400 13px/1.4 Hk;opacity:.75;margin-top:8px}
+.all .cp{border:0;justify-content:flex-start;gap:8px;padding:16px 0 0}
+.all .cp button{color:#fff;border-color:rgba(255,255,255,.4)}
+.all .cp button.ok{background:#fff;color:var(--ink)}
+/* trilha fixa */
+#trk{position:absolute;left:0;right:0;top:0;height:64px;background:linear-gradient(#fff 70%,rgba(255,255,255,0));z-index:4;padding:0 28px;transition:opacity .3s}
+#trk .ln{position:absolute;left:28px;right:28px;top:30px;height:1px;background:var(--line)}
+#trk .dn{position:absolute;left:28px;top:30px;height:1px;background:var(--ink);width:0}
+#trk .fc{position:absolute;top:14px;left:28px;width:34px;height:34px;margin-left:-17px;border-radius:50%;overflow:hidden;border:2px solid #fff;box-shadow:0 0 0 1px #CFCBC3}
+#trk .fc img{width:100%;height:100%;object-fit:cover}
+#trk.off{opacity:0;pointer-events:none}
+.print #trk{display:none}
 /* assinatura */
 .cc2{text-align:center}
 .cc2m{padding:64px 0 56px}
@@ -121,7 +142,7 @@ body.print{overflow:auto}
 .print .pg{height:auto;min-height:844px;overflow:visible}
 .print .pg.hero-pg{height:844px}
 </style></head><body>
-<div class="app"><div class="pages"><section class="pg hero-pg" id="p0"><div class="hero">
+<div class="app"><div id="trk" class="off"><div class="ln"></div><div class="dn"></div><div class="fc"><img src="../convidados/dudabuchmann.jpg" alt=""></div></div><div class="pages"><section class="pg hero-pg" id="p0"><div class="hero">
  <img src="../img/abertura.jpg" alt=""><div class="sh"></div>
  <div class="top"><img src="../img/xarao-branco.png" alt="xarão"><span class="lb">Guia da noite</span></div>
  <div class="bt">
@@ -129,18 +150,17 @@ body.print{overflow:auto}
   <h1 class="sf">Duda, hoje<br>a Chosen faz<br><i>dez anos.</i></h1>
   <p class="sub">Este é o seu guia: como chegar, quem toca e com quem falar. Passe para o lado.</p>
   <span class="go" data-go="1">Abrir o guia →</span>
- </div></div></section><section class="pg" id="p1"><div class="trk"><div class="ln"></div><div class="dn" style="width:0.0%"></div>
-<div class="fc" style="left:0.0%"><img src="../convidados/dudabuchmann.jpg" alt=""></div></div><div class="wrap ph"><span class="lb">A festa</span><span class="n">01 / 06</span></div>
+ </div></div></section><section class="pg" id="p1"><div class="wrap ph" style="margin-top:78px"><span class="lb">A festa</span><span class="n">01 / 08</span></div>
  <div class="wrap"><img src="../img/chosen.png" alt="Chosen" style="width:72px;margin-top:26px"><h2 class="sf" style="margin-top:16px">Dez anos<br>de Chosen.</h2>
   <p class="t" style="margin-top:16px">A cervejaria de Porto Alegre comemora dez anos com doze horas de festa no Ferro Velho do 4º Distrito: shows na rua das 17h à meia-noite e after na Pistinha até as 5h.</p>
-  <p class="sf" style="font-size:26px;line-height:1.2;margin-top:20px">Você é nosso convidado.</p></div>
+  <p class="sf" style="font-size:26px;line-height:1.2;margin-top:20px">Você é nosso convidado.</p>
+  <p class="t" style="margin-top:10px">Obrigado por aceitar o convite e por estar com a gente nessa comemoração.</p></div>
  <img class="band" src="../img/festa-faixa.jpg" alt="">
  <div class="wrap" style="margin-top:8px">
   <div class="kv"><span>Desde</span><b>2016, em Porto Alegre</b></div>
   <a class="kv" href="https://instagram.com/estreito.chosen" target="_blank"><span>Bom Fim</span><b>Estreito ↗</b></a>
   <a class="kv" href="https://instagram.com/largo.chosen" target="_blank"><span>4º Distrito</span><b>Largo ↗</b></a>
- </div><div class="next" data-go="2"><span>A seguir</span>Como chegar →</div></section><section class="pg" id="p2"><div class="trk"><div class="ln"></div><div class="dn" style="width:20.0%"></div>
-<div class="fc" style="left:20.0%"><img src="../convidados/dudabuchmann.jpg" alt=""></div></div><div class="wrap ph"><span class="lb">Como chegar</span><span class="n">02 / 06</span></div>
+ </div><div class="next" data-go="2"><span>A seguir</span>Como chegar →</div></section><section class="pg" id="p2"><div class="wrap ph" style="margin-top:78px"><span class="lb">Como chegar</span><span class="n">02 / 08</span></div>
  <div class="wrap"><h2 class="sf" style="margin-top:26px">Seu ingresso<br>e o caminho.</h2></div>
  <div class="tk">
   <div class="r"><span class="lb sm">Ingresso</span>
@@ -153,12 +173,18 @@ body.print{overflow:auto}
    <p class="sf" style="font-size:24px;line-height:1.15;margin-top:10px">Ferro Velho do 4º Distrito</p>
    <p class="t" style="margin-top:6px">Rua Doutor João Inácio, 145, São Geraldo, Porto Alegre.</p>
    <div class="btns" style="margin-top:16px"><a class="btn" href="https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff%5Bnickname%5D=Ferro%20Velho&dropoff%5Bformatted_address%5D=Rua%20Doutor%20Jo%C3%A3o%20In%C3%A1cio%2C%20145%2C%20Porto%20Alegre" target="_blank">Pedir Uber ↗</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&query=Rua%20Doutor%20Jo%C3%A3o%20In%C3%A1cio%20145%2C%20Porto%20Alegre" target="_blank">Mapa ↗</a><a class="btn o" href="../chosen10anos.ics">Salvar na agenda</a></div></div>
- </div><div class="next" data-go="3"><span>A seguir</span>As atrações →</div></section><section class="pg" id="p3"><div class="trk"><div class="ln"></div><div class="dn" style="width:40.0%"></div>
-<div class="fc" style="left:40.0%"><img src="../convidados/dudabuchmann.jpg" alt=""></div></div><div class="wrap ph"><span class="lb">As atrações</span><span class="n">03 / 06</span></div>
+ </div><div class="next" data-go="3"><span>A seguir</span>Quem toca →</div></section><section class="pg" id="p3"><div class="wrap ph" style="margin-top:78px"><span class="lb">Quem toca</span><span class="n">03 / 08</span></div>
  <div class="wrap"><h2 class="sf" style="margin-top:26px">Quem toca.</h2>
   <p class="t" style="margin-top:12px">Na rua das 17h à meia-noite. Na Pistinha, da meia-noite às 5h.</p></div>
- <div class="at"><div class="ac" data-i="0"><div class="im"><img src="../img/a-tamenpi.jpg" alt="DJ Daniel Tamenpi"></div><span class="hr">17h</span><div class="tx"><div class="nm">DJ Daniel Tamenpi</div><div class="d">Abre a festa e toca nos intervalos entre os shows.</div><div class=lk><a href="https://open.spotify.com/search/Daniel%20Tamenpi" target="_blank">Ouvir antes ↗</a></div></div></div><div class="ac ty" data-i="1"><div class="im ty"><b>Voluminho</b></div><span class="hr">18h</span><div class="tx"><div class="nm">Voluminho</div><div class="d">Soul e funk de Porto Alegre, agora em quinteto, com saxofone.</div><div class=lk><a href="https://instagram.com/voluminho_" target="_blank">@voluminho_ ↗</a><a href="https://open.spotify.com/search/Voluminho" target="_blank">Ouvir antes ↗</a></div></div></div><div class="ac" data-i="2"><div class="im"><img src="../img/a-dimelo.jpg" alt="Di Melo e Volumão"></div><span class="hr">19h30</span><div class="tx"><div class="nm">Di Melo e Volumão</div><div class="d">O cantor pernambucano de “Kilariô”, com a banda formada pela Voluminho, sopros e percussão.</div><div class=lk><a href="https://instagram.com/dimelo_imorrivel" target="_blank">@dimelo_imorrivel ↗</a><a href="https://open.spotify.com/search/Di%20Melo" target="_blank">Ouvir antes ↗</a></div></div></div><div class="ac" data-i="3"><div class="im"><img src="../img/a-sandra.jpg" alt="Sandra Sá"></div><span class="hr">21h</span><div class="tx"><div class="nm">Sandra Sá</div><div class="d">A voz de “Olhos Coloridos”.</div><div class=lk><a href="https://instagram.com/sandradesa_oficial" target="_blank">@sandradesa_oficial ↗</a><a href="https://open.spotify.com/search/Sandra%20de%20S%C3%A1" target="_blank">Ouvir antes ↗</a></div></div></div><div class="ac" data-i="4"><div class="im"><img src="../img/a-novoextima.jpg" alt="Novo Extima"></div><span class="hr">22h30</span><div class="tx"><div class="nm">Novo Extima</div><div class="d">O pagode da Restinga fecha os shows na rua.</div><div class=lk><a href="https://open.spotify.com/search/Novo%20Extima" target="_blank">Ouvir antes ↗</a></div></div></div><div class="ac ty" data-i="5"><div class="im ty"><b>Transpira</b></div><span class="hr">0h</span><div class="tx"><div class="nm">Transpira</div><div class="d">O duo carioca abre o after na Pistinha.</div><div class=lk><a href="https://open.spotify.com/search/Transpira" target="_blank">Ouvir antes ↗</a></div></div></div><div class="ac" data-i="6"><div class="im trio"><img src="../img/a-vinezito.jpg" alt=""><img src="../img/a-conci.jpg" alt=""><img src="../img/a-viti.jpg" alt=""></div><span class="hr">2h</span><div class="tx"><div class="nm">Vinezito, Conci e Viti</div><div class="d">Os residentes do Largo da Chosen, até as 5h.</div></div></div></div><div class="next" data-go="4"><span>A seguir</span>Para postar →</div></section><section class="pg" id="p4"><div class="trk"><div class="ln"></div><div class="dn" style="width:60.0%"></div>
-<div class="fc" style="left:60.0%"><img src="../convidados/dudabuchmann.jpg" alt=""></div></div><div class="wrap ph"><span class="lb">Para postar</span><span class="n">04 / 06</span></div>
+ <div class="at"><div class="ac" data-i="0"><div class="im"><img src="../img/a-tamenpi.jpg" alt="DJ Daniel Tamenpi"></div><span class="hr">17h</span><div class="tx"><div class="nm">DJ Daniel Tamenpi</div><div class="d">Abre a festa e toca nos intervalos entre os shows.</div><div class=lk><a href="https://open.spotify.com/search/Daniel%20Tamenpi" target="_blank">Ouvir antes ↗</a></div></div></div><div class="ac ty" data-i="1"><div class="im ty"><b>Voluminho</b></div><span class="hr">18h</span><div class="tx"><div class="nm">Voluminho</div><div class="d">Soul e funk de Porto Alegre, agora em quinteto, com saxofone.</div><div class=lk><a href="https://instagram.com/voluminho_" target="_blank">@voluminho_ ↗</a><a href="https://open.spotify.com/search/Voluminho" target="_blank">Ouvir antes ↗</a></div></div></div><div class="ac" data-i="2"><div class="im"><img src="../img/a-dimelo.jpg" alt="Di Melo e Volumão"></div><span class="hr">19h30</span><div class="tx"><div class="nm">Di Melo e Volumão</div><div class="d">O cantor pernambucano de “Kilariô”, com a banda formada pela Voluminho, sopros e percussão.</div><div class=lk><a href="https://instagram.com/dimelo_imorrivel" target="_blank">@dimelo_imorrivel ↗</a><a href="https://open.spotify.com/search/Di%20Melo%20Kilari%C3%B4" target="_blank">Ouvir “Kilariô” ↗</a></div></div></div><div class="ac" data-i="3"><div class="im"><img src="../img/a-sandra.jpg" alt="Sandra Sá"></div><span class="hr">21h</span><div class="tx"><div class="nm">Sandra Sá</div><div class="d">A voz de “Olhos Coloridos”.</div><div class=lk><a href="https://instagram.com/sandradesa_oficial" target="_blank">@sandradesa_oficial ↗</a><a href="https://open.spotify.com/search/Sandra%20de%20S%C3%A1%20Olhos%20Coloridos" target="_blank">Ouvir “Olhos Coloridos” ↗</a></div></div></div><div class="ac" data-i="4"><div class="im"><img src="../img/a-novoextima.jpg" alt="Novo Extima"></div><span class="hr">22h30</span><div class="tx"><div class="nm">Novo Extima</div><div class="d">O pagode da Restinga fecha os shows na rua.</div><div class=lk><a href="https://open.spotify.com/search/Novo%20Extima" target="_blank">Ouvir antes ↗</a></div></div></div><div class="ac ty" data-i="5"><div class="im ty"><b>Transpira</b></div><span class="hr">0h</span><div class="tx"><div class="nm">Transpira</div><div class="d">O duo carioca abre o after na Pistinha.</div><div class=lk><a href="https://open.spotify.com/search/Transpira" target="_blank">Ouvir antes ↗</a></div></div></div><div class="ac" data-i="6"><div class="im trio"><img src="../img/a-vinezito.jpg" alt=""><img src="../img/a-conci.jpg" alt=""><img src="../img/a-viti.jpg" alt=""></div><span class="hr">2h</span><div class="tx"><div class="nm">Vinezito, Conci e Viti</div><div class="d">Os residentes do Largo da Chosen, até as 5h.</div></div></div></div><div class="next" data-go="4"><span>A seguir</span>Para puxar papo →</div></section><section class="pg" id="p4"><div class="wrap ph" style="margin-top:78px"><span class="lb">Para puxar papo</span><span class="n">04 / 08</span></div>
+ <div class="wrap"><h2 class="sf" style="margin-top:26px">Para puxar<br>papo.</h2>
+  <p class="t" style="margin-top:12px">Histórias de quem sobe ao palco.</p>
+  <div style="margin-top:20px">
+   <div class="cu"><span class="lb">Sandra Sá</span><p>“Olhos Coloridos” é de Macau. Sandra gravou a música em 1982, e ela virou um dos maiores sucessos da carreira dela.</p></div>
+   <div class="cu"><span class="lb">Sandra Sá</span><p>Em 1980, quem inscreveu Sandra no Festival MPB, da Rede Globo, foram os pais de Cazuza, amigos dela.</p></div>
+   <div class="cu"><span class="lb">Di Melo</span><p>O primeiro disco, de 1975, teve Hermeto Pascoal. Anos depois, foi redescoberto por DJs na Europa e virou cult.</p></div>
+   <div class="cu"><span class="lb">Di Melo</span><p>“Imorrível” é o nome do documentário sobre ele, de 2011. Por isso o @dimelo_imorrivel.</p></div>
+  </div></div><div class="next" data-go="5"><span>A seguir</span>Para postar →</div></section><section class="pg" id="p5"><div class="wrap ph" style="margin-top:78px"><span class="lb">Para postar</span><span class="n">05 / 08</span></div>
  <div class="wrap"><h2 class="sf" style="margin-top:26px">O que postar.</h2>
   <div style="margin-top:18px">
    <div class="idea"><i>1</i><p>A chegada na rua, com a bandeira da Chosen.</p></div>
@@ -166,26 +192,27 @@ body.print{overflow:auto}
    <div class="idea"><i>3</i><p>Sandra Sá às 21h.</p></div>
    <div class="idea"><i>4</i><p>A pista, depois da meia-noite.</p></div>
   </div>
-  <p class="lb" style="margin-top:30px;color:var(--soft);font-size:9.5px">Marque · toque para copiar</p>
-  <div style="margin-top:10px">
-   <div class="cp"><a class="h" href="https://instagram.com/chosenbeer" target="_blank">@chosenbeer<small>A cervejaria</small></a><button data-c="@chosenbeer">Copiar</button></div><div class="cp"><a class="h" href="https://instagram.com/sandradesa_oficial" target="_blank">@sandradesa_oficial<small>Sandra Sá</small></a><button data-c="@sandradesa_oficial">Copiar</button></div><div class="cp"><a class="h" href="https://instagram.com/dimelo_imorrivel" target="_blank">@dimelo_imorrivel<small>Di Melo</small></a><button data-c="@dimelo_imorrivel">Copiar</button></div>
-   <div class="cp"><div class="h">FV 4 Distrito<small>Localização</small></div><button data-c="FV 4 Distrito">Copiar</button></div>
-  </div>
+  <div class="all"><span class="lb">Marque todos</span><p>@chosenbeer @sandradesa_oficial @dimelo_imorrivel</p><p class="loc">Localização: FV 4 Distrito</p>
+   <div class="cp"><button data-c="@chosenbeer @sandradesa_oficial @dimelo_imorrivel">Copiar os @</button><button data-c="FV 4 Distrito">Copiar localização</button></div></div>
   <p class="lb" style="margin-top:30px;color:var(--soft);font-size:9.5px">Legendas prontas</p>
   <div class="leg"><span class="lb">Curta</span><p>Dez anos de @chosenbeer.</p><div class="cp"><button data-c="Dez anos de @chosenbeer.">Copiar legenda</button></div></div><div class="leg"><span class="lb">Com os shows</span><p>Sandra Sá e Di Melo nos dez anos da @chosenbeer. @sandradesa_oficial @dimelo_imorrivel</p><div class="cp"><button data-c="Sandra Sá e Di Melo nos dez anos da @chosenbeer. @sandradesa_oficial @dimelo_imorrivel">Copiar legenda</button></div></div><div class="leg"><span class="lb">Com o serviço</span><p>Os dez anos da @chosenbeer, com @sandradesa_oficial e @dimelo_imorrivel. Sábado, das 17h às 5h, no Ferro Velho do 4º Distrito.</p><div class="cp"><button data-c="Os dez anos da @chosenbeer, com @sandradesa_oficial e @dimelo_imorrivel. Sábado, das 17h às 5h, no Ferro Velho do 4º Distrito.">Copiar legenda</button></div></div>
- </div><div class="next" data-go="5"><span>A seguir</span>Antes de sair →</div></section><section class="pg" id="p5"><div class="trk"><div class="ln"></div><div class="dn" style="width:80.0%"></div>
-<div class="fc" style="left:80.0%"><img src="../convidados/dudabuchmann.jpg" alt=""></div></div><div class="wrap ph"><span class="lb">Antes de sair</span><span class="n">05 / 06</span></div>
+ </div><div class="next" data-go="6"><span>A seguir</span>Antes de sair →</div></section><section class="pg" id="p6"><div class="wrap ph" style="margin-top:78px"><span class="lb">Antes de sair</span><span class="n">06 / 08</span></div>
  <div class="wrap"><h2 class="sf" style="margin-top:26px">Antes de sair.</h2>
   <div style="margin-top:22px">
    <div class="kv"><span>Leve</span><b>Um documento com foto. A festa é só para maiores de 18 anos.</b></div>
-   <div class="kv"><span>Tempo</span><b>É um evento de rua, sem área coberta. <a href="https://www.google.com/search?q=previs%C3%A3o%20do%20tempo%20Porto%20Alegre%20s%C3%A1bado" target="_blank" style="border-bottom:1px solid #CFCBC3">Ver a previsão ↗</a></b></div>
    <div class="kv"><span>Chegue</span><b>A partir das 17h. Quem chega cedo evita fila.</b></div>
    <div class="kv"><span>Para comer</span><b>Panza Pizzeta e Zambrano Gastronomia</b></div>
    <div class="kv"><span>Amigos</span><b>Ingressos na Sympla até as 17h. Na porta, conforme a lotação.</b></div>
-  </div></div><div class="next" data-go="6"><span>A seguir</span>Fale com a gente →</div></section><section class="pg" id="p6"><div class="trk"><div class="ln"></div><div class="dn" style="width:100.0%"></div>
-<div class="fc" style="left:100.0%"><img src="../convidados/dudabuchmann.jpg" alt=""></div></div><div class="wrap ph"><span class="lb">Fale com a gente</span><span class="n">06 / 06</span></div>
+  </div></div><div class="next" data-go="7"><span>A seguir</span>Fotos e release →</div></section><section class="pg" id="p7"><div class="wrap ph" style="margin-top:78px"><span class="lb">Fotos e release</span><span class="n">07 / 08</span></div>
+ <div class="wrap"><h2 class="sf" style="margin-top:26px">Fotos<br>e release.</h2>
+  <p class="t" style="margin-top:12px">Para quem quiser contar a festa.</p>
+  <div style="margin-top:22px">
+   <a class="mt" href="https://docs.google.com/document/d/1N7zCxXmxeHTzuttr0uxHkDdSJr3KG9tp9QDFzV5vtVE/edit" target="_blank"><span class="lb">Release</span><b>Dez anos de Chosen, o texto completo ↗</b></a>
+   <a class="mt" href="https://drive.google.com/drive/folders/1WXP6sgJRAuJbeDXzhmu59LsnMXbqSyvt" target="_blank"><span class="lb">Fotos oficiais</span><b>Sandra Sá, Di Melo e a área externa ↗</b></a>
+   <div class="mt"><span class="lb">Fotos da festa</span><b>Chegam neste mesmo link depois da festa.</b></div>
+  </div></div><div class="next" data-go="8"><span>A seguir</span>Fale com a gente →</div></section><section class="pg" id="p8"><div class="wrap ph" style="margin-top:78px"><span class="lb">Fale com a gente</span><span class="n">08 / 08</span></div>
  <div class="wrap"><h2 class="sf" style="margin-top:26px">Precisa de algo<br>durante a festa?</h2>
-  <p class="t" style="margin-top:14px">É só chamar a equipe XARÃO. Depois da festa, as fotos chegam por aqui.</p></div>
+  <p class="t" style="margin-top:14px">É só chamar a equipe XARÃO. Obrigado por estar com a gente.</p></div>
  <div class="cc2"><div class="cc2m"><img class="cc2w" src="../img/xarao.png" alt="xarão"><p class="cc2s">Comunicação e Relações Públicas</p></div>
   <p class="cc2l">Atendimento na festa</p>
   <div class="cc2p">
@@ -200,8 +227,11 @@ body.print{overflow:auto}
  function go(i){S.scrollTo({left:i*S.clientWidth,behavior:'smooth'});var p=document.getElementById('p'+i);if(p)p.scrollTop=0}
  document.querySelectorAll('[data-go]').forEach(function(b){b.addEventListener('click',function(){go(+b.getAttribute('data-go'))})});
  function cur(){return Math.round(S.scrollLeft/S.clientWidth)}
- document.querySelectorAll('.arw').forEach(function(a){a.addEventListener('click',function(){go(Math.max(0,Math.min(6,cur()+(a.classList.contains('r')?1:-1))))})});
- document.addEventListener('keydown',function(k){if(k.key==='ArrowRight')go(Math.min(6,cur()+1));if(k.key==='ArrowLeft')go(Math.max(0,cur()-1))});
+ var T=document.getElementById('trk'),F=T.querySelector('.fc'),D=T.querySelector('.dn'),NP=S.children.length;
+ function mv(){var x=S.scrollLeft/S.clientWidth;T.classList.toggle('off',x<0.5);var w=T.clientWidth-56;var f=Math.max(0,Math.min(1,(x-1)/(NP-2)));F.style.left=(28+f*w)+'px';D.style.width=(f*w)+'px';F.style.transform='rotate('+((x%1)*30-15)*(x%1>0.02&&x%1<0.98?1:0)+'deg)'}
+ S.addEventListener('scroll',mv,{passive:true});mv();
+ document.querySelectorAll('.arw').forEach(function(a){a.addEventListener('click',function(){go(Math.max(0,Math.min(NP-1,cur()+(a.classList.contains('r')?1:-1))))})});
+ document.addEventListener('keydown',function(k){if(k.key==='ArrowRight')go(Math.min(NP-1,cur()+1));if(k.key==='ArrowLeft')go(Math.max(0,cur()-1))});
  document.querySelectorAll('button[data-c]').forEach(function(b){b.addEventListener('click',function(){
   var t=b.getAttribute('data-c'),l=b.textContent;
   function ok(){b.textContent='Copiado';b.classList.add('ok');setTimeout(function(){b.textContent=l;b.classList.remove('ok')},1600)}
