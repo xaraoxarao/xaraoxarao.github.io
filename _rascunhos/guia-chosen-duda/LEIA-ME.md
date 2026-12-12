@@ -39,3 +39,4 @@ Rascunho de trabalho (branch `rascunho-guia-chosen-duda`, NÃO publicado). Estad
 - 15h40: página 2 com texto novo. Ele proibiu "tudo pronto para você postar" (nunca usar). Nada de convite a postar na boas-vindas.
 - 15h45: botão da Sympla leva ao login e direto para Meus ingressos (nunca à página de compra do evento).
 - 15h50: PDF — Copiar abre o guia online na página 9 e cada @ abre o perfil no Instagram (no PDF não existe copiar). Release abre em modo leitura (/preview), sem pedir login.
+- 15h52: no PDF não há botão Copiar (não funciona em PDF); legendas com "segure o dedo no texto para copiar"; @ abrem o perfil. O guia que vai ao convidado é o link do site (as mesmas páginas); o PDF é a mesma peça, reserva sem internet.
