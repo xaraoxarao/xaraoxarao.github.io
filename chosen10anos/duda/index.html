@@ -2,195 +2,153 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Guia da festa · Dez anos de Chosen · Duda</title>
 <meta name="robots" content="noindex"><meta name="theme-color" content="#ffffff">
-<meta property="og:title" content="Duda, hoje é dia de festa"><meta property="og:description" content="Seu guia dos dez anos da Chosen.">
+<meta property="og:title" content="Duda, a noite é sua"><meta property="og:description" content="Seu guia dos dez anos da Chosen.">
 <meta property="og:image" content="https://xarao.com.br/chosen10anos/img/abertura.jpg">
 <link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
 @font-face{font-family:News;src:url(../fonts/newsreader.ttf);font-display:swap}
 @font-face{font-family:News;font-style:italic;src:url(../fonts/newsreader-italic.ttf);font-display:swap}
 @font-face{font-family:Hk;src:url(../fonts/hanken.ttf);font-display:swap}
-:root{--ink:#1E1D1B;--soft:#8A8780;--line:#E4E1DB;--acc:#A3292F;--s:.963}
-*{margin:0;padding:0;box-sizing:border-box}
+:root{--ink:#1E1D1B;--soft:#7E7B74;--line:#E6E3DD;--acc:#A3292F;--bar:env(safe-area-inset-bottom)}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html{background:#ECEAE6;-webkit-text-size-adjust:100%}
-body{font-family:Hk,Helvetica,Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;padding:calc(14px*var(--s)) 0 calc(40px*var(--s))}
+body{font-family:Hk,Helvetica,Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}img{display:block}
-.pw{width:calc(405px*var(--s));height:calc(720px*var(--s));margin:0 auto calc(14px*var(--s));overflow:hidden;box-shadow:0 1px 10px rgba(0,0,0,.06)}
-.pg{position:relative;width:405px;height:720px;background:#fff;overflow:hidden;transform:scale(var(--s));transform-origin:0 0;border-top:3px solid var(--acc)}
+.app{position:relative;max-width:480px;min-height:100vh;margin:0 auto;background:#fff;overflow-x:hidden}
 .sf{font-family:News,Georgia,serif;font-weight:300}
-.a{color:var(--acc)}
-.lb{display:block;font:500 7.5px/1.5 Hk;letter-spacing:.24em;text-transform:uppercase}
-.lb.s{color:var(--soft)}
-.hd{padding:26px 30px 0;font:500 6.5px/1.7 Hk;letter-spacing:.22em;text-transform:uppercase;color:var(--soft)}
-.hd span{display:block}.hd .a{color:var(--acc)}
-.in{padding:0 30px}
-h2.sf{font-size:36px;line-height:1.02;letter-spacing:-.02em;margin-top:10px}
-.tx{font:400 11.5px/1.62 Hk;color:#4A4843;margin-top:12px;max-width:300px}
-.tx .a{font-weight:500}
-.ph{width:100%;overflow:hidden;background:#222}
+.ct{padding:28px 24px 8px}
+.lb{display:block;font:600 11px/1.4 Hk;letter-spacing:.18em;text-transform:uppercase;color:var(--acc)}
+.gp{font:600 11px/1.4 Hk;letter-spacing:.18em;text-transform:uppercase;color:var(--soft);margin:28px 0 6px}
+h1.sf{font-size:40px;line-height:1.04;letter-spacing:-.02em}
+h2.sf{font-size:36px;line-height:1.05;letter-spacing:-.02em;margin-top:10px}
+.tx{font:400 17px/1.6 Hk;color:#3D3C39;margin-top:16px}
+.big{font-size:24px;line-height:1.2;margin-top:22px}
+/* início */
+#home{padding-bottom:calc(var(--bar) + 24px)}
+.hero{position:relative;height:52vh;min-height:340px;max-height:520px}
+.hero>img{width:100%;height:100%;object-fit:cover;object-position:55% 40%}
+.hero .sh{position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.45),transparent 35%)}
+.hero .tp{position:absolute;top:22px;left:0;right:0;text-align:center;color:#fff}
+.hero .tp img{width:120px;margin:0 auto}
+.hero .tp span{display:block;font:600 10px/1 Hk;letter-spacing:.3em;text-transform:uppercase;margin-top:10px}
+.me{display:flex;align-items:flex-end;gap:14px;padding:0 24px;margin-top:-48px;position:relative}
+.me img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 2px 12px rgba(0,0,0,.12)}
+.me a{font:600 14px/1 Hk;color:var(--acc);padding-bottom:12px}
+.wh{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px;padding-top:18px;border-top:1px solid var(--line)}
+.wh span{display:block;font:600 11px/1 Hk;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+.wh b{display:block;font-size:19px;line-height:1.25;margin-top:8px}
+.menu{margin-top:12px}
+.mi{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:76px;padding:14px 24px;border-top:1px solid var(--line)}
+.mi:last-child{border-bottom:1px solid var(--line)}
+.mi b{display:block;font-size:22px;line-height:1.2}
+.mi span{display:block;font:400 14px/1.4 Hk;color:var(--soft);margin-top:3px}
+.mi i{font:300 30px/1 News;color:var(--acc);font-style:normal}
+.mi:active{background:#F6F4F1}
+/* telas */
+.sc{position:fixed;top:0;bottom:0;left:50%;width:100%;max-width:480px;background:#fff;overflow-y:auto;-webkit-overflow-scrolling:touch;transform:translateX(100vw);transition:transform .32s cubic-bezier(.2,.8,.2,1);z-index:5;padding-bottom:calc(var(--bar) + 20px);margin-left:-240px}
+@media (max-width:480px){.sc{left:0;margin-left:0}}
+.sc.on{transform:translateX(0)}
+.tb{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;align-items:center;height:56px;padding:0 20px;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);font:600 13px/1 Hk;color:var(--soft)}
+.tb .bk{color:var(--acc);font-size:16px;padding:14px 0}
+.ph{height:38vh;min-height:240px;max-height:380px;overflow:hidden;background:#222}
 .ph img{width:100%;height:100%;object-fit:cover}
-.ph.duo{display:grid;grid-template-columns:1fr 1fr;gap:3px;background:#fff}
-/* capa */
-.cv{text-align:center;padding-top:34px}
-.cv h1{font-size:44px;line-height:1;letter-spacing:-.025em;margin-top:12px}
-.dt{font:400 10px/1 Hk;color:#4A4843;margin-top:14px}
-.cvf{position:absolute;left:0;right:0;bottom:26px;text-align:center;font:500 6.5px/1 Hk;letter-spacing:.24em;text-transform:uppercase;color:var(--soft)}
-/* boas-vindas */
-.me{display:flex;align-items:center;gap:14px}
-.me img{width:60px;height:60px;border-radius:50%;object-fit:cover}
-.me b{display:block;font-size:17px}.me em{display:block;font:italic 500 8.5px/1 Hk;color:var(--acc);margin-top:5px;font-style:normal}
-.wm{position:absolute;left:30px;bottom:72px;width:104px}
-/* chegada */
-.sub{font-size:17px;margin-top:10px}
-.lead{font-size:16px;line-height:1.35;margin-top:14px}
-.tg{font-style:italic;font-size:15px;color:var(--acc);margin-top:12px}
-.kv{display:grid;grid-template-columns:72px 1fr;gap:8px;margin-top:14px;align-items:baseline}
-.kv span{font:500 6.5px/1.6 Hk;letter-spacing:.22em;text-transform:uppercase;color:var(--acc)}
-.kv p{font:400 11px/1.55 Hk;color:#3A3936}
-.bt{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:20px}
-.pill{display:inline-block;background:var(--acc);color:#fff;font:500 9.5px/1 Hk;padding:10px 16px;border-radius:30px}
-.ln{font:500 9.5px/1 Hk;color:var(--acc)}
-.nt{font:400 9.5px/1.5 Hk;color:var(--soft);margin-top:14px}
-.ix{margin-top:8px}
-.ix a{display:block;font:300 13.5px/1.9 News;color:var(--ink)}
-.ix i{font:italic 300 10px/1 News;color:var(--acc);display:inline-block;width:24px}
-/* história */
-.q{font-style:italic;font-size:17.5px;line-height:1.35;margin-top:20px;color:var(--acc);max-width:320px}
-.qa{font:italic 300 12px/1 News;margin-top:12px}
-.qa span{font:500 6.5px/1 Hk;letter-spacing:.22em;text-transform:uppercase;color:var(--soft);font-style:normal;margin-left:8px}
-/* palco */
-.gp{margin-top:12px;margin-bottom:1px}
-.at{display:grid;grid-template-columns:44px 1fr;gap:6px;padding:3.5px 0}
-.at i{font:italic 300 13.5px/1.25 News;color:var(--acc)}
-.at b{display:block;font-size:14px;line-height:1.25}
-.at em{display:block;font:400 9.5px/1.45 Hk;color:#5A5852;font-style:normal}
-.at a{display:inline-block;font:500 7.5px/1 Hk;letter-spacing:.06em;border-bottom:1px solid #CFCBC3;padding-bottom:2px;margin-top:1px}
-/* curiosidades */
-.cu{display:grid;grid-template-columns:26px 1fr;margin-top:12px}
-.cu i{font:italic 300 13px/1.3 News;color:var(--acc)}
-.cu b{font-size:14.5px;line-height:1.25;display:block}
-.cu p{font:400 10px/1.5 Hk;color:#5A5852;margin-top:2px}
-/* postar */
-.kv.cp{margin-top:18px}
-.kv.cp .big{font-size:15.5px;line-height:1.35;color:var(--ink)}
-.kv.cp .big.a{color:var(--acc)}
-.kv.cp button{margin-top:8px;background:none;border:0;border-bottom:1px solid var(--acc);color:var(--acc);font:500 8.5px/1 Hk;padding:0 0 3px;cursor:pointer}
-.kv.cp button.ok{border-color:var(--ink);color:var(--ink)}
-/* depois */
-.ct{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}
-.ct b{display:block;font-size:16px}
-.ct span{display:block;font:400 8.5px/1.4 Hk;color:var(--soft);margin-top:3px}
-.ct a{display:inline-block;font:500 9px/1 Hk;color:var(--acc);margin-top:7px}
-.sig{position:absolute;left:30px;bottom:74px}
-.sig img{width:168px}
-.sig p{font:400 8.5px/1 Hk;color:#6b6b6b;margin-top:9px}
-/* rodapé com o rostinho */
-.ft{position:absolute;left:30px;right:30px;bottom:20px;display:flex;align-items:center;gap:14px;font:500 6.5px/1 Hk;letter-spacing:.22em;text-transform:uppercase;color:var(--soft)}
-.ft .tr{position:relative;flex:1;height:1px;background:var(--line)}
-.ft .tr i{position:absolute;left:0;top:0;height:1px;background:var(--ink)}
-.ft .tr b{position:absolute;top:-13px;max-left:0;width:26px;height:26px;margin-left:-13px;border-radius:50%;overflow:hidden;border:2px solid #fff;box-shadow:0 0 0 1px #CFCBC3}
-.ft .tr b img{width:100%;height:100%;object-fit:cover}
-@media print{html,body{background:#fff;padding:0}.pw{margin:0;box-shadow:none;width:405px;height:720px;page-break-after:always}.pg{transform:none}}
-body.pdf{background:#fff;padding:0}body.pdf .pw{margin:0;box-shadow:none}
-</style></head><body><div class="pw"><section class="pg" id="p1">
- <div class="ph" style="height:452px"><img src="../img/abertura.jpg" alt="" style="object-position:55% 40%"></div>
- <div class="cv"><span class="lb a">Guia da festa</span>
-  <h1 class="sf">Dez anos<br>de Chosen</h1>
-  <p class="tg sf">Dez anos cabem em doze horas.</p>
-  <p class="dt">Sábado, 12 de dezembro</p></div>
- <p class="cvf">Para Duda Buchmann</p>
-</section></div><div class="pw"><section class="pg" id="p2"><div class="hd"><span class="a">Dez anos de Chosen</span><span>Ferro Velho do 4º Distrito · Porto Alegre</span></div>
- <div class="in" style="padding-top:34px">
-  <a class="me" href="https://instagram.com/dudabuchmann" target="_blank" rel="noopener"><img src="../convidados/dudabuchmann.jpg" alt=""><span><b class="sf">Duda Buchmann</b><em>@dudabuchmann ↗</em></span></a>
-  <span class="lb a" style="margin-top:44px">Boas-vindas</span>
-  <h2 class="sf">Duda,<br>a noite é sua.</h2>
-  <p class="tx"><span class="a">Faz dez anos que a Chosen junta gente em volta de uma cerveja.</span> Hoje ela devolve o carinho na rua, com Sandra Sá, Di Melo e a pista acesa até quase o dia clarear.</p>
-  <p class="tx">A gente separou tudo aqui, para você só aproveitar.</p>
+.b1,.b2,.b3{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;border-radius:12px;font:600 16px/1 Hk;margin-top:12px;cursor:pointer}
+.b1{background:var(--acc);color:#fff;margin-top:24px}
+.b2{border:1.5px solid var(--ink);background:#fff;color:var(--ink)}
+.b2.ok{background:var(--ink);color:#fff}
+.b3{width:auto;min-height:44px;padding:0 18px;margin:0;border:1.5px solid var(--acc);color:var(--acc)}
+.kv{margin-top:26px}
+.kv span{display:block;font:600 11px/1.4 Hk;letter-spacing:.16em;text-transform:uppercase;color:var(--acc)}
+.kv p{font:400 17px/1.55 Hk;color:#3D3C39;margin-top:6px}
+blockquote{font-style:italic;font-size:24px;line-height:1.35;color:var(--acc);margin-top:26px}
+.by{font:600 12px/1.4 Hk;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin-top:12px}
+.at{display:grid;grid-template-columns:62px 1fr;gap:8px;padding:16px 0;border-top:1px solid var(--line)}
+.at i{font:italic 300 21px/1.2 News;color:var(--acc)}
+.at b{display:block;font-size:22px;line-height:1.2}
+.at p{font:400 15px/1.5 Hk;color:#55534F;margin-top:4px}
+.lk{display:inline-flex;align-items:center;min-height:40px;font:600 14px/1 Hk;color:var(--acc)}
+.cu{display:grid;grid-template-columns:36px 1fr;padding:18px 0;border-top:1px solid var(--line)}
+.cu:first-of-type{margin-top:18px}
+.cu i{font:italic 300 19px/1.3 News;color:var(--acc)}
+.cu b{display:block;font-size:21px;line-height:1.25}
+.cu p{font:400 16px/1.55 Hk;color:#55534F;margin-top:6px}
+.cp{margin-top:26px;padding-top:18px;border-top:1px solid var(--line)}
+.cp span{display:block;font:600 11px/1.4 Hk;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+.cp p{font-size:21px;line-height:1.4;margin-top:8px}.cp p.ac{color:var(--acc)}
+.pp{display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
+.pp b{display:block;font-size:21px}.pp span{display:block;font:400 14px/1.4 Hk;color:var(--soft);margin-top:2px}
+.sig{padding-top:40px}.sig img{width:150px}.sig p{font:400 13px/1 Hk;color:#6b6b6b;margin-top:10px}
+.nx{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:36px 24px 0;padding:18px 20px;border-radius:14px;background:#F4F2EE}
+.nx span{display:block;font:600 11px/1 Hk;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);width:100%}
+.nx b{font-size:20px;line-height:1.2;flex:1}.nx{flex-wrap:wrap}.nx i{font:300 30px/1 News;color:var(--acc);font-style:normal}
+/* barra fixa */
+.bar{position:fixed;left:50%;bottom:0;width:100%;max-width:480px;transform:translateX(-50%);z-index:9;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid var(--line)}
+.bar a{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:12px;font:600 15px/1 Hk;border:1.5px solid var(--ink)}
+.bar a.u{background:var(--acc);border-color:var(--acc);color:#fff}
+@media (min-width:600px){html{background:#E4E1DB}.app{box-shadow:0 0 40px rgba(0,0,0,.08)}}
+</style></head><body><div class="app">
+<main id="home">
+ <div class="hero"><img src="../img/abertura.jpg" alt=""><div class="sh"></div><div class="tp"><img src="../img/xarao-branco.png" alt="xarão"><span>Guia da festa</span></div></div>
+ <div class="me"><img src="../convidados/dudabuchmann.jpg" alt=""><a href="https://instagram.com/dudabuchmann" target="_blank" rel="noopener">@dudabuchmann</a></div>
+ <div class="ct" style="padding-top:14px">
+  <h1 class="sf">Duda,<br>a noite é sua.</h1>
+  <p class="tx">Faz dez anos que a Chosen junta gente em volta de uma cerveja. Hoje ela devolve o carinho na rua, com Sandra Sá, Di Melo e a pista acesa até quase o dia clarear. Seja bem-vinda.</p>
+  <div class="wh"><div><span>Quando</span><b class="sf">Hoje, a partir das 17h</b></div><div><span>Onde</span><b class="sf">Ferro Velho do 4º Distrito</b></div></div>
  </div>
- <img class="wm" src="../img/xarao.png" alt="xarão">
- <div class="ft"><span>Guia da festa</span><div class="tr"><i style="width:0.0%"></i><b style="left:0.0%"><img src="../convidados/dudabuchmann.jpg" alt=""></b></div><span>02 / 09</span></div></section></div><div class="pw"><section class="pg" id="p3"><div class="hd"><span class="a">Dez anos de Chosen</span><span>Ferro Velho do 4º Distrito · Porto Alegre</span></div>
- <div class="in" style="padding-top:30px">
-  <span class="lb a">Sua chegada · a partir das 17h</span>
-  <h2 class="sf">Para chegar<br>sem pensar.</h2>
-  <p class="sub sf">Ferro Velho do 4º Distrito</p>
-  <div class="kv"><span>Endereço</span><p>Rua Doutor João Inácio, 145<br>Navegantes, Porto Alegre</p></div>
-  <div class="kv"><span>Ingresso</span><p>Já está no app da Sympla.</p></div>
-  <div class="kv"><span>Dica</span><p>Quem chega cedo pega o pôr do sol na rua.</p></div>
-  <div class="bt"><a class="pill" href="https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff%5Bnickname%5D=Ferro%20Velho%20do%204%C2%BA%20Distrito&dropoff%5Bformatted_address%5D=Rua%20Doutor%20Jo%C3%A3o%20In%C3%A1cio%2C%20145%2C%20Navegantes%2C%20Porto%20Alegre" target="_blank" rel="noopener">Pedir Uber</a><a class="ln" href="https://www.google.com/maps/search/?api=1&query=Rua%20Doutor%20Jo%C3%A3o%20In%C3%A1cio%2C%20145%2C%20Navegantes%2C%20Porto%20Alegre" target="_blank" rel="noopener">Abrir no mapa ↗</a><a class="ln" href="https://www.sympla.com.br/" target="_blank" rel="noopener">Abrir a Sympla ↗</a></div>
-  <span class="lb s" style="margin-top:30px">Neste guia</span>
-  <div class="ix"><a href="#p4"><i>04</i>Duas festas numa noite só</a><a href="#p5"><i>05</i>Tudo começou com uma cerveja</a><a href="#p6"><i>06</i>Do pôr do sol à pista</a><a href="#p7"><i>07</i>Para puxar papo na fila do bar</a><a href="#p8"><i>08</i>Postou? Marca a Chosen</a><a href="#p9"><i>09</i>A noite continua aqui</a></div>
- </div>
- <div class="ft"><span>Guia da festa</span><div class="tr"><i style="width:13.4%"></i><b style="left:13.4%"><img src="../convidados/dudabuchmann.jpg" alt=""></b></div><span>03 / 09</span></div></section></div><div class="pw"><section class="pg" id="p4">
- <div class="ph" style="height:300px"><img src="../img/area-externa.jpg" alt="" style="object-position:50% 45%"></div>
- <div class="in" style="padding-top:26px">
-  <span class="lb a">A noite · das 17h às 5h</span>
-  <h2 class="sf">Duas festas<br>numa noite só.</h2>
-  <div class="kv" style="margin-top:20px"><span>A rua</span><p>Das 17h à meia-noite, os shows ao ar livre. Di Melo sobe ao palco às 19h30, com o fim de tarde.</p></div>
-  <div class="kv"><span>A pista</span><p>Da meia-noite às 5h, o after, para quem não quer que acabe.</p></div>
-  <div class="kv"><span>Para comer</span><p>Panza Pizzeta e Zambrano Gastronomia.</p></div>
- </div>
- <div class="ft"><span>Guia da festa</span><div class="tr"><i style="width:26.9%"></i><b style="left:26.9%"><img src="../convidados/dudabuchmann.jpg" alt=""></b></div><span>04 / 09</span></div></section></div><div class="pw"><section class="pg" id="p5">
- <div class="ph" style="height:282px"><img src="../img/bandeira.jpg" alt="" style="object-position:50% 42%"></div>
- <div class="in" style="padding-top:26px">
-  <span class="lb a">Dez anos</span>
-  <h2 class="sf">Tudo começou<br>com uma cerveja.</h2>
-  <p class="tx">Era 2016 quando a Chosen começou a fazer cerveja em Porto Alegre. Vieram o Estreito, no Bom Fim, e o Largo, no 4º Distrito, e com eles um público que virou parte da casa.</p>
-  <p class="tx">Para comemorar, os sócios foram atrás de um sonho antigo: Sandra Sá e Di Melo na mesma noite.</p>
-  <p class="q sf">“Chegar aos dez anos é o reconhecimento do público que constrói essa história com a gente.”</p>
-  <p class="qa">Marcelo Caselli <span>Sócio-fundador</span></p>
- </div>
- <div class="ft"><span>Guia da festa</span><div class="tr"><i style="width:40.3%"></i><b style="left:40.3%"><img src="../convidados/dudabuchmann.jpg" alt=""></b></div><span>05 / 09</span></div></section></div><div class="pw"><section class="pg" id="p6">
- <div class="ph duo" style="height:136px"><img src="../img/a-dimelo.jpg" alt="Di Melo" style="object-position:50% 35%"><img src="../img/a-sandra.jpg" alt="Sandra Sá" style="object-position:50% 25%"></div>
- <div class="in" style="padding-top:16px">
-  <span class="lb a">Quem sobe ao palco</span>
-  <h2 class="sf" style="font-size:30px">Do pôr do sol à pista.</h2>
-  <span class="lb s gp">Na rua · das 17h à meia-noite</span>
-  <div class="at"><i class="sf">17h</i><div><b class="sf">DJ Daniel Tamenpi</b><em>Abre a festa e toca nos intervalos.</em><a href="https://open.spotify.com/search/Daniel%20Tamenpi" target="_blank" rel="noopener">Ouvir antes ↗</a></div></div>
-  <div class="at"><i class="sf">18h</i><div><b class="sf">Voluminho</b><em>Estreia em quinteto, com Javi Contrera no sax.</em><a href="https://open.spotify.com/search/Voluminho" target="_blank" rel="noopener">Ouvir antes ↗</a></div></div>
-  <div class="at"><i class="sf">19h30</i><div><b class="sf">Di Melo e Volumão</b><em>Com a Voluminho, sopros e percussão.</em><a href="https://open.spotify.com/search/Di%20Melo%20Kilari%C3%B4" target="_blank" rel="noopener">Ouvir antes ↗</a></div></div>
-  <div class="at"><i class="sf">21h</i><div><b class="sf">Sandra Sá</b><em>“Olhos Coloridos”, “Vale Tudo”, “Joga Fora”.</em><a href="https://open.spotify.com/search/Sandra%20de%20S%C3%A1%20Olhos%20Coloridos" target="_blank" rel="noopener">Ouvir antes ↗</a></div></div>
-  <div class="at"><i class="sf">22h30</i><div><b class="sf">Novo Extima</b><em>O pagode da Restinga fecha a rua.</em><a href="https://open.spotify.com/search/Novo%20Extima" target="_blank" rel="noopener">Ouvir antes ↗</a></div></div>
-  <span class="lb s gp">Na pista · da meia-noite às 5h</span>
-  <div class="at"><i class="sf">0h</i><div><b class="sf">Transpira</b><em>O duo abre o after.</em><a href="https://open.spotify.com/search/Transpira" target="_blank" rel="noopener">Ouvir antes ↗</a></div></div>
-  <div class="at"><i class="sf">2h</i><div><b class="sf">Vinezito, Conci e Viti</b><em>Os residentes do Largo.</em><a href="https://open.spotify.com/search/Vinezito" target="_blank" rel="noopener">Ouvir antes ↗</a></div></div>
- </div>
- <div class="ft"><span>Guia da festa</span><div class="tr"><i style="width:53.7%"></i><b style="left:53.7%"><img src="../convidados/dudabuchmann.jpg" alt=""></b></div><span>06 / 09</span></div></section></div><div class="pw"><section class="pg" id="p7">
- <div class="ph" style="height:210px"><img src="../img/pista.jpg" alt="" style="object-position:50% 38%"></div>
- <div class="in" style="padding-top:22px">
-  <span class="lb a">Curiosidades</span>
-  <h2 class="sf" style="font-size:30px">Para puxar papo<br>na fila do bar.</h2>
-  <div class="cu"><i class="sf">01</i><div><b class="sf">“Olhos Coloridos” não é dela</b><p>É de Macau. Sandra gravou em 1982 e fez dela um clássico.</p></div></div>
-  <div class="cu"><i class="sf">02</i><div><b class="sf">Os pais de Cazuza</b><p>Quem inscreveu Sandra no Festival MPB da Globo, em 1980, foram João e Lucinha Araújo.</p></div></div>
-  <div class="cu"><i class="sf">03</i><div><b class="sf">O disco de 1975</b><p>A estreia de Di Melo tem Hermeto Pascoal e virou cult nas mãos de DJs, décadas depois.</p></div></div>
-  <div class="cu"><i class="sf">04</i><div><b class="sf">Por que “Imorrível”</b><p>Vem do documentário sobre ele. Daí o @dimelo_imorrivel.</p></div></div>
- </div>
- <div class="ft"><span>Guia da festa</span><div class="tr"><i style="width:67.1%"></i><b style="left:67.1%"><img src="../convidados/dudabuchmann.jpg" alt=""></b></div><span>07 / 09</span></div></section></div><div class="pw"><section class="pg" id="p8">
- <div class="ph" style="height:282px"><img src="../img/festa-faixa.jpg" alt="" style="object-position:50% 40%"></div>
- <div class="in" style="padding-top:26px">
-  <span class="lb a">Para postar e marcar</span>
-  <h2 class="sf">Postou?<br>Marca a Chosen.</h2>
-  <p class="tx">A legenda já vem pronta. É só copiar.</p>
-    <div class="kv cp"><span>A festa</span><div><p class="sf big">Dez anos da Chosen, com Sandra Sá e Di Melo, no Ferro Velho do 4º Distrito.</p><button data-c="Dez anos da Chosen, com Sandra Sá e Di Melo, no Ferro Velho do 4º Distrito.">Copiar</button></div></div>
-  <div class="kv cp"><span>Marque</span><div><p class="sf big a">@chosenbeer<br>@sandradesa_oficial<br>@dimelo_imorrivel</p><button data-c="@chosenbeer @sandradesa_oficial @dimelo_imorrivel">Copiar os @</button></div></div>
- </div>
- <div class="ft"><span>Guia da festa</span><div class="tr"><i style="width:80.6%"></i><b style="left:80.6%"><img src="../convidados/dudabuchmann.jpg" alt=""></b></div><span>08 / 09</span></div></section></div><div class="pw"><section class="pg" id="p9"><div class="hd"><span class="a">Dez anos de Chosen</span><span>Ferro Velho do 4º Distrito · Porto Alegre</span></div>
- <div class="in" style="padding-top:30px">
-  <span class="lb a">Fotos e imprensa</span>
-  <h2 class="sf">A noite<br>continua aqui.</h2>
-  <p class="tx">Depois da festa, as fotos oficiais chegam neste mesmo link, para baixar e postar. O release já está à mão.</p>
-  <div class="bt"><a class="pill" href="https://docs.google.com/document/d/1N7zCxXmxeHTzuttr0uxHkDdSJr3KG9tp9QDFzV5vtVE/edit" target="_blank" rel="noopener">Acessar o release ↗</a><a class="ln" href="https://drive.google.com/drive/folders/1WXP6sgJRAuJbeDXzhmu59LsnMXbqSyvt" target="_blank" rel="noopener">Fotos de divulgação ↗</a></div>
-  <span class="lb s" style="margin-top:38px">Atendimento na festa</span>
-  <div class="ct"><div><b class="sf">Rogério Potter</b><span>Relações públicas</span><a href="https://wa.me/5551994384419" target="_blank" rel="noopener">WhatsApp ↗</a></div><div><b class="sf">Xarão</b><span>Direção</span><a href="https://wa.me/5521975211952" target="_blank" rel="noopener">WhatsApp ↗</a></div></div>
- </div>
- <div class="sig"><img src="../img/xarao.png" alt="xarão"><p>Comunicação e Relações Públicas</p></div>
- <div class="ft"><span>Guia da festa</span><div class="tr"><i style="width:94.0%"></i><b style="left:94.0%"><img src="../convidados/dudabuchmann.jpg" alt=""></b></div><span>09 / 09</span></div></section></div><script>
+ <nav class="menu"><p class="gp" style="padding:0 24px">Neste guia</p><a class="mi" href="#chegada"><div><b class="sf">Para chegar sem pensar</b><span>Endereço, Uber e ingresso</span></div><i>›</i></a><a class="mi" href="#noite"><div><b class="sf">Duas festas numa noite só</b><span>Como a noite acontece</span></div><i>›</i></a><a class="mi" href="#dezanos"><div><b class="sf">Tudo começou com uma cerveja</b><span>A história dos dez anos</span></div><i>›</i></a><a class="mi" href="#palco"><div><b class="sf">Do pôr do sol à pista</b><span>Horários e quem toca</span></div><i>›</i></a><a class="mi" href="#show"><div><b class="sf">Antes do show</b><span>Quatro histórias para chegar sabendo</span></div><i>›</i></a><a class="mi" href="#postar"><div><b class="sf">Para postar</b><span>Legenda e marcações prontas</span></div><i>›</i></a><a class="mi" href="#depois"><div><b class="sf">A noite continua aqui</b><span>Fotos, release e contatos</span></div><i>›</i></a></nav>
+ <div class="sig" style="padding:8px 24px 0"><img src="../img/xarao.png" alt="xarão"><p>Comunicação e Relações Públicas</p></div>
+</main>
+<section class="sc" id="s-chegada"><header class="tb"><a href="#" class="bk">‹ Voltar</a><span>1 de 7</span></header>
+<div class="ph"><img src="../img/rua.jpg" alt="" style="object-position:50% 60%"></div><div class="ct"><span class="lb">Sua chegada</span><h2 class="sf">Para chegar<br>sem pensar.</h2>
+<p class="big sf">Ferro Velho do 4º Distrito</p><p class="tx">Rua Doutor João Inácio, 145<br>Navegantes, Porto Alegre</p>
+<a class="b1" href="https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff%5Bnickname%5D=Ferro%20Velho%20do%204%C2%BA%20Distrito&dropoff%5Bformatted_address%5D=Rua%20Doutor%20Jo%C3%A3o%20In%C3%A1cio%2C%20145%2C%20Navegantes%2C%20Porto%20Alegre" target="_blank" rel="noopener">Pedir Uber até lá</a><a class="b2" href="https://www.google.com/maps/search/?api=1&query=Rua%20Doutor%20Jo%C3%A3o%20In%C3%A1cio%2C%20145%2C%20Navegantes%2C%20Porto%20Alegre" target="_blank" rel="noopener">Abrir no mapa</a>
+<div class="kv"><span>Ingresso</span><p>Já está no app da Sympla, no seu e-mail.</p></div><a class="b2" href="https://www.sympla.com.br/" target="_blank" rel="noopener">Abrir a Sympla</a>
+<div class="kv"><span>Dica</span><p>Os portões abrem às 17h. Quem chega cedo pega o pôr do sol na rua.</p></div></div><a class="nx" href="#noite"><span>A seguir</span><b class="sf">Duas festas numa noite só</b><i>›</i></a></section><section class="sc" id="s-noite"><header class="tb"><a href="#" class="bk">‹ Voltar</a><span>2 de 7</span></header>
+<div class="ph"><img src="../img/area-externa.jpg" alt="" style="object-position:50% 45%"></div><div class="ct"><span class="lb">A noite · das 17h às 5h</span><h2 class="sf">Duas festas<br>numa noite só.</h2>
+<div class="kv"><span>A rua · 17h à 0h</span><p>Os shows, ao ar livre. Di Melo sobe ao palco às 19h30, com o fim de tarde, e Sandra Sá às 21h.</p></div>
+<div class="kv"><span>A pista · 0h às 5h</span><p>O after, para quem não quer que acabe.</p></div>
+<div class="kv"><span>Para comer</span><p>Panza Pizzeta e Zambrano Gastronomia.</p></div></div><a class="nx" href="#dezanos"><span>A seguir</span><b class="sf">Tudo começou com uma cerveja</b><i>›</i></a></section><section class="sc" id="s-dezanos"><header class="tb"><a href="#" class="bk">‹ Voltar</a><span>3 de 7</span></header>
+<div class="ph"><img src="../img/bandeira.jpg" alt="" style="object-position:50% 40%"></div><div class="ct"><span class="lb">Dez anos</span><h2 class="sf">Tudo começou<br>com uma cerveja.</h2>
+<p class="tx">Era 2016 quando a Chosen começou a fazer cerveja em Porto Alegre. Vieram o Estreito, no Bom Fim, e o Largo, no 4º Distrito, e com eles um público que virou parte da casa.</p>
+<p class="tx">Para comemorar, os sócios foram atrás de um sonho antigo: Sandra Sá e Di Melo na mesma noite.</p>
+<blockquote class="sf">“Chegar aos dez anos é o reconhecimento do público que constrói essa história com a gente.”</blockquote><p class="by">Marcelo Caselli, sócio-fundador</p></div><a class="nx" href="#palco"><span>A seguir</span><b class="sf">Do pôr do sol à pista</b><i>›</i></a></section><section class="sc" id="s-palco"><header class="tb"><a href="#" class="bk">‹ Voltar</a><span>4 de 7</span></header>
+<div class="ph"><img src="../img/a-dimelo.jpg" alt="" style="object-position:50% 35%"></div><div class="ct"><span class="lb">Quem sobe ao palco</span><h2 class="sf">Do pôr do sol<br>à pista.</h2>
+<p class="gp">Na rua · das 17h à meia-noite</p>
+<div class="at"><i class="sf">17h</i><div><b class="sf">DJ Daniel Tamenpi</b><p>Abre a festa e toca nos intervalos.</p><a class="lk" href="https://open.spotify.com/search/Daniel%20Tamenpi" target="_blank" rel="noopener">▶ Ouvir antes</a></div></div>
+<div class="at"><i class="sf">18h</i><div><b class="sf">Voluminho</b><p>Estreia em quinteto, com Javi Contrera no sax.</p><a class="lk" href="https://open.spotify.com/search/Voluminho" target="_blank" rel="noopener">▶ Ouvir antes</a></div></div>
+<div class="at"><i class="sf">19h30</i><div><b class="sf">Di Melo e Volumão</b><p>Com a Voluminho, sopros e percussão.</p><a class="lk" href="https://open.spotify.com/search/Di%20Melo%20Kilari%C3%B4" target="_blank" rel="noopener">▶ Ouvir antes</a></div></div>
+<div class="at"><i class="sf">21h</i><div><b class="sf">Sandra Sá</b><p>“Olhos Coloridos”, “Vale Tudo”, “Joga Fora”.</p><a class="lk" href="https://open.spotify.com/search/Sandra%20de%20S%C3%A1%20Olhos%20Coloridos" target="_blank" rel="noopener">▶ Ouvir antes</a></div></div>
+<div class="at"><i class="sf">22h30</i><div><b class="sf">Novo Extima</b><p>O pagode da Restinga fecha a rua.</p><a class="lk" href="https://open.spotify.com/search/Novo%20Extima" target="_blank" rel="noopener">▶ Ouvir antes</a></div></div>
+<p class="gp">Na pista · da meia-noite às 5h</p>
+<div class="at"><i class="sf">0h</i><div><b class="sf">Transpira</b><p>O duo abre o after.</p><a class="lk" href="https://open.spotify.com/search/Transpira" target="_blank" rel="noopener">▶ Ouvir antes</a></div></div>
+<div class="at"><i class="sf">2h</i><div><b class="sf">Vinezito, Conci e Viti</b><p>Os residentes do Largo, até as 5h.</p><a class="lk" href="https://open.spotify.com/search/Vinezito" target="_blank" rel="noopener">▶ Ouvir antes</a></div></div></div><a class="nx" href="#show"><span>A seguir</span><b class="sf">Antes do show</b><i>›</i></a></section><section class="sc" id="s-show"><header class="tb"><a href="#" class="bk">‹ Voltar</a><span>5 de 7</span></header>
+<div class="ph"><img src="../img/a-sandra.jpg" alt="" style="object-position:50% 25%"></div><div class="ct"><span class="lb">Antes do show</span><h2 class="sf">Para chegar<br>no show sabendo.</h2>
+<p class="tx">Quatro histórias de quem sobe ao palco hoje.</p>
+<div class="cu"><i class="sf">01</i><div><b class="sf">“Olhos Coloridos” não é dela</b><p>É de Macau. Sandra gravou em 1982 e fez dela um clássico. Quando tocar, todo mundo canta.</p></div></div>
+<div class="cu"><i class="sf">02</i><div><b class="sf">Os padrinhos de Sandra</b><p>Quem inscreveu Sandra no Festival MPB da Globo, em 1980, foram João e Lucinha Araújo, os pais de Cazuza.</p></div></div>
+<div class="cu"><i class="sf">03</i><div><b class="sf">O disco de 1975</b><p>A estreia de Di Melo tem Hermeto Pascoal e virou cult nas mãos de DJs, décadas depois.</p></div></div>
+<div class="cu"><i class="sf">04</i><div><b class="sf">Por que “Imorrível”</b><p>É o nome do documentário sobre ele. Daí o @dimelo_imorrivel.</p></div></div></div><a class="nx" href="#postar"><span>A seguir</span><b class="sf">Para postar</b><i>›</i></a></section><section class="sc" id="s-postar"><header class="tb"><a href="#" class="bk">‹ Voltar</a><span>6 de 7</span></header>
+<div class="ph"><img src="../img/pista.jpg" alt="" style="object-position:50% 38%"></div><div class="ct"><span class="lb">Se quiser compartilhar</span><h2 class="sf">Para postar.</h2>
+<p class="tx">Se a noite render um post, deixamos a legenda e as marcações prontas. Toque para copiar.</p>
+<div class="cp"><span>Legenda</span><p class="sf">Dez anos da Chosen, com Sandra Sá e Di Melo, no Ferro Velho do 4º Distrito.</p><button class="b2" data-c="Dez anos da Chosen, com Sandra Sá e Di Melo, no Ferro Velho do 4º Distrito.">Copiar a legenda</button></div>
+<div class="cp"><span>Marcações</span><p class="sf ac">@chosenbeer<br>@sandradesa_oficial<br>@dimelo_imorrivel</p><button class="b2" data-c="@chosenbeer @sandradesa_oficial @dimelo_imorrivel">Copiar as marcações</button></div></div><a class="nx" href="#depois"><span>A seguir</span><b class="sf">A noite continua aqui</b><i>›</i></a></section><section class="sc" id="s-depois"><header class="tb"><a href="#" class="bk">‹ Voltar</a><span>7 de 7</span></header>
+<div class="ct"><span class="lb">Fotos e imprensa</span><h2 class="sf">A noite<br>continua aqui.</h2>
+<p class="tx">Depois da festa, as fotos oficiais chegam neste mesmo link, para baixar e postar.</p>
+<a class="b1" href="https://docs.google.com/document/d/1N7zCxXmxeHTzuttr0uxHkDdSJr3KG9tp9QDFzV5vtVE/edit" target="_blank" rel="noopener">Ler o release</a><a class="b2" href="https://drive.google.com/drive/folders/1WXP6sgJRAuJbeDXzhmu59LsnMXbqSyvt" target="_blank" rel="noopener">Fotos de divulgação</a>
+<p class="gp" style="margin-top:36px">Precisa de algo durante a festa?</p>
+<div class="pp"><div><b class="sf">Rogério Potter</b><span>Relações públicas</span></div><a class="b3" href="https://wa.me/5551994384419" target="_blank" rel="noopener">WhatsApp</a></div>
+<div class="pp"><div><b class="sf">Xarão</b><span>Direção</span></div><a class="b3" href="https://wa.me/5521975211952" target="_blank" rel="noopener">WhatsApp</a></div>
+<div class="sig"><img src="../img/xarao.png" alt="xarão"><p>Comunicação e Relações Públicas</p></div></div><a class="nx" href="#"><span>Voltar ao início</span><b class="sf">Guia da festa</b><i>›</i></a></section>
+
+</div><script>
 (function(){
- var pdf=/[?&]pdf/.test(location.search);if(pdf)document.body.classList.add('pdf');
- function fit(){var s=pdf?1:Math.min((window.innerWidth-(window.innerWidth>600?0:0))/405,(window.innerWidth>600?(window.innerHeight-28)/720:9));if(window.innerWidth<=600)s=window.innerWidth/405;document.documentElement.style.setProperty('--s',s)}
- fit();window.addEventListener('resize',fit);
- document.querySelectorAll('.ix a').forEach(function(a){a.addEventListener('click',function(ev){var t=document.querySelector(a.getAttribute('href'));if(t){ev.preventDefault();t.parentNode.scrollIntoView({behavior:'smooth'})}})});
+ var S=document.querySelectorAll('.sc');
+ function go(){var h=location.hash.slice(1);S.forEach(function(s){var on=s.id==='s-'+h;s.classList.toggle('on',on);if(on)s.scrollTop=0});document.body.style.overflow=h?'hidden':''}
+ window.addEventListener('hashchange',go);go();
+ document.querySelectorAll('.bk').forEach(function(a){a.addEventListener('click',function(ev){ev.preventDefault();if(history.length>1&&document.referrer.indexOf(location.host)>-1){history.back()}else{location.hash=''}})});
  document.querySelectorAll('button[data-c]').forEach(function(b){b.addEventListener('click',function(){
   var t=b.getAttribute('data-c'),l=b.textContent;
-  function ok(){b.textContent='Copiado';b.classList.add('ok');setTimeout(function(){b.textContent=l;b.classList.remove('ok')},1600)}
+  function ok(){b.textContent='Copiado ✓';b.classList.add('ok');setTimeout(function(){b.textContent=l;b.classList.remove('ok')},1800)}
   function fb(){var x=document.createElement('textarea');x.value=t;document.body.appendChild(x);x.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(x);ok()}
   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,fb)}else fb();
  })});
