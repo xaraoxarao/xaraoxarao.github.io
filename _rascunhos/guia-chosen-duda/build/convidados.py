@@ -28,5 +28,6 @@ G = [
 X = [
  ("greenga","Greenga","Greenga","_greenga",True),  # foto: print do Instagram mandado por ele (Paola Salerno Troian)
  ("potter","Rogério Potter","Potter","rogeriopotter",False),
+ ("debora","Debora Salvi","Debora","deborista",True),  # foto: print do Instagram mandado por ele
 ]
 # R. Dalla = Rafael Dalla (planilha DE RUA_Lançamento 99 no Drive)
