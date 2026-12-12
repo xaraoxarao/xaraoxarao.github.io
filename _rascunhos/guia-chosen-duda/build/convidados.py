@@ -26,7 +26,7 @@ G = [
 ]
 # extras sem foto (foto=None): (slug, nome, primeiro, handle ou None, fem)
 X = [
- ("greenga","Greenga","Greenga",None,True),
+ ("greenga","Greenga","Greenga","_greenga",True),  # foto: print do Instagram mandado por ele (Paola Salerno Troian)
  ("potter","Rogério Potter","Potter","rogeriopotter",False),
 ]
 # R. Dalla = Rafael Dalla (planilha DE RUA_Lançamento 99 no Drive)
