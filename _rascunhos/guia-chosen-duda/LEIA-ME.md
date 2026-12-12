@@ -21,7 +21,7 @@ Rascunho de trabalho (branch `rascunho-guia-chosen-duda`, NÃO publicado). Estad
 - Página 9: legendas cada uma na sua caixa com "Copiar"; perfis com cada @ separado (toque para copiar).
 - Página 10: só o material (release, fotos de divulgação, fotos da festa).
 - Página 11: contracapa como a do relatório do Hilton — xarão grande no meio, sozinho no branco, "Comunicação e Relações Públicas" embaixo; no pé, contatos (Xarão Direção / Rogério Potter Atendimento e RP). Sem @ embaixo do logo (ele pediu).
-- Página 7 (o fantástico mundo da Chosen): foto da festa embaixo da faixa CHOSEN no alto, o texto do jogo de palavras e a fala do Marcelo Caselli.
+- Página 7 (o fantástico mundo da Chosen): NÃO aprovada a versão com foto (15h31). Voltou à antiga. Nada de mudança drástica nela.
 - Nada inventado. Nada vai a convidado ou cliente sem revisão dele. Links de cliente só no xarao.com.br.
 
 ## Pendências
@@ -34,3 +34,4 @@ Rascunho de trabalho (branch `rascunho-guia-chosen-duda`, NÃO publicado). Estad
 - Bairro trocado para Navegantes, como na Sympla (regra dele: endereço sempre o oficial). Uber e mapa também.
 - Página 6, Olhos Coloridos: corrigido para o que as fontes dizem (abordagem policial truculenta, fita de 1974, Sandra grava oito anos depois). Antes dizia "preso" e "mais de dez anos".
 - 15h55: página 2 com "Beijo, Xarão e Potter"; página 7 com foto; contracapa nova; Uber com coordenadas do Ferro Velho; mapa com o pino do Google. Links conferidos: Spotify (6 músicas certas), release e as duas pastas de fotos abertas para quem tem o link, só leitura.
+- 15h35: página 7 voltou à versão antiga (ele não aprovou a com foto). Páginas 2 e 11 aguardam o olhar dele; o bloco da assessoria na 11 fica.

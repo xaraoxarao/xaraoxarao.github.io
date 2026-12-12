@@ -58,9 +58,8 @@ def page(nome, primeiro, handle, foto, fem=True):
  {foot(3, foto)}</section>''')
     # 4 o fantástico mundo da Chosen (poema)
     P.append(f'''<section class="pg pgpo" id="p4">{head(4)}
- <div class="ph fm7"><img src="../img/festa-faixa.jpg" alt="Festa da Chosen"></div>
- <div class="in" style="padding-top:22px">
-  <span class="fm7l">O fantástico mundo da Chosen</span>
+ <div class="in" style="padding-top:36px">
+  <h2 class="pot3">O fantástico mundo<br>da Chosen</h2>
   <p class="po3 sf">Era uma vez uma cerveja que virou <i>Estreito</i>, um Estreito que ficou <i>Largo</i> e um Largo que, aos dez anos, ganhou <i>uma cidade inteira.</i></p>
   <div class="qt7"><p>“Chegar aos dez anos é o reconhecimento do público que constrói essa história com a gente.”</p><span>Marcelo Caselli, sócio-fundador da Chosen</span></div>
  </div>
@@ -710,11 +709,6 @@ html.st .cvb5{bottom:54px}
 @media print{.bars,.hint,.nxt{display:none!important}}
 
 /* 12/12 15h50 · fantástico mundo com foto · contracapa como a do Hilton */
-.fm7{height:262px}.fm7 img{object-position:50% 45%}
-.fm7l{display:block;font:400 11.5px/1 Hk;color:var(--tx)}
-.pgpo .po3{font-size:31px!important;line-height:1.08!important;margin-top:14px!important;letter-spacing:-.02em!important}
-.pgpo .qt7{position:absolute;left:150px;right:26px;bottom:62px}
-.pgpo .qt7 p{font-size:12px}
 .wm20{position:absolute;left:0;right:0;top:250px;text-align:center}
 .wm20 img{width:236px;display:block;margin:0 auto}
 .wm20 p{font:400 11.5px/1 Hk;color:#77736B;margin-top:16px}
