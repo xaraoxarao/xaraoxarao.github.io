@@ -456,7 +456,7 @@ h2.sf{font-size:36px;line-height:1.02;letter-spacing:-.02em;margin-top:10px}
 .tb9 .tgl{margin-top:8px!important}
 .pg .lgr{padding:7px 0!important}
 /* rodada 10 */
-.ft2 b{font-weight:500;color:var(--ink);margin-right:2px}
+.ft2 b{font-weight:400;color:inherit;margin-right:0}
 .ft2 span:first-child{display:block!important}
 .lg9{border:0!important;padding:0!important;display:grid;gap:6px}
 .lg9 .lgr{border:1px solid #D9D5CD!important;border-radius:12px;padding:9px 10px 9px 14px!important}
