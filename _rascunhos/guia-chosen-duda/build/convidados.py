@@ -24,4 +24,9 @@ G = [
  ("diogo","Diogo Poetsch","Diogo","vouavaliando",False),
  ("rafael","Rafael Dalla","Rafael","r.dalla",False),
 ]
+# extras sem foto (foto=None): (slug, nome, primeiro, handle ou None, fem)
+X = [
+ ("greenga","Greenga","Greenga",None,True),
+ ("potter","Rogério Potter","Potter","rogeriopotter",False),
+]
 # R. Dalla = Rafael Dalla (planilha DE RUA_Lançamento 99 no Drive)

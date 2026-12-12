@@ -37,7 +37,7 @@ def page(nome, primeiro, handle, foto, fem=True):
     # 2 boas-vindas · um bilhete: quem recebe (foto) → saudação → a noite e o guia → quem assina
     P.append(f'''<section class="pg pgme" id="p2">{head(2)}
  <div class="in" style="padding-top:30px">
-  <div class="me9"><img src="../convidados/{foto}" alt="{e(nome)}"><i>{"Convidada" if fem else "Convidado"} da noite</i><em>@{e(handle)}</em></div>
+  <div class="me9">{(f'<img src="../convidados/{foto}" alt="{e(nome)}">' if foto else '')}<i>{"Convidada" if fem else "Convidado"} da noite</i>{(f'<em>@{e(handle)}</em>' if handle else '')}</div>
   <h2 class="sf h2b">{e(primeiro)}, seja<br>{"bem-vinda" if fem else "bem-vindo"}!</h2>
   <p class="ld">Hoje a Chosen faz dez anos, e a festa é na rua: Sandra Sá, Di Melo e pistinha até as&nbsp;5h.</p>
   <p class="bd">Obrigado por aceitar o nosso convite. Este guia foi feito para a sua noite começar sem nenhuma preocupação: o caminho até o Ferro Velho, quem sobe ao palco e a que horas, as histórias por trás das músicas e quem procurar se precisar de algo. Boa festa.</p>
@@ -825,7 +825,7 @@ def build(nome, primeiro, handle, foto, out, fem=True):
 <meta property="og:title" content="{e(primeiro)}, hoje é dia de festa"><meta property="og:description" content="Seu guia dos dez anos da Chosen.">
 <meta property="og:image" content="https://xarao.com.br/chosen10anos/img/rua.jpg">
 <link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<style>{CSS}</style></head><body data-g="https://xarao.com.br/chosen10anos/{os.path.basename(os.path.dirname(os.path.abspath(out)))}/" data-f="../convidados/{foto}">{pages}{JS}</body></html>'''
+<style>{CSS}</style></head><body data-g="https://xarao.com.br/chosen10anos/{os.path.basename(os.path.dirname(os.path.abspath(out)))}/" data-f="{(("../convidados/"+foto) if foto else "")}">{pages}{JS}</body></html>'''
     os.makedirs(os.path.dirname(out), exist_ok=True)
     open(out, 'w', encoding='utf-8').write(doc)
 
