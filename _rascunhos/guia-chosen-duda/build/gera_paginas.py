@@ -29,7 +29,7 @@ def page(nome, primeiro, handle, foto, fem=True):
     # 1 capa
     P.append(f'''<section class="pg" id="p1">
  <div class="tp12"><span>Para</span><b class="sf">{e(nome)}</b></div>
- <div class="ph" style="height:336px"><img src="../img/bandeira.jpg" alt="" style="object-position:50% 40%"></div>
+ <div class="ph" style="height:336px;position:relative"><img src="../img/bandeira.jpg" alt="" style="object-position:50% 40%"><i style="position:absolute;left:0;right:0;bottom:0;height:6px;background:#B0313A"></i></div>
  <div class="cv5"><span class="lb a">Guia do convidado</span>
   <h1 class="sf">Dez anos<br>de Chosen</h1></div>
  <div class="cvb5"><p>Sábado, 12 de dezembro, 17h<br>Ferro Velho do 4º Distrito</p><img src="../img/xarao.png" alt="xarão"></div>
