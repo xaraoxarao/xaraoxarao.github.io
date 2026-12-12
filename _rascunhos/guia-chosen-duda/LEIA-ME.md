@@ -35,3 +35,4 @@ Rascunho de trabalho (branch `rascunho-guia-chosen-duda`, NÃO publicado). Estad
 - Página 6, Olhos Coloridos: corrigido para o que as fontes dizem (abordagem policial truculenta, fita de 1974, Sandra grava oito anos depois). Antes dizia "preso" e "mais de dez anos".
 - 15h55: página 2 com "Beijo, Xarão e Potter"; página 7 com foto; contracapa nova; Uber com coordenadas do Ferro Velho; mapa com o pino do Google. Links conferidos: Spotify (6 músicas certas), release e as duas pastas de fotos abertas para quem tem o link, só leitura.
 - 15h35: página 7 voltou à versão antiga (ele não aprovou a com foto). Páginas 2 e 11 aguardam o olhar dele; o bloco da assessoria na 11 fica.
+- 16h: revisão de português e detalhes (página 7 intocada): página 3 sem o terceiro "seu"; páginas 9 e 10 com quebras de linha equilibradas (sem palavra sozinha, "as 5h" junto). Sócios da página 8 conferidos no Jornal do Comércio (2022).

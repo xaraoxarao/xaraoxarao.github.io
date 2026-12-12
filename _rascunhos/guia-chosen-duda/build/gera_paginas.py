@@ -49,7 +49,7 @@ def page(nome, primeiro, handle, foto, fem=True):
  <div class="in" style="padding-top:40px">
   <h2 class="sf h2c">Como chegar.</h2>
   <div class="rows">
-   <div class="rw"><i>01</i><div><span>Ingresso</span><p>O seu ingresso e o do seu acompanhante já estão no seu perfil da Sympla.</p></div><nav><a href="{SYMPLA}" target="_blank" rel="noopener">Entrar na Sympla</a></nav></div>
+   <div class="rw"><i>01</i><div><span>Ingresso</span><p>O seu ingresso e o do acompanhante já estão no seu perfil da Sympla.</p></div><nav><a href="{SYMPLA}" target="_blank" rel="noopener">Entrar na Sympla</a></nav></div>
    <div class="rw"><i>02</i><div><span>Endereço</span><p><b>Ferro Velho do 4º Distrito</b><br>Rua Doutor João Inácio, 145<br>Navegantes · 4º Distrito</p></div><nav><a href="{UBER}" target="_blank" rel="noopener">Uber</a><a href="{MAPA}" target="_blank" rel="noopener">Mapa</a></nav></div>
    <div class="rw"><i>03</i><div><span>Horário</span><p>Os portões abrem às 17h. Chegue cedo, curta o rolê e evite filas.</p></div><nav></nav></div>
    <div class="rw"><i>04</i><div><span>Na festa</span><p>Rogério Potter recebe os convidados. Qualquer coisa, é só chamar.</p></div><nav><a href="{WA_P}" target="_blank" rel="noopener">WhatsApp</a></nav></div>
@@ -114,7 +114,7 @@ def page(nome, primeiro, handle, foto, fem=True):
  <div class="in" style="padding-top:20px">
   <h2 class="sf h2c">Para postar.</h2>
   <p class="ld5" style="margin-top:8px">Legendas prontas e os perfis certos para marcar.</p>
-  <div class="cx" style="margin-top:20px"><span>Legendas · escolha uma e toque em Copiar</span><div class="lgb lg9"><div class="lgr"><p>Dez anos de @chosenbeer no Ferro Velho do 4º Distrito.</p><button type="button" data-t="Dez anos de @chosenbeer no Ferro Velho do 4º Distrito.">Copiar</button></div><div class="lgr"><p>Sandra Sá, Di Melo e pistinha até as 5h nos dez anos da @chosenbeer.</p><button type="button" data-t="Sandra Sá, Di Melo e pistinha até as 5h nos dez anos da @chosenbeer.">Copiar</button></div><div class="lgr"><p>É festa pra quem gosta de festa: dez anos de @chosenbeer.</p><button type="button" data-t="É festa pra quem gosta de festa: dez anos de @chosenbeer.">Copiar</button></div></div></div>
+  <div class="cx" style="margin-top:20px"><span>Legendas · escolha uma e toque em Copiar</span><div class="lgb lg9"><div class="lgr"><p>Dez anos de @chosenbeer no Ferro Velho do 4º Distrito.</p><button type="button" data-t="Dez anos de @chosenbeer no Ferro Velho do 4º Distrito.">Copiar</button></div><div class="lgr"><p>Sandra Sá, Di Melo e pistinha até as&nbsp;5h nos dez anos da @chosenbeer.</p><button type="button" data-t="Sandra Sá, Di Melo e pistinha até as 5h nos dez anos da @chosenbeer.">Copiar</button></div><div class="lgr"><p>É festa pra quem gosta de festa: dez anos de @chosenbeer.</p><button type="button" data-t="É festa pra quem gosta de festa: dez anos de @chosenbeer.">Copiar</button></div></div></div>
   <div class="cx"><span>Perfis · toque no @ para copiar</span><div class="tbx tb9"><span class="tgl">No palco</span><div class="tc"><button type="button" class="tp" data-t="@sandradesa_oficial">@sandradesa_oficial</button><button type="button" class="tp" data-t="@dimelo_imorrivel">@dimelo_imorrivel</button><button type="button" class="tp" data-t="@voluminho_">@voluminho_</button><button type="button" class="tp" data-t="@novoextima_oficial">@novoextima_oficial</button><button type="button" class="tp" data-t="@sopedradamusical">@sopedradamusical</button></div><span class="tgl">Na pistinha</span><div class="tc"><button type="button" class="tp" data-t="@transpiratranspira">@transpiratranspira</button><button type="button" class="tp" data-t="@vinezito">@vinezito</button><button type="button" class="tp" data-t="@matheusconci">@matheusconci</button><button type="button" class="tp" data-t="@vitinobeat">@vitinobeat</button></div><span class="tgl">A casa</span><div class="tc"><button type="button" class="tp" data-t="@chosenbeer">@chosenbeer</button><button type="button" class="tp" data-t="@largo.chosen">@largo.chosen</button><button type="button" class="tp" data-t="@fv4distrito">@fv4distrito</button></div><span class="tgl">Assessoria</span><div class="tc"><button type="button" class="tp" data-t="@xaraoxarao">@xaraoxarao</button><button type="button" class="tp" data-t="@rogeriopotter">@rogeriopotter</button></div></div></div>
  </div>
  {foot(8, foto)}</section>''')
@@ -715,6 +715,8 @@ html.st .cvb5{bottom:54px}
 .pgfim .la19{top:auto;bottom:54px}
 .pgfim .la19>span{text-align:center}
 .pgfim .la19>div{text-align:center;margin-top:18px}
+/* 12/12 16h · revisão fina: quebras de linha equilibradas, sem palavra sozinha */
+.lgr p,.im p{text-wrap:balance}
 '''
 
 JS = '''<div class="bars"></div><div class="hint">Toque para passar →</div><div class="nxt">Próxima →</div><script>
