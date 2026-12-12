@@ -17,10 +17,11 @@ Rascunho de trabalho (branch `rascunho-guia-chosen-duda`, NÃO publicado). Estad
 - Páginas brancas; cor só nas letras: vermelho #B0313A. Botões pretos.
 - Cabeçalho e rodapé em letra normal, sem versal espaçada. Rodapé: "XARÃO — Comunicação e Relações Públicas". Filete só em cabeçalho e rodapé.
 - Capa: "Para Duda Buchmann" grande no alto, foto da bandeira (bandeira.jpg), "Guia do convidado / Dez anos de Chosen", data e lugar embaixo à esquerda, logo xarão embaixo à direita.
-- Página 2: sem logo; o texto fecha só com "Xarão e Rogério Potter" (quem escreveu), logo abaixo do texto.
+- Página 2: sem logo; o texto fecha com "Beijo, / Xarão e Potter", logo abaixo do texto.
 - Página 9: legendas cada uma na sua caixa com "Copiar"; perfis com cada @ separado (toque para copiar).
 - Página 10: só o material (release, fotos de divulgação, fotos da festa).
-- Página 11: fechamento como o do LÁ — contatos (Xarão Direção / Rogério Potter Atendimento e RP) e logo xarão grande com @xaraoxarao. Ele ainda não aprovou esta página.
+- Página 11: contracapa como a do relatório do Hilton — xarão grande no meio, sozinho no branco, "Comunicação e Relações Públicas" embaixo; no pé, contatos (Xarão Direção / Rogério Potter Atendimento e RP). Sem @ embaixo do logo (ele pediu).
+- Página 7 (o fantástico mundo da Chosen): foto da festa embaixo da faixa CHOSEN no alto, o texto do jogo de palavras e a fala do Marcelo Caselli.
 - Nada inventado. Nada vai a convidado ou cliente sem revisão dele. Links de cliente só no xarao.com.br.
 
 ## Pendências
@@ -32,3 +33,4 @@ Rascunho de trabalho (branch `rascunho-guia-chosen-duda`, NÃO publicado). Estad
 ## Feito em 12/12, 15h40
 - Bairro trocado para Navegantes, como na Sympla (regra dele: endereço sempre o oficial). Uber e mapa também.
 - Página 6, Olhos Coloridos: corrigido para o que as fontes dizem (abordagem policial truculenta, fita de 1974, Sandra grava oito anos depois). Antes dizia "preso" e "mais de dez anos".
+- 15h55: página 2 com "Beijo, Xarão e Potter"; página 7 com foto; contracapa nova; Uber com coordenadas do Ferro Velho; mapa com o pino do Google. Links conferidos: Spotify (6 músicas certas), release e as duas pastas de fotos abertas para quem tem o link, só leitura.

@@ -4,8 +4,8 @@ import sys, os, html
 from urllib.parse import quote
 e = html.escape
 
-UBER = "https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff%5Bnickname%5D=Ferro%20Velho%20do%204%C2%BA%20Distrito&dropoff%5Bformatted_address%5D=Rua%20Doutor%20Jo%C3%A3o%20In%C3%A1cio%2C%20145%2C%20Navegantes%2C%20Porto%20Alegre"
-MAPA = "https://www.google.com/maps/search/?api=1&query=Rua%20Doutor%20Jo%C3%A3o%20In%C3%A1cio%2C%20145%2C%20Navegantes%2C%20Porto%20Alegre"
+UBER = "https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff%5Blatitude%5D=-30.0012091&dropoff%5Blongitude%5D=-51.2047701&dropoff%5Bnickname%5D=Ferro%20Velho%20do%204%C2%BA%20Distrito&dropoff%5Bformatted_address%5D=Rua%20Doutor%20Jo%C3%A3o%20In%C3%A1cio%2C%20145%2C%20Navegantes%2C%20Porto%20Alegre"
+MAPA = "https://www.google.com/maps/search/?api=1&query=Rua%20Doutor%20Jo%C3%A3o%20In%C3%A1cio%2C%20145%2C%20Navegantes%2C%20Porto%20Alegre&query_place_id=ChIJgfajkEx5GZURRbIge6eDmfc"
 SYMPLA = "https://www.sympla.com.br/evento/chosen-10-anos/3655505"
 RELEASE = "https://docs.google.com/document/d/1N7zCxXmxeHTzuttr0uxHkDdSJr3KG9tp9QDFzV5vtVE/edit"
 FOTOS = "https://drive.google.com/drive/folders/1WXP6sgJRAuJbeDXzhmu59LsnMXbqSyvt"
@@ -41,7 +41,7 @@ def page(nome, primeiro, handle, foto, fem=True):
   <h2 class="sf h2b">{e(primeiro)}, seja<br>{"bem-vinda" if fem else "bem-vindo"}!</h2>
   <p class="ld">Chegou o dia: os dez anos da Chosen, com Sandra Sá, Di Melo e pistinha até as 5h.</p>
   <p class="bd">Obrigado por estar com a gente. A seguir, como chegar, quem sobe ao palco e a que horas, e tudo pronto para você postar. Estamos à disposição durante toda a noite.</p>
-  <p class="sf sg22">Xarão e Rogério Potter</p>
+  <p class="sf sg22">Beijo,<br>Xarão e Potter</p>
  </div>
  {foot(2, foto)}</section>''')
     # 3 chegada · linhas de app (Blacklane): passo, informação e ação pequena à direita
@@ -58,8 +58,9 @@ def page(nome, primeiro, handle, foto, fem=True):
  {foot(3, foto)}</section>''')
     # 4 o fantástico mundo da Chosen (poema)
     P.append(f'''<section class="pg pgpo" id="p4">{head(4)}
- <div class="in" style="padding-top:36px">
-  <h2 class="pot3">O fantástico mundo<br>da Chosen</h2>
+ <div class="ph fm7"><img src="../img/festa-faixa.jpg" alt="Festa da Chosen"></div>
+ <div class="in" style="padding-top:22px">
+  <span class="fm7l">O fantástico mundo da Chosen</span>
   <p class="po3 sf">Era uma vez uma cerveja que virou <i>Estreito</i>, um Estreito que ficou <i>Largo</i> e um Largo que, aos dez anos, ganhou <i>uma cidade inteira.</i></p>
   <div class="qt7"><p>“Chegar aos dez anos é o reconhecimento do público que constrói essa história com a gente.”</p><span>Marcelo Caselli, sócio-fundador da Chosen</span></div>
  </div>
@@ -149,10 +150,10 @@ def page(nome, primeiro, handle, foto, fem=True):
  {foot(10, foto)}</section>''')
     # 11 fechamento · como o relatório do Hilton
     P.append(f'''<section class="pg pgfim" id="p11">
+ <div class="wm20"><img src="../img/xarao.png" alt="xarão"><p>Comunicação e Relações Públicas</p></div>
  <div class="la19"><span>Assessoria de imprensa do evento</span>
   <div><p><b class="sf">Xarão</b>Direção<a href="{WA_X}" target="_blank" rel="noopener">+55 21 97521-1952 ↗</a></p><p><b class="sf">Rogério Potter</b>Atendimento e RP<a href="{WA_P}" target="_blank" rel="noopener">+55 51 99438-4419 ↗</a></p></div>
  </div>
- <div class="wm19"><img src="../img/xarao.png" alt="xarão"><a href="https://instagram.com/xaraoxarao" target="_blank" rel="noopener">@xaraoxarao ↗</a></div>
 </section>''')
     order=[0,1,2,4,5,6,3,8,7,9,10]  # capa, boas-vindas, chegar, palco, pistinha, antes, poema, quem faz, postar, imprensa, fechamento
     Q=[P[k] for k in order]
@@ -707,6 +708,19 @@ html.st .nxt{display:block}
 .nxt{font:500 12px/1 Hk!important;letter-spacing:0!important;text-transform:none!important;padding-right:26px!important}
 html.st .cvb5{bottom:54px}
 @media print{.bars,.hint,.nxt{display:none!important}}
+
+/* 12/12 15h50 · fantástico mundo com foto · contracapa como a do Hilton */
+.fm7{height:262px}.fm7 img{object-position:50% 45%}
+.fm7l{display:block;font:400 11.5px/1 Hk;color:var(--tx)}
+.pgpo .po3{font-size:31px!important;line-height:1.08!important;margin-top:14px!important;letter-spacing:-.02em!important}
+.pgpo .qt7{position:absolute;left:150px;right:26px;bottom:62px}
+.pgpo .qt7 p{font-size:12px}
+.wm20{position:absolute;left:0;right:0;top:250px;text-align:center}
+.wm20 img{width:236px;display:block;margin:0 auto}
+.wm20 p{font:400 11.5px/1 Hk;color:#77736B;margin-top:16px}
+.pgfim .la19{top:auto;bottom:54px}
+.pgfim .la19>span{text-align:center}
+.pgfim .la19>div{text-align:center;margin-top:18px}
 '''
 
 JS = '''<div class="bars"></div><div class="hint">Toque para passar →</div><div class="nxt">Próxima →</div><script>
