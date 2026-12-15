@@ -749,6 +749,30 @@ html.wb .wtop{display:flex;position:sticky;top:0;z-index:12;align-items:center;j
 .wtop i{position:absolute;left:0;bottom:-1px;height:2px;width:calc(var(--sp,0)*100%);background:var(--acc)}
 @media (min-width:900px){html.wb .pg{max-width:680px}html.wb .hd2{margin:0!important}html.wb .pg .in{padding:22px 0 0!important}html.wb .pgx .xin{padding:0 40px 60px}html.wb .pgx .hd2{margin:0 40px!important}html.wb .pgc2 .c2in{padding:18px 0 0}html.wb .pgc2 .cjw{margin-left:0}html.wb .cap{padding-left:0}}
 @media print{.wtop{display:none!important}}
+
+@media (min-width:900px){
+html.wb .wtop{padding:0 40px}
+html.wb .pg.sp{max-width:none;display:grid;grid-template-columns:1fr 1fr;min-height:calc(100vh - 52px);padding:0;border-top:0!important}
+html.wb .pw+.pw .pg.sp{border-top:0!important}
+html.wb .pg.sp>.ph{grid-column:1;grid-row:1;aspect-ratio:auto;height:100%!important;min-height:calc(100vh - 52px);margin:0!important}
+html.wb .pg.sp>.spt{grid-column:2;grid-row:1;display:flex;flex-direction:column;justify-content:center;padding:64px 7vw 64px 5vw}
+html.wb .pg.sp>.spt>*{max-width:520px}
+html.wb .pg.spr>.ph{grid-column:2}
+html.wb .pg.spr>.spt{grid-column:1;padding:64px 5vw 64px 7vw}
+html.wb .pg.spr>.spt>*{width:100%}
+html.wb .pg.sp .hd2{padding:0!important;margin:0 0 18px!important}
+html.wb .pg.sp .cap{padding:0;margin:0 0 6px}
+html.wb .pg.sp .in{padding:0!important}
+html.wb .pgc2.sp .cjw{margin:0 0 22px!important}
+html.wb .pgc2.sp .c2in{padding:0!important}
+html.wb .pgc2.sp .c2in h1,html.wb .pgc2.sp h1{font-size:64px}
+html.wb .pgx{max-width:none!important;min-height:calc(100vh - 52px)}
+html.wb .pgx .hd2{margin:0 7vw!important;padding-top:40px!important}
+html.wb .pgx .xin{padding:0 7vw 9vh!important;max-width:760px}
+html.wb .pgx h2{font-size:72px!important}
+html.wb .pg:not(.sp):not(.pgx){padding-top:40px;padding-bottom:90px}
+html.wb .pw+.pw .pg:not(.sp):not(.pgx){border-top:0!important}
+}
 </style></head><body data-g="https://xarao.com.br/pauta/ju-bublitz/" data-f="img/ju.jpg"><div class="pw"><section class="pg pgc2" id="p1" data-nav="Capa" data-sub="">
  <div class="ph" style="height:340px"><img src="img/mesa.jpg" alt="Salão do LÁ" style="object-position:50% 45%"></div>
  <div class="cjw"><img src="img/ju.jpg" alt="Juliana Bublitz"></div>
@@ -859,6 +883,8 @@ html.wb .wtop{display:flex;position:sticky;top:0;z-index:12;align-items:center;j
  var H=document.documentElement;
  if(!/[?&]story/.test(location.search)){H.classList.add('wb');
   var S=[].slice.call(document.querySelectorAll('section.pg'));
+  S.forEach(function(sc,k){var ph=sc.querySelector(':scope>.ph');if(!ph||sc.classList.contains('pgx'))return;var w=document.createElement('div');w.className='spt';[].slice.call(sc.children).forEach(function(c){if(c!==ph&&!c.classList.contains('ft2'))w.appendChild(c)});sc.appendChild(w);sc.classList.add('sp')});
+  var sps=document.querySelectorAll('section.sp:not(.pgc2)');[].forEach.call(sps,function(sc,k){if(k%2)sc.classList.add('spr')});
   var tb=document.createElement('header');tb.className='wtop';tb.innerHTML='<div><img src="img/ju.jpg" alt=""><span>Agenda da Ju · LÁ</span></div><button type="button" aria-haspopup="dialog">Índice</button><i></i>';document.body.insertBefore(tb,document.body.firstChild);
   var ix=document.createElement('div');ix.className='ix';ix.setAttribute('role','dialog');ix.setAttribute('aria-label','Índice');var L='';S.forEach(function(sc,k){if(!k)return;L+='<a href="#'+sc.id+'"><i>'+(k<9?'0':'')+(k+1)+'</i><b>'+sc.dataset.nav+'</b>'+(sc.dataset.sub?'<em>'+sc.dataset.sub+'</em>':'')+'</a>'});
   ix.innerHTML='<div class="ixw"><div class="ixh"><span>Para Juliana Bublitz · Coluna 360 Graus</span><button type="button" class="ixc">Fechar</button></div><nav class="ixl">'+L+'</nav><div class="ixp"><p><b>Esta agenda em PDF</b>Salva no celular para abrir sem internet.</p><a href="agenda.pdf" target="_blank" rel="noopener">Abrir PDF</a></div></div>';document.body.appendChild(ix);
