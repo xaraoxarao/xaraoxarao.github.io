@@ -636,12 +636,7 @@ html.st .pw.on .cxn{animation:up 1s cubic-bezier(.2,.7,.2,1) .25s both}
 .fnx{color:var(--ink)!important;font-weight:500}
 .coach{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translate(-50%,12px);z-index:10;background:var(--ink);color:#fff;font:400 12.5px/1.3 Hk;padding:11px 16px;border-radius:30px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .4s,transform .4s}
 .coach.in{opacity:1;transform:translate(-50%,0)}
-.pg .bf{margin-top:.6em}.axr .axl{display:block;height:30px;width:auto;margin:12px 0 2px}
-.axa{margin-top:14px}.axa em{display:block;font:500 8.5px/1.4 Hk;font-style:normal;letter-spacing:.18em;text-transform:uppercase;color:#77736B}
-.axp{display:flex;align-items:center;justify-content:space-between;padding:9px 0;border-bottom:1px solid #EEEBE5}.axp b{font-size:20px;font-weight:400;color:var(--ink)}
-.axp a{border:1px solid #CFCAC1;border-radius:30px;padding:8px 16px 7px;font:500 12px/1 Hk;color:var(--ink)}
-.pgmf .po3{font-size:40px!important;margin-top:26px!important}
-.mfl{font:400 14px/1.55 Hk;color:#55524C;margin-top:22px;max-width:300px;text-wrap:pretty}
+.pg .bf{margin-top:.6em}.hd2{display:grid!important;grid-template-columns:1fr auto 1fr;align-items:center}.hd2>span:last-child{text-align:right}.hdl{height:14px;width:auto;display:block;justify-self:center}.pgx .hdl{filter:invert(1) brightness(2)}
 </style><style>
 .ph.trio{display:grid;grid-template-columns:1fr 1fr 1fr;gap:3px;background:#fff}
 .ph.duo img,.ph.trio img{height:100%}
@@ -684,7 +679,7 @@ html.st .pw.on .cxn{animation:up 1s cubic-bezier(.2,.7,.2,1) .25s both}
 .rtl{display:block;font:500 10px/1 Hk;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);margin:0 0 12px}
 
 /* correções 15/12: índice, capa, material */
-html.st .hint{display:none!important}
+html.st .nxt,html.st .hint{display:none!important}
 html.st .bars{width:calc(405px*var(--s) - 84px)!important;left:calc(50% - 202.5px*var(--s) + 10px)!important;transform:none!important}
 /* índice */
 .ixb{position:fixed;top:calc(9px + env(safe-area-inset-top));right:calc(50% - 202.5px*var(--s) + 6px);z-index:11;display:none;height:26px;padding:0 10px;background:none;border:0;font:500 12px/26px Hk;color:var(--ink);cursor:pointer;transition:opacity .4s}
@@ -708,98 +703,83 @@ html.st .ixb{display:block}
 @media print{.ixb,.ix{display:none!important}}
 body.pdf .ixb,body.pdf .ix{display:none!important}
 .coach{bottom:calc(64px + env(safe-area-inset-bottom))!important}
-#p9 .in,#p10 .in{padding-top:16px!important}#p9 .stp,#p10 .stp{margin-top:11px!important}#p9 .stp span,#p10 .stp span{margin:3px 0 5px!important}
-.pgx .shd{background:linear-gradient(180deg,rgba(0,0,0,.6) 0%,rgba(0,0,0,.08) 24%,rgba(0,0,0,.5) 46%,rgba(0,0,0,.9) 66%,rgba(0,0,0,.96) 100%)!important}
-.ft2{display:grid!important;grid-template-columns:1fr auto 1fr;align-items:center!important}
-.ft2 .ftl{height:12px;width:auto;display:block;opacity:.9}
-.ft2 span:last-child{justify-self:end}
-.pgx .ft2 .ftl{filter:brightness(0) invert(1);opacity:.75}
-.cxn .cxj{margin:8px 0 0!important;opacity:.92}
-.pgcx .cxph img{object-fit:cover}
-.ctx{margin-top:26px;padding-top:18px;border-top:1px solid #E6E3DD}
-.ctx>p.sf{font-size:19px;line-height:1.2;color:var(--ink)}
-.ctl{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
-.ctl a{display:flex;justify-content:space-between;align-items:center;border:1px solid #D9D5CD;border-radius:30px;padding:10px 14px 9px;color:var(--ink)}
-.ctl b{font:500 13px/1 Hk}.ctl span{font:400 11px/1 Hk;color:var(--tx)}
-.ctn{font:400 12.5px/1.4 Hk;color:#77736B;margin-top:10px}
-.pg3 .rw nav a{width:112px}
-.pgman .in{padding-top:64px!important}
-.mk{display:block;font:500 11px/1 Hk;color:var(--tx)}
-.mq{font-size:40px!important;line-height:1.08!important;letter-spacing:-.025em!important;margin:22px 0 0 -2px!important;color:var(--ink)}
-.ma{font:400 13px/1 Hk;color:#77736B;margin-top:18px}
-.mb{font:300 21px/1.35 News,Georgia,serif;color:var(--ink);margin-top:44px;padding-top:22px;border-top:1px solid #E6E3DD}
-.mc{font:400 15px/1.55 Hk;color:#55534E;margin-top:16px}
-.mos{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:18px}
-.mos img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
-.fty{font-size:24px!important;line-height:1.15;color:var(--ink);text-align:left;margin-bottom:6px}
-.ftz{font:400 13px/1.4 Hk;color:#77736B;margin-bottom:22px}
-.fim2 .fg i{display:block;font:400 11px/1.3 Hk!important;font-style:normal;color:#77736B;margin:4px 0 8px;max-width:140px}
-
-:root{--tx:#873B43!important;--acc:#873B43!important}
-.lbl{display:block;font:500 9.5px/1 Hk;letter-spacing:.22em;text-transform:uppercase;color:#873B43;margin-bottom:10px}
-.mfx{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:180px;gap:3px;height:180px;overflow:hidden;margin-top:14px}
-.mfx img{width:100%;height:180px;object-fit:cover;display:block;min-height:0}
-.pgmf .in{padding-top:22px}
-.mft{font-size:38px!important;line-height:1.02!important;letter-spacing:-.025em!important;margin-left:-2px}
-.mfp{font-size:16.5px;line-height:1.4;color:#2B2A27;margin-top:14px}
-.mfh{font-style:italic;font-size:22px;line-height:1.1;color:#873B43;margin-top:16px}
-.mfb{font:400 14px/1.55 Hk;color:#3F3E3B;margin-top:6px}
-.mfz{font-size:30px;line-height:1.12;color:var(--ink);margin-top:24px}.mfz em{color:#873B43}
-.mfs{margin-top:18px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.mfs em{font-size:19px;color:var(--ink)}.mfs span{font:500 8.5px/1 Hk;letter-spacing:.2em;text-transform:uppercase;color:#8A8780}
-.qt{font-size:19px;line-height:1.3;color:var(--ink);margin-top:12px}
-.qa{font:500 8.5px/1 Hk;letter-spacing:.2em;text-transform:uppercase;color:#8A8780;margin-top:10px}
-.dk{margin-top:16px}.dk p{display:grid;grid-template-columns:120px 1fr;align-items:baseline;padding:9px 0;border-bottom:1px solid #E6E3DD}.dk b{font-size:19px;font-weight:400;color:var(--ink)}.dk span{font:400 13px/1.35 Hk;color:#55534E}
-.qf{margin-top:22px}.qf p{display:grid;grid-template-columns:128px 1fr;align-items:baseline;padding:11px 0;border-bottom:1px solid #E6E3DD}
-.qf span{font:500 8.5px/1.4 Hk;letter-spacing:.18em;text-transform:uppercase;color:#873B43;padding-right:10px}.qf b{font-size:19px;font-weight:400;line-height:1.2;color:var(--ink)}
-.ctq{font:400 14px/1.4 Hk;color:var(--ink)}
-.fbk{cursor:pointer;color:var(--ink)!important;font-weight:500}
-.fnx i{font-style:normal;color:#8A8780;font-weight:400;margin-right:10px}
-.dsq{margin-top:14px;padding:14px 16px;border:1px solid #E6E3DD;border-radius:12px}
-.dsq span{display:block;font:500 8.5px/1 Hk;letter-spacing:.2em;text-transform:uppercase;color:#873B43}
-.dsq b{display:block;font-size:26px;font-weight:400;line-height:1.1;color:var(--ink);margin-top:8px}
-.dsq p{font:400 13.5px/1.45 Hk;color:#3F3E3B;margin-top:6px}
-.dk{margin-top:8px!important}
-.pgcx .cxph{overflow:hidden!important}
-.pgcx .cxph img{width:100%!important;height:100%!important;margin-left:0!important;object-position:50% 38%!important;display:block}
-.ac4{margin-top:22px;padding-top:16px;border-top:1px solid #E6E3DD}
-.ac4 span{display:block;font:500 8.5px/1.4 Hk;letter-spacing:.18em;text-transform:uppercase;color:#873B43}
-.ac4 b{display:block;font-size:24px;font-weight:400;line-height:1.1;color:var(--ink);margin-top:8px}
-.ac4 i{display:block;font:400 12.5px/1.4 Hk;font-style:normal;color:#77736B;margin-top:4px}
-.ac4b{display:flex;gap:8px;margin-top:12px}.ac4b a{border:1px solid #CFCAC1;border-radius:30px;padding:9px 18px 8px;font:500 12px/1 Hk;color:var(--ink)}
-.ft2 .ftl{height:13px!important}
-.lu a.ag{background:none!important;color:var(--ink)!important;border:1px solid #CFCAC1!important;width:76px!important}.lu a.ag::before,.lu a.ag::after{content:none!important;display:none!important}
-.nt{font-size:23px;line-height:1.3;color:var(--ink);margin-top:20px}.nt i{color:#873B43}
-.ntl{margin-top:22px;padding-top:14px;border-top:1px solid #E6E3DD}.ntl span{display:block;font:500 8.5px/1 Hk;letter-spacing:.2em;text-transform:uppercase;color:#873B43}.ntl p{font:400 14px/1.5 Hk;color:#3F3E3B;margin-top:8px}
-</style></head><body data-g="https://xarao.com.br/la/jubublitz/" data-f="img/ju.jpg"><div class="pw"><section class="pg pgcx" id="p1" data-nav="Capa" data-sub="">
- <div class="ph cxph" style="--cw:100%;--cl:0;--cy:45%"><img src="img/mesa.jpg" alt="Salão do LÁ"><div class="cxn"><span>Para</span><b class="sf">Juliana Bublitz</b><span class="cxj">Coluna 360 Graus · GZH</span></div></div>
- <div class="cx1"><span>Guia de imprensa</span>
-  <h1 class="sf">LÁ Cozinha<br>&amp; Audiobar</h1>
-  <p class="cxt sf">Uma nota, um lugar.</p>
-  <p class="cxd">Terça-feira, 15 de dezembro, 18h30</p></div>
-</section></div><div class="pw"><section class="pg pgme" id="p2" data-nav="Boas-vindas" data-sub=""><div class="hd2"><span>LÁ Cozinha &amp; Audiobar · Guia de imprensa</span><span>Boas-vindas</span></div>
- <div class="in" style="padding-top:30px">
-  <div class="me9"><img src="img/ju.jpg" alt="Juliana Bublitz"><i>Coluna 360 Graus · GZH</i><em>@ju_bublitz</em></div>
-  <h2 class="sf h2b">Ju, seja<br>bem-vinda!</h2>
-  <p class="ld">Hoje, às 18h30, o André Malcon abre o LÁ para ti, do salão à sala de&nbsp;audição.</p>
-  <p class="bd">Nas próximas páginas estão a tua agenda, o LÁ em detalhes e o material de imprensa. Obrigado por estar com a&nbsp;gente.</p>
-  <p class="sf sg22">Beijo,<br>Xarão e Potter</p>
+</style></head><body data-g="https://xarao.com.br/la/jubublitz/" data-f="img/ju.jpg"><div class="pw"><section class="pg pgc2" id="p1" data-nav="Capa" data-sub="">
+ <div class="ph" style="height:340px"><img src="img/mesa.jpg" alt="Salão do LÁ" style="object-position:50% 45%"></div>
+ <div class="cjw"><img src="img/ju.jpg" alt="Juliana Bublitz"></div>
+ <div class="c2in">
+  <span class="c2l">Guia de imprensa</span>
+  <h1 class="sf c2n">LÁ Cozinha<br>&amp; Audiobar</h1>
+  <p class="c2p">Para <b>Juliana Bublitz</b> · Coluna 360 Graus</p>
+  <p class="c2d">Hoje, terça-feira, 15 de dezembro, 18h30</p>
  </div>
- <div class="ft2"><span></span><img class="ftl" src="/pauta/img/xarao.png" alt="xarão"><span>00</span></div></section></div><div class="pw"><section class="pg pgpalco" id="p3" data-nav="Tua agenda" data-sub="A visita de hoje, passo a passo"><div class="hd2"><span>LÁ Cozinha &amp; Audiobar · Guia de imprensa</span><span>Agenda</span></div><div class="ph" style="height:118px"><img src="img/escada.jpg" alt="Lustre artesanal da escada" style="object-position:50% 34%"></div><div class="in" style="padding-top:22px"><h2 class="sf h2c">Tua agenda.</h2><p class="ld5">Terça-feira, 15 de dezembro. O André Malcon te mostra a casa.</p><div class="lul"><div class="lu hi"><i>18h30</i><div><b class="sf">Chegada</b><em>Rua Barão de Santo Ângelo, 384, Moinhos de Vento.</em></div><a href="https://www.google.com/maps/search/?api=1&amp;query=L%C3%81%20Cozinha%20%26%20Audiobar%2C%20Rua%20Bar%C3%A3o%20de%20Santo%20%C3%82ngelo%2C%20384%2C%20Moinhos%20de%20Vento%2C%20Porto%20Alegre" target="_blank" rel="noopener" class="ag">Mapa</a></div><div class="lu"><i></i><div><b class="sf">Lá no salão</b><em>O piano de cauda, o lustre, os vitrais e o jardim.</em></div></div><div class="lu"><i></i><div><b class="sf">Lá em cima</b><em>A sala de audição, atrás da estante.</em></div></div><div class="lu"><i></i><div><b class="sf">Lá na cozinha e no bar</b><em>Os pratos de Dudu Poerner e os drinques da casa.</em></div></div></div></div><div class="ft2"><span></span><img class="ftl" src="/pauta/img/xarao.png" alt="xarão"><span>00</span></div></section></div><div class="pw"><section class="pg " id="p4" data-nav="Quem te recebe" data-sub="André Malcon e a assessoria XARÃO"><div class="hd2"><span>LÁ Cozinha &amp; Audiobar · Guia de imprensa</span><span>Quem te recebe</span></div><div class="in" style="padding-top:36px"><h2 class="sf h2c">Quem te<br>recebe.</h2><div class="ac4"><span>Na casa</span><b class="sf">André Malcon</b><i>Idealizador e proprietário</i><div class="ac4b"><a href="https://wa.me/5511999530566" target="_blank" rel="noopener">Chamar</a></div></div><div class="ac4 axr"><span>Assessoria de imprensa</span><img class="axl" src="/pauta/img/xarao.png" alt="XARÃO"><i>Comunicação e Relações Públicas</i><div class="axa"><em>Atendimento</em><div class="axp"><b class="sf">Xarão</b><a href="https://wa.me/5521975211952" target="_blank" rel="noopener">Chamar</a></div><div class="axp"><b class="sf">Rogério Potter</b><a href="https://wa.me/5551994384419" target="_blank" rel="noopener">Chamar</a></div></div></div></div><div class="ft2"><span></span><img class="ftl" src="/pauta/img/xarao.png" alt="xarão"><span>00</span></div></section></div><div class="pw"><section class="pg pgmf" id="p6" data-nav="Manifesto" data-sub="Lá é muito mais que um restaurante"><div class="hd2"><span>LÁ Cozinha &amp; Audiobar · Guia de imprensa</span><span>Manifesto</span></div><div class="in" style="padding-top:36px"><h2 class="pot3">Lá é muito mais<br>que um restaurante.</h2><p class="po3 sf">Lá é uma nota musical e também <i>um lugar.</i></p><p class="mfl">Desse encontro nasceu um refúgio sensorial desenhado nos mínimos detalhes, onde cada espaço é um portal e cada sentido pode levar você a algum lugar&nbsp;diferente.</p><div class="qt7"><p>“O Lá é aqui. Pelo lugar onde você está e por todos os lugares onde um sabor, um gole ou uma música podem te&nbsp;levar.”</p><span>André Malcon, idealizador e proprietário do LÁ</span></div></div><div class="ft2"><span></span><img class="ftl" src="/pauta/img/xarao.png" alt="xarão"><span>00</span></div></section></div><div class="pw"><section class="pg" id="p9" data-nav="Lá no salão" data-sub="O piano, o lustre e o som"><div class="hd2"><span>LÁ Cozinha &amp; Audiobar · Guia de imprensa</span><span>Repara nos detalhes</span></div>
- <div class="ph" style="height:300px"><img src="img/salao.jpg" alt="Salão do LÁ com as mesas de mármore" style="object-position:50% 58%"></div>
+ <div class="ft2"><span></span><span>01</span></div></section></div><div class="pw"><section class="pg pg3 pgme" id="p2" data-nav="Tua agenda" data-sub="Endereço, horário e contatos"><div class="hd2"><span>Para Juliana Bublitz</span><img class="hdl" src="/pauta/img/xarao.png" alt="XARÃO"><span>Tua agenda</span></div>
+ <div class="in" style="padding-top:18px">
+  <h2 class="sf h2b">Ju, te esperamos&nbsp;LÁ.</h2>
+  <p class="ld" style="font-size:16.5px;margin-top:12px">O André Malcon vai te mostrar a casa, do salão à sala de audição. Obrigado por estar com a&nbsp;gente.</p>
+  <div class="rows" style="margin-top:16px">
+   <div class="rw"><i>01</i><div><span>Onde</span><p>Rua Barão de Santo Ângelo, 384<br>Moinhos de Vento, Porto Alegre</p></div><nav><a href="https://www.google.com/maps/search/?api=1&query=L%C3%81%20Cozinha%20%26%20Audiobar%2C%20Rua%20Bar%C3%A3o%20de%20Santo%20%C3%82ngelo%2C%20384%2C%20Moinhos%20de%20Vento%2C%20Porto%20Alegre" target="_blank" rel="noopener">Abrir no mapa</a></nav></div>
+   <div class="rw"><i>02</i><div><span>Quando</span><p>Hoje, às <b>18h30</b>, quando a casa abre. A entrada é pela Rua Barão de Santo&nbsp;Ângelo.</p></div><nav></nav></div>
+   <div class="rw"><i>03</i><div><span>Quem te recebe</span><p><b>André Malcon</b>, idealizador e proprietário do&nbsp;LÁ</p></div><nav><a href="https://wa.me/5511999530566" target="_blank" rel="noopener">WhatsApp</a></nav></div>
+   <div class="rw"><i>04</i><div><span>Tua assessoria</span><p><b>Xarão</b>, direção de comunicação e&nbsp;imprensa</p></div><nav><a href="https://wa.me/5521975211952" target="_blank" rel="noopener">WhatsApp</a></nav></div>
+  </div>
+  <p class="sf sg22" style="margin-top:12px">Beijo,<br>Xarão e Potter</p>
+ </div><div class="ft2"><span></span><span>02</span></div></section></div><div class="pw"><section class="pg" id="p3" data-nav="A pauta" data-sub="O LÁ em seis linhas"><div class="hd2"><span>Para Juliana Bublitz</span><img class="hdl" src="/pauta/img/xarao.png" alt="XARÃO"><span>A pauta</span></div>
+ <div class="in" style="padding-top:56px">
+  <h2 class="sf h2c">A pauta.</h2>
+  <p class="ld5" style="margin-top:8px">O LÁ em seis linhas.</p>
+  <div class="pz">
+   <div><span>O lugar</span><p>Lá é uma nota musical e também um lugar: restaurante e listening bar numa casa de dois pavimentos no Moinhos de Vento.</p></div>
+   <div><span>Quem idealizou</span><p>O empresário André Malcon, com trajetória no mercado financeiro.</p></div>
+   <div><span>A cozinha</span><p>Moderna, com influências libanesas que vêm da família do André, neto de imigrantes libaneses. Assinada pelo chef Dudu Poerner.</p></div>
+   <div><span>O bar</span><p>Coquetéis de Fred Muller e Beto Galetto. Vinhos de Roselaine Rosa.</p></div>
+   <div><span>A música</span><p>Som em alta fidelidade pela casa inteira e uma sala de audição de vinis atrás de uma estante.</p></div>
+   <div><span>A novidade</span><p>Uma loja de discos na antiga garagem da casa.</p></div>
+  </div>
+ </div><div class="ft2"><span></span><span>03</span></div></section></div><div class="pw"><section class="pg pgx" id="p4" data-nav="Exclusiva" data-sub="A loja de discos"><div class="bgx"><img src="img/toca.jpg" alt="Parede de discos e toca-discos"></div><div class="shd"></div><div class="hd2"><span>Para Juliana Bublitz</span><img class="hdl" src="/pauta/img/xarao.png" alt="XARÃO"><span>Exclusiva</span></div>
+ <div class="xin"><span class="lb">Exclusiva para a 360 Graus</span>
+  <h2 class="sf">Uma loja<br>de discos.</h2>
+  <p>O próximo projeto do LÁ é uma loja de discos de vinil na antiga garagem da casa, junto à entrada voltada para a Rua Barão de Santo Ângelo. Ela vai reunir discos e chope, com a ideia de incluir moda mais adiante. A abertura está prevista para até o fim de dezembro.</p>
+ </div><div class="ft2"><span></span><span>04</span></div></section></div><div class="pw"><section class="pg" id="p5" data-nav="Lá no salão" data-sub=""><div class="hd2"><span>Para Juliana Bublitz</span><img class="hdl" src="/pauta/img/xarao.png" alt="XARÃO"><span>Repara nos detalhes</span></div>
+ <div class="ph" style="height:185px"><img src="img/escada.jpg" alt="Escada com lustre artesanal e vitral" style="object-position:50% 30%"></div>
  <div class="in" style="padding-top:20px">
   <h2 class="sf h2c">Lá no salão.</h2>
   <div class="stp" style="margin-top:14px"><i>01</i><div><span>O piano embaixo da escada</span><p>É o piano de cauda da família do André, o mesmo em que ele aprendeu a tocar quando criança.</p></div></div>
   <div class="stp"><i>02</i><div><span>O lustre e os vitrais</span><p>O lustre artesanal da escada, os vitrais, os papéis de parede e as peças garimpadas misturam o antigo e o novo.</p></div></div>
-  <div class="stp"><i>03</i><div><span>O som</span><p>Cerca de 140 placas acústicas e dez caixas JBL suspensas levam a música do salão à sala de audição, num volume que deixa&nbsp;conversar.</p></div></div>
- </div><div class="ft2"><span></span><img class="ftl" src="/pauta/img/xarao.png" alt="xarão"><span>05</span></div></section></div><div class="pw"><section class="pg" id="p10" data-nav="Lá em cima" data-sub="A estante, as capas, as caixas e a pista"><div class="hd2"><span>LÁ Cozinha &amp; Audiobar · Guia de imprensa</span><span>Repara nos detalhes</span></div>
- <div class="ph" style="height:194px"><img src="img/sala.jpg" alt="Sala de audição com a parede de discos" style="object-position:50% 47%"></div>
+  <div class="stp"><i>03</i><div><span>O som</span><p>Cerca de 140 placas acústicas e dez caixas JBL suspensas levam a música pela casa, num volume que deixa&nbsp;conversar.</p></div></div>
+ </div><div class="ft2"><span></span><span>05</span></div></section></div><div class="pw"><section class="pg" id="p6" data-nav="Lá na sala de audição" data-sub=""><div class="hd2"><span>Para Juliana Bublitz</span><img class="hdl" src="/pauta/img/xarao.png" alt="XARÃO"><span>Repara nos detalhes</span></div>
+ <div class="ph" style="height:140px"><img src="img/sala.jpg" alt="Sala de audição com a parede de discos" style="object-position:50% 48%"></div>
  <div class="in" style="padding-top:20px">
-  <h2 class="sf h2c">Lá em cima.</h2><p class="ld5">A música tem uma sala secreta, feita para sentar e ouvir de&nbsp;verdade.</p>
-  <div class="stp" style="margin-top:14px"><i>04</i><div><span>A estante</span><p>Uma estante de livros se abre e revela a sala de audição, o segredo da casa. Pede para o André&nbsp;abrir.</p></div></div>
+  <h2 class="sf h2c">Lá na sala<br>de audição.</h2>
+  <div class="stp" style="margin-top:14px"><i>04</i><div><span>A estante</span><p>Ela se abre e revela a sala de audição. Pede para o André abrir.</p></div></div>
   <div class="stp"><i>05</i><div><span>A parede de capas</span><p>São os discos do próprio André, numa parede que nasceu para ser a marca registrada do LÁ.</p></div></div>
   <div class="stp"><i>06</i><div><span>As caixas de imbuia</span><p>Feitas sob medida pela Müzikau Lab, de São Paulo. O som da sala não vaza para o resto da casa.</p></div></div>
   <div class="stp"><i>07</i><div><span>A pista</span><p>Os DJs tocam no vinil, e a noite, aos poucos, convida a&nbsp;dançar.</p></div></div>
- </div><div class="ft2"><span></span><img class="ftl" src="/pauta/img/xarao.png" alt="xarão"><span>06</span></div></section></div><div class="pw"><section class="pg pgpalco" id="p11" data-nav="Lá na cozinha" data-sub="A cozinha do chef Dudu Poerner"><div class="hd2"><span>LÁ Cozinha &amp; Audiobar · Guia de imprensa</span><span>Repara nos detalhes</span></div><div class="ph" style="height:192px"><img src="img/camaroes.jpg" alt="Camarões Muhammara" style="object-position:50% 50%"></div><div class="in" style="padding-top:20px"><h2 class="sf h2c">Lá na cozinha.</h2><p class="ld5">O fogo encontra nossas origens. Do chef Dudu Poerner, que passou pelo Noma e foi vice-campeão do Mestre do Sabor.</p><div class="lul" style="margin-top:14px"><div class="lu hi"><i>01</i><div><b class="sf">½ Tartar ½ Kibe Cru</b><em>A versão do chef para o steak tartar.</em></div></div><div class="lu"><i>02</i><div><b class="sf">Cenouras Assadas</b><em>Com tahine, mel e zaatar.</em></div></div><div class="lu hi"><i>03</i><div><b class="sf">Camarões Muhammara</b><em>No espeto, na brasa, com vegetais do forno a lenha.</em></div></div></div><p class="btn1" style="margin-top:14px"><a href="https://drive.google.com/drive/folders/1EY5b1cHSBChPo0mU7EUXXmUKswgG5lHw" target="_blank" rel="noopener">Ver os pratos</a></p></div><div class="ft2"><span></span><img class="ftl" src="/pauta/img/xarao.png" alt="xarão"><span>00</span></div></section></div><div class="pw"><section class="pg pgpalco" id="p12" data-nav="Lá no bar" data-sub="Coquetéis e vinhos"><div class="hd2"><span>LÁ Cozinha &amp; Audiobar · Guia de imprensa</span><span>Repara nos detalhes</span></div><div class="ph tri" style="height:176px;grid-template-columns:1fr 1fr"><img src="img/laimounada.jpg" alt="Laimounada" style="object-position:62% 50%"><img src="img/rumman.jpg" alt="Rumman" style="object-position:50% 88%"></div><div class="in" style="padding-top:20px"><h2 class="sf h2c">Lá no bar.</h2><p class="ld5">O caminho também pode começar pelo&nbsp;copo.</p><div class="lul" style="margin-top:14px"><div class="lu hi"><i>01</i><div><b class="sf">Laimounada</b><em>Limões inteiros macerados no açúcar, como na limonada libanesa, com e sem&nbsp;álcool.</em></div></div><div class="lu"><i>02</i><div><b class="sf">Rumman</b><em>Tequila, romã e água de manga.</em></div></div></div><div class="cm4"><span>Atrás do balcão</span><p class="sf">Fred Muller, do Olivos, e Beto Galetto, do Barzito. Vinhos da sommelier Roselaine Rosa.</p></div><p class="btn1" style="margin-top:14px"><a href="https://drive.google.com/drive/folders/1waP9duI3I5ruYhll0ecJ_yiiQHIeEOKg" target="_blank" rel="noopener">Ver os drinques</a></p></div><div class="ft2"><span></span><img class="ftl" src="/pauta/img/xarao.png" alt="xarão"><span>00</span></div></section></div><div class="pw"><section class="pg " id="p13" data-nav="Quem faz o LÁ" data-sub="As pessoas por trás da casa"><div class="hd2"><span>LÁ Cozinha &amp; Audiobar · Guia de imprensa</span><span>Quem faz</span></div><div class="in" style="padding-top:48px"><h2 class="sf h2c">Quem faz<br>o LÁ.</h2><div class="so8"><p><b class="sf">André Malcon</b>Idealizador e proprietário</p><p><b class="sf">Dudu Poerner</b>Chef</p><p><b class="sf">Fred Muller</b>Coquetelaria</p><p><b class="sf">Beto Galetto</b>Coquetelaria</p><p><b class="sf">Roselaine Rosa</b>Sommelier</p><p><b class="sf">Dado Simch Atelier</b>Arquitetura e paisagismo</p><p><b class="sf">Studio Vivian</b>Arquitetura</p><p><b class="sf">Müzikau Lab</b>Caixas de som</p></div></div><div class="ft2"><span></span><img class="ftl" src="/pauta/img/xarao.png" alt="xarão"><span>00</span></div></section></div><div class="pw"><section class="pg pg3" id="p15" data-nav="Serviço" data-sub="Horários e reservas"><div class="hd2"><span>LÁ Cozinha &amp; Audiobar · Guia de imprensa</span><span>Serviço</span></div>
+ </div><div class="ft2"><span></span><span>06</span></div></section></div><div class="pw"><section class="pg" id="p7" data-nav="Lá na cozinha" data-sub=""><div class="hd2"><span>Para Juliana Bublitz</span><img class="hdl" src="/pauta/img/xarao.png" alt="XARÃO"><span>Lá na cozinha</span></div>
+ <div class="ph" style="height:270px"><img src="img/camaroes.jpg" alt="Camarões Muhammara" style="object-position:50% 50%"></div>
+ <p class="cap">Camarões Muhammara</p>
+ <div class="in" style="padding-top:16px">
+  <h2 class="sf h2c">Lá na cozinha.</h2>
+  <p class="bd" style="font-size:14.5px;color:#3F3E3B;max-width:353px">O chef Dudu Poerner, que passou pelo Noma e foi vice-campeão do Mestre do Sabor, criou uma cozinha moderna com influências libanesas. Os pratos são porções para compartilhar, e entre os destaques estão o ½ Tartar ½ Kibe Cru, as Cenouras Assadas com tahine, mel e zaatar e os Camarões Muhammara na brasa.</p>
+  <p class="btn1"><a href="https://drive.google.com/drive/folders/1EY5b1cHSBChPo0mU7EUXXmUKswgG5lHw" target="_blank" rel="noopener">Ver os pratos</a></p>
+ </div><div class="ft2"><span></span><span>07</span></div></section></div><div class="pw"><section class="pg" id="p8" data-nav="Lá no bar" data-sub=""><div class="hd2"><span>Para Juliana Bublitz</span><img class="hdl" src="/pauta/img/xarao.png" alt="XARÃO"><span>Lá no bar</span></div>
+ <div class="ph" style="height:270px"><img src="img/tabule.jpg" alt="Quebrando o Tabule" style="object-position:55% 50%"></div>
+ <p class="cap">Quebrando o Tabule</p>
+ <div class="in" style="padding-top:16px">
+  <h2 class="sf h2c">Lá no bar.</h2>
+  <p class="bd" style="font-size:14.5px;color:#3F3E3B;max-width:353px">A carta de drinques parte de ervas, cítricos e especiarias do Mediterrâneo e do Oriente Médio. A Laimounada, com e sem álcool, nasce da limonada libanesa, e o Rumman leva tequila, romã e água de manga.</p>
+  <p class="btn1"><a href="https://drive.google.com/drive/folders/1waP9duI3I5ruYhll0ecJ_yiiQHIeEOKg" target="_blank" rel="noopener">Ver os drinques</a></p>
+ </div><div class="ft2"><span></span><span>08</span></div></section></div><div class="pw"><section class="pg" id="p9" data-nav="Quem faz o LÁ" data-sub="Os nomes por trás da casa"><div class="hd2"><span>Para Juliana Bublitz</span><img class="hdl" src="/pauta/img/xarao.png" alt="XARÃO"><span>Quem faz</span></div>
+ <div class="in" style="padding-top:56px">
+  <h2 class="sf h2c">Quem faz<br>o LÁ.</h2>
+  <div class="nm">
+   <p><b class="sf">André Malcon</b>Idealizador e proprietário</p>
+   <p><b class="sf">Dudu Poerner</b>Chef, assina a cozinha</p>
+   <p><b class="sf">Fred Muller e Beto Galetto</b>Carta de coquetéis</p>
+   <p><b class="sf">Roselaine Rosa</b>Sommelier, carta de vinhos</p>
+   <p><b class="sf">Studio Vivian e Dado Simch Atelier</b>Arquitetura</p>
+   <p><b class="sf">Dado Simch Atelier</b>Paisagismo</p>
+  </div>
+ </div><div class="ft2"><span></span><span>09</span></div></section></div><div class="pw"><section class="pg pg3" id="p10" data-nav="Serviço" data-sub="Horários e reservas"><div class="hd2"><span>Para Juliana Bublitz</span><img class="hdl" src="/pauta/img/xarao.png" alt="XARÃO"><span>Serviço</span></div>
  <div class="in" style="padding-top:56px">
   <h2 class="sf h2c">Serviço.</h2>
   <div class="rows" style="margin-top:22px">
@@ -809,10 +789,21 @@ body.pdf .ixb,body.pdf .ix{display:none!important}
    <div class="rw"><i>04</i><div><span>Cardápio</span><p>Pratos para compartilhar. A casa sugere mais de um por pessoa.</p></div><nav></nav></div>
    <div class="rw"><i>05</i><div><span>Reservas</span><p>Pelo WhatsApp da casa, na bio do Instagram.</p></div><nav><a href="https://www.instagram.com/la.audiobar/" target="_blank" rel="noopener">@la.audiobar</a></nav></div>
   </div>
-  <div class="cxb" style="margin-top:16px"><p>O serviço completo, pronto para colar na coluna.</p><button type="button" data-t="LÁ Cozinha &amp; Audiobar&#10;Onde: Rua Barão de Santo Ângelo, 384, Moinhos de Vento, Porto Alegre.&#10;Jantar: terça a sábado, das 18h30 às 23h30.&#10;Almoço: sábados e domingos, das 11h30 às 15h30.&#10;Cardápio: pratos em porções para compartilhar; a casa sugere mais de um prato por pessoa.&#10;Reservas: pelo WhatsApp oficial do LÁ, disponível na bio do Instagram.&#10;Instagram: @la.audiobar">Copiar</button></div>
- </div><div class="ft2"><span></span><img class="ftl" src="/pauta/img/xarao.png" alt="xarão"><span>10</span></div></section></div><div class="pw"><section class="pg " id="p16" data-nav="Material de imprensa" data-sub="Release, fotos e o teu guia em PDF"><div class="hd2"><span>LÁ Cozinha &amp; Audiobar · Guia de imprensa</span><span>Imprensa</span></div><div class="in" style="padding-top:48px"><h2 class="sf h2c">Material<br>de imprensa.</h2><p class="ld5" style="margin-top:10px">Release oficial e fotos inéditas, separadas para a coluna.</p><div class="ims"><div class="im"><div><b class="sf">Release</b><p>O texto oficial do LÁ.</p></div><a href="https://docs.google.com/document/d/1EscQqkV8Dr640FW2RBbXOd3Ts8qceUFnNc68DK5rfHM/preview" target="_blank" rel="noopener" aria-label="Abrir o release">Abrir</a></div><div class="im"><div><b class="sf">Fotos em alta</b><p>Casa, pratos e drinques.</p></div><a href="https://drive.google.com/drive/folders/1MMAqMz5flcyMeFRHSy8_KbJD-vNUMU-K" target="_blank" rel="noopener" aria-label="Abrir todas as fotos">Abrir</a></div><div class="im"><div><b class="sf">Fotos do André</b><p>André Malcon na sala de audição.</p></div><a href="https://drive.google.com/drive/folders/1_07wKOF6Gc-nkA4LxfPYgNKoqphI3YC7" target="_blank" rel="noopener" aria-label="Abrir as fotos do André">Abrir</a></div><div class="im"><div><b class="sf">O teu guia em PDF</b><p>Para guardar e abrir sem internet.</p></div><a href="agenda.pdf" target="_blank" rel="noopener">Baixar</a></div></div><p class="cred">Créditos: Lucas Freitas/Montanha Studios (casa, pratos e drinques) e Dani Villar/Divulgação (André).</p></div><div class="ft2"><span></span><img class="ftl" src="/pauta/img/xarao.png" alt="xarão"><span>00</span></div></section></div><div class="pw"><section class="pg pgfim" id="p17" data-nav="Contato" data-sub="Xarão e Potter">
- <div class="wm20"><img src="/pauta/img/xarao.png" alt="xarão"><p>Comunicação e Relações Públicas</p></div>
- <div class="fim2"><p class="fty sf">Qualquer dúvida, entre em contato&nbsp;conosco.</p>
+ </div><div class="ft2"><span></span><span>10</span></div></section></div><div class="pw"><section class="pg" id="p11" data-nav="Material" data-sub="Release e fotos"><div class="hd2"><span>Para Juliana Bublitz</span><img class="hdl" src="/pauta/img/xarao.png" alt="XARÃO"><span>Material</span></div>
+ <div class="in" style="padding-top:12px">
+  <h2 class="sf h2c">Material de imprensa.</h2>
+  <p class="ld5" style="margin-top:10px">As fotos são inéditas e foram separadas para a coluna.</p>
+  <div class="ims">
+   <div class="im"><div><b class="sf">Release</b><p>O texto completo do LÁ.</p></div><a href="https://docs.google.com/document/d/1EscQqkV8Dr640FW2RBbXOd3Ts8qceUFnNc68DK5rfHM/preview" target="_blank" rel="noopener" aria-label="Abrir o release">Abrir</a></div>
+   <div class="im"><div><b class="sf">Todas as fotos</b><p>Casa, André, pratos e drinques.</p></div><a href="https://drive.google.com/drive/folders/1MMAqMz5flcyMeFRHSy8_KbJD-vNUMU-K" target="_blank" rel="noopener" aria-label="Abrir todas as fotos">Abrir</a></div>
+   <div class="im"><div><b class="sf">Fotos do André</b><p>André Malcon na sala de audição.</p></div><a href="https://drive.google.com/drive/folders/1_07wKOF6Gc-nkA4LxfPYgNKoqphI3YC7" target="_blank" rel="noopener" aria-label="Abrir as fotos do André">Abrir</a></div>
+   <div class="im"><div><b class="sf">Fotos dos pratos</b><p>A cozinha do chef Dudu Poerner.</p></div><a href="https://drive.google.com/drive/folders/1EY5b1cHSBChPo0mU7EUXXmUKswgG5lHw" target="_blank" rel="noopener" aria-label="Abrir as fotos dos pratos">Abrir</a></div>
+   <div class="im"><div><b class="sf">Fotos dos drinques</b><p>A carta de Fred Muller e Beto Galetto.</p></div><a href="https://drive.google.com/drive/folders/1waP9duI3I5ruYhll0ecJ_yiiQHIeEOKg" target="_blank" rel="noopener" aria-label="Abrir as fotos dos drinques">Abrir</a></div>
+  </div>
+  <p class="cred">Créditos: Lucas Freitas/Montanha Studios (casa, pratos e drinques) e Dani Villar/Divulgação (André).</p>
+ </div><div class="ft2"><span></span><span>11</span></div></section></div><div class="pw"><section class="pg pgfim" id="p12" data-nav="Contato" data-sub="Xarão e Potter">
+ <div class="hd2"><span>Para Juliana Bublitz</span><img class="hdl" src="/pauta/img/xarao.png" alt="XARÃO"><span>Contato</span></div><div class="in" style="padding-top:56px"><h2 class="sf h2c">Assessoria<br>de imprensa.</h2><p class="ld5" style="margin-top:10px">XARÃO Comunicação e Relações Públicas. Qualquer dúvida, entre em contato&nbsp;conosco.</p></div>
+ <div class="fim2">
   <div class="fg"><div><b class="sf">Xarão</b><i>Direção de Comunicação e Imprensa</i><a href="mailto:xarao@xarao.com.br">xarao@xarao.com.br</a><a href="https://wa.me/5521975211952" target="_blank" rel="noopener">+55 21 97521-1952</a></div><div><b class="sf">Rogério Potter</b><i>Atendimento da conta e Relações Públicas</i><a href="mailto:rogeriopotter.rp@gmail.com">rogeriopotter.rp@gmail.com</a><a href="https://wa.me/5551994384419" target="_blank" rel="noopener">+55 51 99438-4419</a></div></div>
  </div>
 </section></div><div class="bars"></div><div class="hint">Toque para passar →</div><div class="nxt">Próxima →</div><script>
@@ -821,10 +812,10 @@ body.pdf .ixb,body.pdf .ix{display:none!important}
  var H=document.documentElement;H.classList.add('st');
  var P=[].slice.call(document.querySelectorAll('.pw')),n=P.length,i=0;
  var B=document.querySelector('.bars');var F=document.body.dataset.f;B.innerHTML='<b class="tr"></b><b class="pr"></b>'+(F?'<img class="face" alt="" src="'+F+'">':'');
- var hint=document.querySelector('.hint'),nx=document.querySelector('.nxt');P.forEach(function(p,k){var f=p.querySelector('.ft2 span:last-child');var bk=p.querySelector('.ft2 span:first-child');if(bk&&k>0){bk.textContent='← Voltar';bk.className='fbk'}if(f&&k<n-1){f.innerHTML=k===0?'Abrir a agenda →':'<i>'+(k<9?'0':'')+(k+1)+' / '+n+'</i>Próxima →';f.className='fnx'}});var co=document.createElement('div');co.className='coach';co.textContent='Toque à direita para avançar e à esquerda para voltar';document.body.appendChild(co);var cs=0;
- function fit(){var w=window.innerWidth,h=window.innerHeight;var m=w>h?64:46;var s=Math.min(w/405,(h-m)/720);s=Math.floor(405*s/2)*2/405;H.style.setProperty('--s',s)}
+ var hint=document.querySelector('.hint'),nx=document.querySelector('.nxt');P.forEach(function(p,k){var f=p.querySelector('.ft2 span:last-child');if(f&&k<n-1){f.textContent=k===0?'Abrir a agenda →':'Próxima →';f.className='fnx'}});var co=document.createElement('div');co.className='coach';co.textContent='Toque à direita para avançar e à esquerda para voltar';document.body.appendChild(co);var cs=0;
+ function fit(){var w=window.innerWidth,h=window.innerHeight;var m=w>h?64:46;var s=Math.min(w/405,(h-m)/720);H.style.setProperty('--s',s)}
  var ib=document.createElement('button');ib.className='ixb';ib.type='button';ib.textContent='Índice';ib.setAttribute('aria-haspopup','dialog');document.body.appendChild(ib);
- var ix=document.createElement('div');ix.className='ix';ix.setAttribute('role','dialog');ix.setAttribute('aria-label','Índice');var L='';P.forEach(function(p,k){var sc=p.querySelector('section');if(!k||sc.dataset.skip)return;L+='<a href="#'+(k+1)+'" data-k="'+k+'"><i>'+(k<9?'0':'')+(k+1)+'</i><b>'+sc.dataset.nav+'</b>'+(sc.dataset.sub?'<em>'+sc.dataset.sub+'</em>':'')+'</a>'});
+ var ix=document.createElement('div');ix.className='ix';ix.setAttribute('role','dialog');ix.setAttribute('aria-label','Índice');var L='';P.forEach(function(p,k){var sc=p.querySelector('section');if(!k)return;L+='<a href="#'+(k+1)+'" data-k="'+k+'"><i>'+(k<9?'0':'')+(k+1)+'</i><b>'+sc.dataset.nav+'</b>'+(sc.dataset.sub?'<em>'+sc.dataset.sub+'</em>':'')+'</a>'});
  ix.innerHTML='<div class="ixw"><div class="ixh"><span>'+document.querySelector('.hd2 span').textContent+'</span><button type="button" class="ixc">Fechar</button></div><nav class="ixl">'+L+'</nav><div class="ixp"><p><b>Esta agenda em PDF</b>Salva no celular para abrir sem internet.</p><a href="agenda.pdf" target="_blank" rel="noopener">Abrir PDF</a></div></div>';document.body.appendChild(ix);
  function ixo(o){ix.classList.toggle('in',o);if(o){[].forEach.call(ix.querySelectorAll('.ixl a'),function(a){a.classList.toggle('on',+a.dataset.k===i)})}}
  ib.addEventListener('click',function(e){e.stopPropagation();ixo(true)});
@@ -833,7 +824,7 @@ body.pdf .ixb,body.pdf .ix{display:none!important}
  function show(j){i=Math.max(0,Math.min(n-1,j));P.forEach(function(p,k){p.classList.toggle('on',k===i)});B.style.setProperty('--p',n>1?i/(n-1):0);B.classList.toggle('off',i===0);ib.classList.toggle('off',i===0);nx.style.display=(i===0)?'':'none';if(i===1&&!cs){cs=1;co.classList.add('in');setTimeout(function(){co.classList.remove('in')},4200)}nx.textContent=i===0?'Toque para abrir →':'Próxima →';try{history.replaceState(null,'','#'+(i+1))}catch(e){}}
  fit();window.addEventListener('resize',fit);if(window.visualViewport)visualViewport.addEventListener('resize',fit);
  var m=parseInt((location.hash||'').slice(1),10);show(m>0?m-1:0);
- document.addEventListener('click',function(ev){if(ev.target.closest('.fbk')){show(i-1);return}var cb=ev.target.closest('.cpr button,.cxb button,.hb,.mkb,.tp,.lgr button');if(cb){try{navigator.clipboard.writeText(cb.dataset.t)}catch(e){}if(!cb.classList.contains('hb')&&!cb.classList.contains('tp'))cb.textContent='Copiado';cb.classList.add('ok');return}if(ev.target.closest('a,button'))return;var sl=window.getSelection&&String(window.getSelection());if(sl||Date.now()-td>450)return;var x=ev.clientX/window.innerWidth;show(x<0.3?i-1:i+1)});
+ document.addEventListener('click',function(ev){var cb=ev.target.closest('.cpr button,.cxb button,.hb,.mkb,.tp,.lgr button');if(cb){try{navigator.clipboard.writeText(cb.dataset.t)}catch(e){}if(!cb.classList.contains('hb')&&!cb.classList.contains('tp'))cb.textContent='Copiado';cb.classList.add('ok');return}if(ev.target.closest('a,button'))return;var sl=window.getSelection&&String(window.getSelection());if(sl||Date.now()-td>450)return;var x=ev.clientX/window.innerWidth;show(x<0.3?i-1:i+1)});
  var sx=null,td=0;document.addEventListener('mousedown',function(){td=Date.now()});document.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;td=Date.now()},{passive:true});
  document.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50){show(dx<0?i+1:i-1);e.preventDefault()}sx=null});
  window.addEventListener('hashchange',function(){var m=parseInt((location.hash||'').replace(/[^0-9]/g,''),10);if(m>0&&m-1!==i)show(m-1)});
