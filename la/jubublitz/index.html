@@ -753,6 +753,8 @@ body.pdf .ixb,body.pdf .ix{display:none!important}
 .dsq b{display:block;font-size:26px;font-weight:400;line-height:1.1;color:var(--ink);margin-top:8px}
 .dsq p{font:400 13.5px/1.45 Hk;color:#3F3E3B;margin-top:6px}
 .dk{margin-top:8px!important}
+.pgcx .cxph{overflow:hidden!important}
+.pgcx .cxph img{width:100%!important;height:100%!important;margin-left:0!important;object-position:50% 38%!important;display:block}
 </style></head><body data-g="https://xarao.com.br/la/jubublitz/" data-f="img/ju.jpg"><div class="pw"><section class="pg pgcx" id="p1" data-nav="Capa" data-sub="">
  <div class="ph cxph" style="--cw:100%;--cl:0;--cy:45%"><img src="img/mesa.jpg" alt="Salão do LÁ"><div class="cxn"><span>Para</span><b class="sf">Juliana Bublitz</b><span class="cxj">Coluna 360 Graus · GZH</span></div></div>
  <div class="cx1"><span>Guia de imprensa</span>
@@ -850,7 +852,7 @@ body.pdf .ixb,body.pdf .ix{display:none!important}
  var P=[].slice.call(document.querySelectorAll('.pw')),n=P.length,i=0;
  var B=document.querySelector('.bars');var F=document.body.dataset.f;B.innerHTML='<b class="tr"></b><b class="pr"></b>'+(F?'<img class="face" alt="" src="'+F+'">':'');
  var hint=document.querySelector('.hint'),nx=document.querySelector('.nxt');P.forEach(function(p,k){var f=p.querySelector('.ft2 span:last-child');var bk=p.querySelector('.ft2 span:first-child');if(bk&&k>0){bk.textContent='← Voltar';bk.className='fbk'}if(f&&k<n-1){f.innerHTML=k===0?'Abrir a agenda →':'<i>'+(k<9?'0':'')+(k+1)+' / '+n+'</i>Próxima →';f.className='fnx'}});var co=document.createElement('div');co.className='coach';co.textContent='Toque à direita para avançar e à esquerda para voltar';document.body.appendChild(co);var cs=0;
- function fit(){var w=window.innerWidth,h=window.innerHeight;var m=w>h?64:46;var s=Math.min(w/405,(h-m)/720);H.style.setProperty('--s',s)}
+ function fit(){var w=window.innerWidth,h=window.innerHeight;var m=w>h?64:46;var s=Math.min(w/405,(h-m)/720);s=Math.floor(405*s/2)*2/405;H.style.setProperty('--s',s)}
  var ib=document.createElement('button');ib.className='ixb';ib.type='button';ib.textContent='Índice';ib.setAttribute('aria-haspopup','dialog');document.body.appendChild(ib);
  var ix=document.createElement('div');ix.className='ix';ix.setAttribute('role','dialog');ix.setAttribute('aria-label','Índice');var L='';P.forEach(function(p,k){var sc=p.querySelector('section');if(!k||sc.dataset.skip)return;L+='<a href="#'+(k+1)+'" data-k="'+k+'"><i>'+(k<9?'0':'')+(k+1)+'</i><b>'+sc.dataset.nav+'</b>'+(sc.dataset.sub?'<em>'+sc.dataset.sub+'</em>':'')+'</a>'});
  ix.innerHTML='<div class="ixw"><div class="ixh"><span>'+document.querySelector('.hd2 span').textContent+'</span><button type="button" class="ixc">Fechar</button></div><nav class="ixl">'+L+'</nav><div class="ixp"><p><b>Esta agenda em PDF</b>Salva no celular para abrir sem internet.</p><a href="agenda.pdf" target="_blank" rel="noopener">Abrir PDF</a></div></div>';document.body.appendChild(ix);
