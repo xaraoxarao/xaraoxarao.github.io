@@ -12,6 +12,17 @@
 @font-face{font-family:Hk;src:url(/pauta/fonts/hanken.ttf);font-weight:100 900}
 :root{--r:#A3101F;--ink:#141414;--tx:#3d3c39;--mu:#8a877f}
 html{font-size:calc(min(100vw,56.25vh)/108);background:#e9e7e2}
+@supports(height:100dvh){html{font-size:calc(min(100vw,56.25dvh)/108)}}
+@media screen{
+html{overflow:hidden;height:100%}
+body{display:flex;align-items:center;height:100vh;height:100dvh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+body::-webkit-scrollbar{display:none}
+.pg{flex:0 0 auto;margin:0 calc((100vw - 108rem)/2)!important;scroll-snap-align:center;scroll-snap-stop:always}
+.nav{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(1.2rem + env(safe-area-inset-bottom));display:flex;gap:1rem;z-index:9}
+.nav button{font:500 2.4rem/1 Hk;border:0;border-radius:5rem;padding:2rem 3.2rem;background:rgba(20,20,20,.82);color:#fff;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.nav .ini{display:none}.nav.on .ini{display:block}
+}
+@media print{.nav{display:none}}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Hk,sans-serif;color:var(--tx);-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
@@ -60,19 +71,20 @@ h2{font-size:9.6rem;line-height:1.02;margin-top:2rem}
 .who .n{font:300 4rem/1.1 Nw,serif;color:var(--ink)}
 .who .c{font:500 2.6rem/1 Hk;color:var(--r);margin-top:2rem}
 .bv h2{font-size:12rem;line-height:1.02;margin-top:2.2rem}
-.bv .p{margin-top:8rem}
+.bv .p{margin-top:6rem}
 .bv .p+.p{margin-top:2.8rem}
 .bv .r{color:var(--r)}
 .bv .logo{position:absolute;left:10rem;bottom:12rem;width:31rem}
 /* chegada */
 .chg h2{font-size:12rem;margin-top:1.4rem}
 .chg h3{font:300 6rem/1.1 Nw,serif;color:var(--ink);letter-spacing:-.02em;margin-top:2.6rem}
-.chg .rows{margin-top:5rem}
-.chg .row{grid-template-columns:24rem 1fr;margin-bottom:3.4rem}
+.chg .rows{margin-top:7rem}
+.chg .row{grid-template-columns:24rem 1fr;margin-bottom:5rem}
 .ix{margin-top:2.2rem;list-style:none}
 .ix li a{display:flex;gap:3.6rem;align-items:baseline;font:300 4rem/1.62 Nw,serif;color:var(--ink)}
 .ix li i{font-size:3.4rem;color:var(--r);width:4rem}
 /* manifesto */
+.mfk{font:italic 300 7.2rem/1 Nw,serif;color:var(--r);letter-spacing:-.01em;padding-bottom:2.4rem;border-bottom:.2rem solid var(--r);display:inline-block;margin-bottom:1.4rem}
 .mf h2{font-size:9.4rem;line-height:1.04}
 .mf .lead{font-size:3.5rem;line-height:1.48;margin-top:3.6rem}
 .mfh{font:italic 300 4.4rem/1 Nw,serif;color:var(--r);margin-top:5.6rem;display:block}
@@ -141,10 +153,15 @@ h2{font-size:9.6rem;line-height:1.02;margin-top:2rem}
 <section class="pg bv" id="p2">
   <div class="in">
     <div class="rh"><span class="k">Guia de imprensa</span><span class="s">LÁ Cozinha &amp; Audiobar · Moinhos de Vento</span></div>
-    <span class="k" style="display:block;margin-top:16rem">Boas-vindas</span>
+    <span class="k" style="display:block;margin-top:12rem">Boas-vindas</span>
     <h2>Ju, seja<br>bem-vinda.</h2>
     <p class="p"><span class="r">Chegou o dia de conhecer o LÁ.</span> O <b>LÁ Cozinha &amp; Audiobar</b>, restaurante e listening bar no Moinhos de Vento, reúne cozinha moderna com influências libanesas, coquetelaria e música, e abre as portas para te receber.</p>
     <p class="p">Obrigado por estar com a gente. Este guia reúne o caminho para chegar, como será a tua visita e os materiais para consultar depois.</p>
+    <span class="k" style="display:block;margin-top:8rem">Fale com a gente</span>
+    <div class="ct2" style="margin-top:3.4rem">
+      <div><p class="sf">Xarão</p><small>Direção</small><a class="lk" href="https://wa.me/5521975211952">Falar com o Xarão</a></div>
+      <div><p class="sf">Rogério Potter</p><small>Atendimento e RP</small><a class="lk" href="https://wa.me/5551994384419">Falar com o Potter</a></div>
+    </div>
   </div>
   <img class="logo" src="img/g-xarao.png" alt="xarão">
 </section>
@@ -161,9 +178,7 @@ h2{font-size:9.6rem;line-height:1.02;margin-top:2rem}
       <div class="row"><span class="k">Recepção</span><span class="v">Às 18h30, <b>André Malcon</b>, idealizador e proprietário do LÁ, te recebe na casa.</span></div>
       <div class="row"><span class="k">Wi-Fi</span><span class="v">Senha <span class="sf">barao384</span></span></div>
     </div>
-    <div style="display:flex;gap:2.4rem"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Bar%C3%A3o+de+Santo+%C3%82ngelo+384+Moinhos+de+Vento+Porto+Alegre">Abrir no mapa</a><a class="btn ln" href="https://m.uber.com/ul/?action=setPickup&amp;pickup=my_location&amp;dropoff[formatted_address]=Rua%20Bar%C3%A3o%20de%20Santo%20%C3%82ngelo%2C%20384%2C%20Moinhos%20de%20Vento%2C%20Porto%20Alegre">Chamar um Uber</a></div>
-    <div style="margin-top:4.4rem"><a class="lk" href="https://wa.me/5551994384419">Falar com a equipe XARÃO</a></div>
-    <span class="k" style="display:block;margin-top:6.4rem">Neste guia</span>
+    <span class="k" style="display:block;margin-top:9rem">Neste guia</span>
     <ol class="ix">
       <li><a href="#p4"><i class="sf">04</i>Como será a tua visita</a></li>
       <li><a href="#p5"><i class="sf">05</i>Manifesto</a></li>
@@ -188,7 +203,7 @@ h2{font-size:9.6rem;line-height:1.02;margin-top:2rem}
     <p class="lead">Uma visita reservada para tu conheceres a casa em primeira mão.</p>
     <div class="rows">
       <div class="row"><span class="k">A chegada</span><span class="v">O <b>André Malcon</b> te espera e apresenta a casa.</span></div>
-      <div class="row"><span class="k">À mesa</span><span class="v">Depois, a ideia é que tu conheças alguns pratos do menu do chef <b>Dudu Poerner</b>.</span></div>
+      <div class="row"><span class="k">À mesa</span><span class="v">A ideia é que você conheça os pratos do chef <b>Dudu Poerner</b> e fique à vontade. É um prazer te receber.</span></div>
       <div class="row"><span class="k">Na taça</span><span class="v">Drinks da carta de <b>Fred Muller</b> e <b>Beto Galetto</b>.</span></div>
     </div>
   </div>
@@ -197,9 +212,9 @@ h2{font-size:9.6rem;line-height:1.02;margin-top:2rem}
 
 <!-- 05 manifesto -->
 <section class="pg mf" id="p5">
-  <div class="ph duo" style="height:70rem"><img src="img/g-mf1.jpg" alt="Drinque sobre o piano"><img src="img/g-mf2.jpg" alt="Lustre da escada"></div>
-  <div class="in" style="padding-top:7.4rem">
-    <span class="k">Manifesto</span>
+  <div class="ph duo" style="height:62rem"><img src="img/g-mf1.jpg" alt="Drinque sobre o piano"><img src="img/g-mf2.jpg" alt="Lustre da escada"></div>
+  <div class="in" style="padding-top:6rem">
+    <p class="mfk">Manifesto</p>
     <h2>Lá é muito mais<br>que um restaurante.</h2>
     <p class="lead">Lá é uma nota musical e também um lugar. Desse encontro nasceu um refúgio sensorial desenhado nos mínimos detalhes, onde cada espaço é um portal e cada sentido pode levar você a algum lugar diferente.</p>
     <span class="mfh">Lá fora,</span>
@@ -235,7 +250,7 @@ h2{font-size:9.6rem;line-height:1.02;margin-top:2rem}
     <div class="rows" style="margin-top:4.4rem">
       <div class="row"><span class="k">Primeiro andar</span><span class="v"><span class="sf">Restaurante</span><small>O jantar acontece no salão do piano de cauda.</small></span></div>
       <div class="row"><span class="k">Segundo andar</span><span class="v"><span class="sf">Sala de audição</span><small>Um espaço dedicado à escuta de discos em vinil.</small></span></div>
-      <div class="row"><span class="k">Lá fora</span><span class="v"><span class="sf">Jardim</span><small>Onde fica a Mesa do Constantino.</small></span></div>
+      <div class="row"><span class="k">Lá fora</span><span class="v"><span class="sf">Jardim</span><small>Um jardim que convida a desacelerar.</small></span></div>
     </div>
     <div class="vt">
       <span class="k">Para voltar</span>
@@ -347,4 +362,13 @@ h2{font-size:9.6rem;line-height:1.02;margin-top:2rem}
   <a class="lk ig" href="https://www.instagram.com/xaraoxarao/">@xaraoxarao</a>
 </section>
 
+<div class="nav" id="nav"><button class="ini" type="button" onclick="go(1)">← Início</button><button type="button" id="nx" onclick="go(cur()+1)">Arraste para o lado →</button></div>
+<script>
+var P=document.querySelectorAll('section.pg');
+function cur(){var w=innerWidth;return Math.round(document.body.scrollLeft/w)+1}
+function go(n){n=Math.max(1,Math.min(P.length,n));P[n-1].scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'})}
+document.querySelectorAll('a[href^="#p"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();go(+a.getAttribute('href').slice(2))})});
+document.body.addEventListener('scroll',function(){var c=cur(),n=document.getElementById('nav'),x=document.getElementById('nx');n.classList.toggle('on',c>1);x.style.display=c>=P.length?'none':'block';x.textContent=c>1?'Próxima →':'Arraste para o lado →'},{passive:true});
+addEventListener('keydown',function(e){if(e.key=='ArrowRight')go(cur()+1);if(e.key=='ArrowLeft')go(cur()-1)});
+</script>
 </body></html>
