@@ -185,7 +185,7 @@ h2{font-size:9.6rem;line-height:1.02;margin-top:2rem}
 #intro .t3{font:italic 300 6vw/1.35 Nw,serif;margin-top:3vh;opacity:.95}
 #intro button{margin-top:7vh;font:500 15px/1 Hk;letter-spacing:.06em;color:var(--r);background:#fff;border:0;border-radius:40px;padding:18px 34px;cursor:pointer}
 @media(min-width:700px){#intro .t2{font-size:72px}#intro .t3{font-size:30px}}
-@media print{#intro{display:none}}
+@media print{#intro{display:none}.cpb{display:none}.capa .ph img{animation:none}}
 .capa .ph img{animation:zoom 9s ease-out both}
 @keyframes zoom{from{transform:scale(1.12)}to{transform:scale(1)}}
 .pd{display:flex;flex-wrap:wrap;gap:1rem 3.4rem;margin-top:1.6rem}
@@ -296,7 +296,7 @@ h2{font-size:9.6rem;line-height:1.02;margin-top:2rem}
     <div class="tags"><span>#HiltonPortoAlegre</span><span>#ClosDuMoulin</span><span>#BrunchDeDomingo</span><span>#MoinhosDeVento</span></div>
     <span class="k" style="display:block;margin-top:5rem">Serviço para copiar</span>
     <div class="cp"><p id="txt">Brunch do Hilton Porto Alegre · Restaurante Clos Du Moulin, 5º andar · Rua Olavo Barreto Viana, 18, Moinhos de Vento, Porto Alegre · Domingos, das 10h30 às 15h · @hiltonportoalegre</p></div>
-    <button class="cpb" type="button" onclick="navigator.clipboard.writeText(document.getElementById('txt').innerText);this.textContent='Copiado ✓'">Copiar o serviço</button>
+    <button class="cpb" type="button" onclick="var t=document.getElementById('txt').innerText,b=this;function ok(){b.textContent='Copiado ✓'}function fb(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();ok()}if(navigator.clipboard){navigator.clipboard.writeText(t).then(ok,fb)}else{fb()}">Copiar o serviço</button>
   </div>
   <div class="ft"><span>Guia do convidado</span><span>7 / 8</span></div>
 </section></div>
