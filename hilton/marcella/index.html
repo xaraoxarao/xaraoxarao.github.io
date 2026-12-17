@@ -159,7 +159,24 @@ h2{font-size:9.6rem;line-height:1.02;margin-top:2rem}
 @page{size:1080px 1920px;margin:0}
 </style>
 <style>.ini2{width:15rem;height:15rem;border-radius:50%;display:flex;align-items:center;justify-content:center;font:300 5.6rem/1 Nw,serif;color:var(--r);background:#fff;box-shadow:0 0 0 .4rem #fff,0 0 0 .6rem var(--r)}
-.capa .ph img{object-position:50% 40%}</style>
+.capa .ph img{object-position:50% 40%}.tl{list-style:none;margin-top:5rem;border-left:.2rem solid var(--r);padding-left:4.4rem}
+.tl li{position:relative;margin-bottom:4.6rem}
+.tl li:before{content:"";position:absolute;left:-5.3rem;top:1.3rem;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--r)}
+.tl .h{display:block;font:500 1.7rem/1 Hk;letter-spacing:.24em;text-transform:uppercase;color:var(--r)}
+.tl b{display:block;font:300 4.4rem/1.15 Nw,serif;color:var(--ink);margin-top:1.2rem}
+.tl p{font:400 2.5rem/1.6 Hk;color:var(--tx);margin-top:1rem}
+.tl p strong{color:var(--ink);font-weight:600}
+.big{font:300 5.2rem/1.25 Nw,serif;color:var(--ink);margin-top:4rem}.big i{color:var(--r)}
+.blk{margin-top:4.6rem}.blk .k{display:block}.blk p{font:300 3.5rem/1.4 Nw,serif;color:var(--ink);margin-top:1.4rem}
+.esg{font-style:normal;display:inline-block;font:500 1.6rem/1 Hk;letter-spacing:.2em;text-transform:uppercase;color:#fff;background:var(--r);padding:1rem 1.6rem;border-radius:5rem;margin-left:1.6rem;vertical-align:middle}
+.pt{margin-top:4rem;padding:3.6rem 4rem;background:#f6f3ee;border-radius:2rem}
+.pt .k{display:block}.pt p{font:400 2.5rem/1.6 Hk;color:var(--tx);margin-top:1.4rem}.pt p b{color:var(--ink)}
+.cp{margin-top:2.4rem;padding:3.4rem 4rem;border:.2rem solid var(--ink);border-radius:2rem}
+.cp p{font:400 2.55rem/1.65 Hk;color:var(--ink)}
+.cpb{margin-top:2.4rem;font:500 2.2rem/1 Hk;color:#fff;background:var(--r);border:0;border-radius:5rem;padding:2rem 3.6rem;cursor:pointer}
+.tags{display:flex;flex-wrap:wrap;gap:1.4rem 2.6rem;margin-top:2rem}.tags span{font:400 2.7rem/1.2 Hk;color:var(--r)}
+.igs{display:grid;grid-template-columns:1fr 1fr;gap:3rem;margin-top:2.4rem}.igs small{display:block;font:500 1.6rem/1 Hk;letter-spacing:.2em;text-transform:uppercase;color:var(--mu);margin-bottom:1.4rem}
+</style>
 </head><body>
 
 <!-- 01 capa -->
@@ -167,11 +184,10 @@ h2{font-size:9.6rem;line-height:1.02;margin-top:2rem}
   <div class="ph"><img src="img/capa.jpg" alt="Hilton Porto Alegre, no Moinhos de Vento"></div>
   <div class="cx">
     <span class="k">Guia do convidado</span>
-    <h1>Domingo de brunch</h1>
+    <h1>Domingo de brunch no Hilton</h1>
     <div class="pa"><img src="img/marcella.jpg" alt="Marcella Lorenzon"><div><span>Para</span><p class="n">Marcella Lorenzon</p><p class="c">Com Luciano Potter e os filhos</p></div></div>
-    <p class="dt">Domingo, 20 de dezembro · das 10h30 às 15h</p>
-    <p class="ad">Rua Olavo Barreto Viana, 18</p>
-    <div class="go"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Hilton+Porto+Alegre+Rua+Olavo+Barreto+Viana+18+Moinhos+de+Vento+Porto+Alegre">Como chegar</a><a class="btn ln" href="https://m.uber.com/ul/?action=setPickup&amp;pickup=my_location&amp;dropoff[formatted_address]=Hilton%20Porto%20Alegre%2C%20Rua%20Olavo%20Barreto%20Viana%2C%2018%2C%20Moinhos%20de%20Vento%2C%20Porto%20Alegre">Chamar um Uber</a></div>
+    <p class="dt">Domingo, 20 de dezembro · a partir das 10h30</p>
+    <p class="ad">Clos Du Moulin · 5º andar</p>
   </div>
   <p class="bt"><span>Hilton Porto Alegre</span> · Moinhos de Vento</p>
 </section></div>
@@ -179,112 +195,120 @@ h2{font-size:9.6rem;line-height:1.02;margin-top:2rem}
 <!-- 02 boas-vindas -->
 <div class="slot"><section class="pg bv" id="p2">
   <div class="in">
-    <div class="rh"><span class="k">Guia do convidado</span><span class="s">Hilton Porto Alegre · Moinhos de Vento</span></div>
+    <div class="rh"><span class="k">Guia do convidado</span><span class="s">Hilton Porto Alegre · Clos Du Moulin</span></div>
     <span class="k" style="display:block;margin-top:12rem">Boas-vindas</span>
     <h2>Marcella, seja<br>bem-vinda.</h2>
-    <p class="p"><span class="r">Chegou o domingo de brunch.</span> Você, o Luciano e as crianças são convidados do <b>Hilton Porto Alegre</b> para o brunch do <b>Clos Du Moulin</b>, no quinto andar do hotel, no Moinhos de Vento.</p>
-    <p class="p">Obrigado por estar com a gente. Este guia reúne o caminho para chegar, como será o domingo de vocês e o que vale provar à mesa.</p>
+    <p class="big">Domingo é dia de mesa cheia, <i>sem pressa</i> e com as crianças por perto.</p>
+    <p class="p">É assim o brunch do <b>Clos Du Moulin</b>, um dos restaurantes do Hilton Porto Alegre, no quinto andar do hotel. Um buffet completo, pratos que passam pela mesa ao longo da manhã e uma estação inteira dedicada aos sabores do Sul.</p>
+    <p class="p">Neste domingo, a mesa é sua, do Luciano e das crianças. Preparamos este guia para que vocês só precisem chegar e aproveitar.</p>
   </div>
-  <div class="ft"><span>Guia do convidado</span><span>2 / 8</span></div>
+  <div class="ft"><span>Guia do convidado</span><span>2 / 9</span></div>
 </section></div>
 
-<!-- 03 chegada -->
-<div class="slot"><section class="pg chg" id="p3">
-  <div class="in">
-    <div class="rh"><span class="k">Guia do convidado</span><span class="s">Hilton Porto Alegre · Moinhos de Vento</span></div>
-    <span class="k" style="display:block;margin-top:9rem">Domingo, 20 de dezembro · das 10h30 às 15h</span>
-    <h2>Sua chegada</h2>
-    <h3>Restaurante Clos Du Moulin</h3>
-    <div class="rows">
-      <div class="row"><span class="k">Endereço</span><span class="v" style="color:var(--ink)">Rua Olavo Barreto Viana, 18<br><span style="color:var(--tx)">Moinhos de Vento, Porto Alegre</span></span></div>
-      <div class="row"><span class="k">Onde</span><span class="v">No <b>5º andar</b> do hotel.</span></div>
-      <div class="row"><span class="k">Reserva</span><span class="v">Mesa para quatro, em nome de <b>Marcella Lorenzon</b>. Na chegada, é só dizer o seu nome.</span></div>
-    </div>
-    <span class="k" style="display:block;margin-top:9rem">Neste guia</span>
-    <ol class="ix">
-      <li><a href="#p4"><i class="sf">04</i>Como será o seu domingo</a></li>
-      <li><a href="#p5"><i class="sf">05</i>Na mesa</a></li>
-      <li><a href="#p6"><i class="sf">06</i>Repare nestes detalhes</a></li>
-      <li><a href="#p7"><i class="sf">07</i>Para publicar e marcar</a></li>
-      <li><a href="#p8"><i class="sf">08</i>Assessoria de imprensa</a></li>
-    </ol>
-  </div>
-  <div class="ft"><span>Guia do convidado</span><span>3 / 8</span></div>
-</section></div>
-
-<!-- 04 domingo -->
-<div class="slot"><section class="pg" id="p4">
-  <div class="ph" style="height:66rem"><img src="img/clos.jpg" alt="Brunch no Clos Du Moulin" style="object-position:50% 40%"></div>
-  <div class="in" style="padding-top:8rem">
-    <span class="k">O brunch</span>
-    <h2>Como será<br>o seu domingo</h2>
-    <p class="lead">Um almoço de domingo pensado para durar mais, com mais tempo à mesa, serviço contínuo e menos pressa.</p>
-    <div class="rows">
-      <div class="row"><span class="k">O buffet</span><span class="v">Mesa de pães, toasts, a <b>Estação Gaúcha</b> e as sobremesas, para servir à vontade.</span></div>
-      <div class="row"><span class="k">À mesa</span><span class="v">Um <b>menu degustação volante</b>: seis pratos servidos em pequenas etapas ao longo do brunch.</span></div>
-      <div class="row"><span class="k">Quem assina</span><span class="v">O chef executivo <b>Luiz Santo</b>.</span></div>
-    </div>
-  </div>
-  <div class="ft"><span>Guia do convidado</span><span>4 / 8</span></div>
-</section></div>
-
-<!-- 05 na mesa -->
-<div class="slot"><section class="pg" id="p5">
-  <div class="ph" style="height:56rem"><img src="img/rigatoni.jpg" alt="Rigatoni ao molho de queijos com salmão e ovas de bottarga"></div>
+<!-- 03 roteiro -->
+<div class="slot"><section class="pg" id="p3">
+  <div class="ph" style="height:52rem"><img src="img/kids.jpg" alt="O canto das crianças no Clos Du Moulin"></div>
   <div class="in" style="padding-top:6rem">
-    <span class="k">Os pratos volantes</span>
-    <h2>Na mesa</h2>
-    <p class="p" style="font-size:2.5rem;margin-top:2.4rem">Entre café da manhã tardio e almoço completo, os pratos chegam em mini porções. Entre os destaques do chef:</p>
+    <span class="k">Domingo, 20 de dezembro</span>
+    <h2>O roteiro<br>do domingo</h2>
+    <ol class="tl">
+      <li><span class="h">Chegada</span><b>Rua Olavo Barreto Viana, 18</b><p>Moinhos de Vento. Vindo de carro, deixem com o <strong>valet do hotel</strong>, que é isento para vocês. Se preferirem, há também o estacionamento do Moinhos Shopping.</p></li>
+      <li><span class="h">A partir das 10h30</span><b>Clos Du Moulin, 5º andar</b><p>Mesa para quatro em nome de <strong>Marcella Lorenzon</strong>. É só dizer o seu nome.</p></li>
+      <li><span class="h">Até as 15h</span><b>O brunch</b><p>O tempo é de vocês. O serviço segue até as 15h.</p></li>
+      <li><span class="h">Na saída</span><b>Recepção</b><p>Avisem na recepção que o valet é isento.</p></li>
+    </ol>
+    <div class="go" style="margin-top:1rem"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Hilton+Porto+Alegre+Rua+Olavo+Barreto+Viana+18+Moinhos+de+Vento+Porto+Alegre">Como chegar</a></div>
+  </div>
+  <div class="ft"><span>Guia do convidado</span><span>3 / 9</span></div>
+</section></div>
+
+<!-- 04 o brunch -->
+<div class="slot"><section class="pg" id="p4">
+  <div class="ph" style="height:60rem"><img src="img/rigatoni.jpg" alt="Prato do brunch do Clos Du Moulin"></div>
+  <div class="in" style="padding-top:7rem">
+    <span class="k">O brunch</span>
+    <h2>Um almoço de<br>domingo que dura</h2>
+    <p class="lead">O brunch do Hilton combina buffet completo com um serviço volante de finger foods, pensado para prolongar o almoço de domingo.</p>
+    <span class="k" style="display:block;margin-top:5.6rem">Passam pela mesa</span>
     <ul class="jn">
-      <li><b>Polenta cremosa</b><span>Com ragu de costela e queijo serrano.</span></li>
-      <li><b>Mini arroz carreteiro</b><span>Com charque, linguiça campeira e ovo de codorna.</span></li>
-      <li><b>Risoto de queijo colonial</b><span>Com cubos de vazio braseados.</span></li>
-      <li><b>Escondidinho de aipim</b><span>Com brisket braseado.</span></li>
-      <li><b>Risoto de limão siciliano</b><span>Com lascas de salmão e ervas frescas.</span></li>
-      <li><b>Rigatoni ao molho de queijos</b><span>Com lascas de salmão e ovas de bottarga.</span></li>
+      <li><b>Polenta cremosa</b><span>Com queijo serrano.</span></li>
+      <li><b>Risoto de queijo colonial</b><span>Com cogumelos selvagens.</span></li>
+      <li><b>Escondidinho de aipim</b><span>Com brisket.</span></li>
+      <li><b>Entrevero gaúcho</b><span>Um clássico do Sul.</span></li>
     </ul>
   </div>
-  <div class="ft"><span>Guia do convidado</span><span>5 / 8</span></div>
+  <div class="ft"><span>Guia do convidado</span><span>4 / 9</span></div>
 </section></div>
 
-<!-- 06 detalhes -->
+<!-- 05 estação gaúcha -->
+<div class="slot"><section class="pg" id="p5">
+  <div class="ph" style="height:76rem"><img src="img/mesa.jpg" alt="Mesa de café da manhã do Hilton Porto Alegre" style="object-position:50% 70%"></div>
+  <div class="in" style="padding-top:7rem">
+    <span class="k">Presta atenção nisso</span>
+    <h2>A Estação<br>Gaúcha</h2>
+    <p class="big" style="font-size:4.4rem">O canto do buffet que traz <i>o Sul para a mesa</i>.</p>
+    <ul class="jn">
+      <li><b>Queijo colonial na chapa</b><span>Servido com chimias.</span></li>
+      <li><b>Queijos e embutidos</b><span>Da Serra gaúcha.</span></li>
+      <li><b>Cuca e broa de milho</b><span>Os clássicos da mesa do Sul.</span></li>
+    </ul>
+  </div>
+  <div class="ft"><span>Guia do convidado</span><span>5 / 9</span></div>
+</section></div>
+
+<!-- 06 buffet -->
 <div class="slot"><section class="pg" id="p6">
   <div class="in">
-    <div class="rh"><span class="k">Guia do convidado</span><span class="s">Hilton Porto Alegre · Moinhos de Vento</span></div>
-    <span class="k" style="display:block;margin-top:9rem">Curiosidades</span>
-    <h2 style="font-size:9rem">Repare nestes<br>detalhes</h2>
-    <ol class="dt4">
-      <li><div class="h"><i>01</i>A Estação Gaúcha</div><p>Tábua de queijos e embutidos da Serra, <b>queijo colonial na chapa com chimias</b>, cuca e broa de milho. Os clássicos que aproximam o brunch do Sul.</p></li>
-      <li><div class="h"><i>02</i>A mesa de pães</div><p>Pães de fermentação natural e focaccia, com <b>gravlax toast</b>, <b>avocado toast</b> e <b>roastbeef toast</b>.</p></li>
-      <li><div class="h"><i>03</i>As sobremesas</div><p>Cheesecake de frutas vermelhas, <b>cupcake de erva-mate com buttercream de doce de leite</b> e tartelette de chocolate meio amargo com bergamota.</p></li>
-      <li><div class="h"><i>04</i>Um brunch sem pressa</div><p>O formato estreou no Dia das Mães e passou a fazer parte de todos os domingos do hotel.</p></li>
-    </ol>
+    <div class="rh"><span class="k">Guia do convidado</span><span class="s">Hilton Porto Alegre · Clos Du Moulin</span></div>
+    <span class="k" style="display:block;margin-top:9rem">O buffet</span>
+    <h2>O que tem<br>no buffet</h2>
+    <div class="blk"><span class="k">Para começar</span><p>Mesa de pães artesanais, viennoiserie, pain au chocolat, mini croissants artesanais e panquecas americanas, com o café da manhã completo do hotel.</p></div>
+    <div class="blk"><span class="k">Toasts e salgados</span><p>Toasts de gravlax, avocado e roast beef, quiches, croque monsieur, antepastos e salad bar.</p></div>
+    <div class="blk"><span class="k">Para terminar</span><p>Cheesecake de frutas vermelhas, pudim de leite gaúcho, mousse de chocolate com paçoca e tartelette de chocolate meio amargo com bergamota.</p></div>
   </div>
-  <div class="ft"><span>Guia do convidado</span><span>6 / 8</span></div>
+  <div class="ft"><span>Guia do convidado</span><span>6 / 9</span></div>
 </section></div>
 
-<!-- 07 publicar -->
+<!-- 07 fim de ano -->
 <div class="slot"><section class="pg" id="p7">
   <div class="in">
-    <div class="rh"><span class="k">Guia do convidado</span><span class="s">Hilton Porto Alegre · Moinhos de Vento</span></div>
-    <span class="k" style="display:block;margin-top:9rem">Para publicar</span>
-    <h2>Para publicar<br>e marcar</h2>
-    <div class="rows" style="margin-top:6.4rem">
-      <div class="row"><span class="k">O brunch</span><span class="v sf" style="font:300 3.4rem/1.45 Nw,serif;color:var(--tx)">Brunch de domingo do Hilton Porto Alegre, no restaurante Clos Du Moulin, no Moinhos de Vento</span></div>
-      <div class="row"><span class="k">Marque</span><span class="v"><a class="lk" href="https://www.instagram.com/hiltonportoalegre/">@hiltonportoalegre</a></span></div>
-    </div>
-    <span class="k" style="display:block;margin-top:8rem">Fim de ano no hotel</span>
+    <div class="rh"><span class="k">Guia do convidado</span><span class="s">Hilton Porto Alegre · Clos Du Moulin</span></div>
+    <span class="k" style="display:block;margin-top:9rem">Sugestões de pauta</span>
+    <h2>Fim de ano<br>no Hilton</h2>
+    <p class="p" style="margin-top:3.4rem">O Clos Du Moulin e o hotel recebem as festas de fim de ano. Se quiser contar para quem te acompanha:</p>
     <ul class="jn">
-      <li><b>Almoço de Natal</b><span>Dia 25, das 12h às 15h, no Clos Du Moulin, com bufê completo de Natal.</span></li>
-      <li><b>Réveillon</b><span>Dia 31, a partir das 20h, com banda ao vivo e DJ.</span></li>
+      <li><b>Ceia de Natal <em class="esg">Esgotada</em></b><span>Dia 24, com a visita do Papai Noel.</span></li>
+      <li><b>Almoço de Natal</b><span>Dia 25, das 12h às 15h, no Clos Du Moulin. Bufê completo de Natal, com bebidas não alcoólicas incluídas. R$ 308 por adulto.</span></li>
+      <li><b>Réveillon</b><span>Dia 31, das 20h às 2h, com show de Adriana Deffenti, DJ, jantar completo, menu da madrugada e bebidas incluídas.</span></li>
     </ul>
-    <a class="lk" style="margin-top:4rem" href="https://wa.me/5551981641038">Reservas pelo WhatsApp do hotel</a>
+    <div class="pt"><span class="k">A pauta</span><p>A ceia de Natal do Hilton <b>esgotou</b>, mas ainda dá para garantir o <b>almoço do dia 25</b> e o <b>Réveillon</b> no Moinhos de Vento. Reservas pelo WhatsApp do hotel.</p></div>
+    <a class="lk" style="margin-top:3.4rem" href="https://wa.me/5551981641038">WhatsApp de reservas do hotel</a>
   </div>
-  <div class="ft"><span>Guia do convidado</span><span>7 / 8</span></div>
+  <div class="ft"><span>Guia do convidado</span><span>7 / 9</span></div>
 </section></div>
 
-<!-- 08 assinatura -->
-<div class="slot"><section class="pg sg" id="p8">
+<!-- 08 postar -->
+<div class="slot"><section class="pg" id="p8">
+  <div class="in">
+    <div class="rh"><span class="k">Guia do convidado</span><span class="s">Hilton Porto Alegre · Clos Du Moulin</span></div>
+    <span class="k" style="display:block;margin-top:9rem">Para publicar</span>
+    <h2>Para postar<br>e marcar</h2>
+    <span class="k" style="display:block;margin-top:5rem">Marque</span>
+    <div class="igs">
+      <div><small>O hotel</small><a class="lk" href="https://www.instagram.com/hiltonportoalegre/">@hiltonportoalegre</a></div>
+      <div><small>O Luciano</small><a class="lk" href="https://www.instagram.com/lucianopotter/">@lucianopotter</a></div>
+    </div>
+    <span class="k" style="display:block;margin-top:5rem">Hashtags</span>
+    <div class="tags"><span>#HiltonPortoAlegre</span><span>#ClosDuMoulin</span><span>#BrunchDeDomingo</span><span>#MoinhosDeVento</span><span>#PortoAlegre</span></div>
+    <span class="k" style="display:block;margin-top:5rem">Texto para copiar</span>
+    <div class="cp"><p id="txt">Domingo de brunch em família no Clos Du Moulin, no @hiltonportoalegre. Buffet completo, pratos servidos à mesa ao longo do almoço e a Estação Gaúcha, com queijo colonial na chapa, chimias, cuca e broa de milho. Aos domingos, das 10h30 às 15h, no Moinhos de Vento.</p></div>
+    <button class="cpb" type="button" onclick="navigator.clipboard.writeText(document.getElementById('txt').innerText);this.textContent='Copiado ✓'">Copiar o texto</button>
+  </div>
+  <div class="ft"><span>Guia do convidado</span><span>8 / 9</span></div>
+</section></div>
+
+<!-- 09 assinatura -->
+<div class="slot"><section class="pg sg" id="p9">
   <div class="in">
     <img class="logo" src="img/xarao.png" alt="xarão">
     <div class="two">
