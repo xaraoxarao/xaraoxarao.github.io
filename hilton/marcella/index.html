@@ -249,16 +249,26 @@ html.mv .in>*:nth-child(2),html.mv .cx>*:nth-child(2){transition-delay:.1s}html.
 html.mv .mz .a,html.mv .pg .in>.emb{}
 @media print{.fb{display:none!important}}
 @media (prefers-reduced-motion:reduce){html.mv .pg .in>*,html.mv .cx>*,html.mv .mz img,html.mv .emb img{opacity:1!important;transform:none!important;transition:none!important}}
+.capa .ph{position:relative}
+.capa .ph:after{content:"";position:absolute;left:0;right:0;bottom:0;height:46%;background:linear-gradient(to top,rgba(0,0,0,.6),rgba(0,0,0,0));pointer-events:none}
+.cxn{position:absolute;left:10rem;right:10rem;bottom:6.4rem;z-index:1;color:#fff;text-align:left}
+.cxn span{display:block;font:400 3rem/1 Hk;opacity:.9}
+.cxn b{display:block;font:300 10.4rem/1.02 Nw,serif;letter-spacing:-.025em;margin-top:2rem}
+.me9 img{width:30rem;height:30rem;border-radius:50%;object-fit:cover;object-position:50% 35%;display:block}
+.me9 i{display:block;font:400 2.8rem/1 Hk;font-style:normal;color:var(--tx);margin-top:4rem}
+.me9 em{display:block;font:400 2.8rem/1 Hk;font-style:normal;color:var(--mu);margin-top:1.6rem}
+.bv .me9+h2{margin-top:6rem}
+html.mv .pg:not(.on) .cxn{opacity:0;transform:translateY(1.8rem)}
+html.mv .cxn{transition:opacity .9s ease .3s,transform 1s cubic-bezier(.2,.7,.2,1) .3s}
 </style></head><body>
 
 
 <!-- 01 capa -->
 <div class="slot"><section class="pg capa" id="p1">
-  <div class="ph"><img src="img2/fachada-dourada.jpg" alt="O Hilton Porto Alegre, no Moinhos de Vento" fetchpriority="high"></div>
+  <div class="ph"><img src="img2/fachada-dourada.jpg" alt="O Hilton Porto Alegre, no Moinhos de Vento" fetchpriority="high"><div class="cxn"><span>Para</span><b>Marcella Lorenzon</b></div></div>
   <div class="cx">
     <span class="k">Guia do convidado</span>
     <h1>Domingo<br>de brunch</h1>
-    <div class="pa"><img src="img/marcella.jpg" alt="Marcella Lorenzon"><div><span>Para</span><p class="n">Marcella Lorenzon</p></div></div>
     <p class="dt">20 de dezembro · 12h</p>
     <p class="ad">Clos Du Moulin, 5º andar</p>
   </div>
@@ -268,7 +278,7 @@ html.mv .mz .a,html.mv .pg .in>.emb{}
 <!-- 02 boas-vindas -->
 <div class="slot"><section class="pg bv t" id="p2">
   <div class="in">
-    <span class="k" style="display:block">Boas-vindas</span>
+    <div class="me9"><img src="img/marcella.jpg" alt="Marcella Lorenzon"><i>Convidada do domingo</i><em>@marcellalorenzon</em></div>
     <h2>Marcella, seja<br>bem-vinda.</h2>
     <p class="p"><span class="r">Domingo tem brunch no Hilton Porto Alegre.</span> A mesa para quatro é de vocês: você, o Luciano, o Fedderico e o Santiano.</p>
     <p class="p">Que bom que vocês vêm. Se quiser contar depois, deixamos tudo pronto no fim do guia: legendas, respostas para quem perguntar e o material do hotel.</p>
