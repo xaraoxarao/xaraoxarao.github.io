@@ -5,12 +5,14 @@
 <meta property="og:title" content="Marcella, este é o seu guia do domingo">
 <meta property="og:description" content="Brunch do Hilton Porto Alegre · domingo, 20 de dezembro, 12h">
 <meta property="og:image" content="https://xarao.com.br/hilton/marcella/img2/fachada-dourada.jpg">
+<meta property="og:url" content="https://xarao.com.br/hilton/marcella/"><meta property="og:type" content="website"><meta property="og:image:width" content="1296"><meta property="og:image:height" content="971">
+<link rel="preload" href="/pauta/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/pauta/fonts/hanken.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
-@font-face{font-family:Nw;src:url(/pauta/fonts/newsreader.ttf);font-weight:200 800}
-@font-face{font-family:Nw;src:url(/pauta/fonts/newsreader-italic.ttf);font-style:italic;font-weight:200 800}
-@font-face{font-family:Hk;src:url(/pauta/fonts/hanken.ttf);font-weight:100 900}
-:root{--r:#A3101F;--ink:#141414;--tx:#3d3c39;--mu:#8a877f}
+@font-face{font-family:Nw;src:url(/pauta/fonts/newsreader.woff2) format('woff2'),url(/pauta/fonts/newsreader.ttf) format('truetype');font-weight:200 800;font-display:swap}
+@font-face{font-family:Nw;src:url(/pauta/fonts/newsreader-italic.woff2) format('woff2'),url(/pauta/fonts/newsreader-italic.ttf) format('truetype');font-style:italic;font-weight:200 800;font-display:swap}
+@font-face{font-family:Hk;src:url(/pauta/fonts/hanken.woff2) format('woff2'),url(/pauta/fonts/hanken.ttf) format('truetype');font-weight:100 900;font-display:swap}
+:root{--r:#A3101F;--ink:#141414;--tx:#3d3c39;--mu:#76736b}
 html{font-size:calc(min(100vw,(100vh - 76px)*.5625)/108);background:#e9e7e2}
 @supports(height:100dvh){html{font-size:calc(min(100vw,(100dvh - 76px)*.5625)/108)}}
 @media screen{
@@ -190,9 +192,19 @@ body.aberto .capa .ph img{transform:scale(1)}
 .kl{display:block;margin-top:5rem}
 .ps2 .mk{font:400 2.6rem/1.6 Hk;color:var(--mu);margin-top:3.6rem}.ps2 .mk b{font-weight:500;color:var(--r);margin-left:1.2rem}
 .gx h2{font-size:9.6rem}
-.doc{margin:32rem 0 8rem}.doc .dw{width:45rem;height:29rem;overflow:hidden}.doc img{display:block;width:48rem;height:auto;margin:-.7rem 0 0 -2.4rem;filter:none!important}.doc figcaption{font:italic 300 2.8rem/1.4 Nw,serif;color:var(--mu);margin-top:2.2rem}
+.gal{height:64rem;background:#f2f1ee;display:flex;align-items:center;justify-content:center}.doc{margin:0}.doc .dw{width:45rem;height:29rem;overflow:hidden}.doc img{display:block;width:48rem;height:auto;margin:-.7rem 0 0 -2.4rem;filter:none!important}.doc figcaption{font:italic 300 2.6rem/1.4 Nw,serif;color:var(--mu);margin-top:2.2rem}
 .bv .sig{font:italic 300 5rem/1.2 Nw,serif;color:var(--ink);margin-top:4.4rem}
 .p,.row .v,.cr,.lead,.jn span,.dt4 p{text-wrap:pretty}
+
+/* grupo B: consistência, toque e acabamento */
+h2{font-size:9.6rem}.bv h2,.chg h2{font-size:12rem}.chg h2{margin-top:2rem}
+.lead{font-size:3.6rem;margin-top:3.6rem;text-wrap:balance;max-width:80rem}
+.rows{margin-top:5.4rem}.dt4{margin-top:5.4rem}
+.sg .cs2{font:400 2.6rem/1 Hk;color:var(--mu);margin-top:4rem}.sg .two{margin-top:10rem}
+.lk,.btn,.mt li a,.ix li a,.cpb{position:relative}
+.lk:before{content:"";position:absolute;inset:-18px -10px}
+.btn:before{content:"";position:absolute;inset:-8px}
+.ix li a:before{content:"";position:absolute;inset:-6px 0}
 .cap{font:400 2.2rem/1.4 Hk;color:var(--mu);margin-top:1.6rem}
 </style></head><body>
 
@@ -200,7 +212,7 @@ body.aberto .capa .ph img{transform:scale(1)}
 
 <!-- 01 capa -->
 <div class="slot"><section class="pg capa" id="p1">
-  <div class="ph"><img src="img2/fachada-dourada.jpg" alt="O Hilton Porto Alegre, no Moinhos de Vento"></div>
+  <div class="ph"><img src="img2/fachada-dourada.jpg" alt="O Hilton Porto Alegre, no Moinhos de Vento" fetchpriority="high"></div>
   <div class="cx">
     <span class="k">Guia do convidado</span>
     <h1>Domingo<br>de brunch</h1>
@@ -257,7 +269,7 @@ body.aberto .capa .ph img{transform:scale(1)}
 
 <!-- 04 brunch -->
 <div class="slot"><section class="pg" id="p4">
-  <div class="ph duo" style="height:62rem"><img src="img2/ig-cafe.jpg" alt="Café da manhã do brunch"><img src="img2/ig-frutas.jpg" alt="Frutas e suco do brunch"></div>
+  <div class="ph" style="height:48rem"><img loading="lazy" decoding="async" src="img2/salao-det.jpg" alt="O bufê do brunch no Clos Du Moulin"></div>
   <div class="in" style="padding-top:6.4rem">
     <span class="k">O brunch</span>
     <h2>Primeiro,<br>o café</h2>
@@ -272,9 +284,8 @@ body.aberto .capa .ph img{transform:scale(1)}
 
 <!-- 05 os guris -->
 <div class="slot"><section class="pg gx" id="p5">
-  <div class="in">
-    <div class="rh"><span class="k">Guia do convidado</span><span class="s">Hilton Porto Alegre · Moinhos de Vento</span></div>
-    <figure class="doc"><div class="dw"><img src="img2/familia.jpg" alt="O Luciano com o Fedderico e o Santiano"></div><figcaption>O Luciano, o Fedderico e o Santiano. Arquivo pessoal.</figcaption></figure>
+  <div class="gal"><figure class="doc"><div class="dw"><img loading="lazy" decoding="async" src="img2/familia.jpg" alt="O Luciano com o Fedderico e o Santiano"></div><figcaption>O Luciano com o Fedderico e o Santiano. Arquivo pessoal.</figcaption></figure></div>
+  <div class="in" style="padding-top:6.4rem">
     <span class="k">Os guris</span>
     <h2>Domingo também<br>é dos guris</h2>
     <p class="lead">O Clos Du Moulin tem brinquedoteca. O&nbsp;Fedderico e o Santiano brincam enquanto vocês aproveitam o brunch.</p>
@@ -284,13 +295,13 @@ body.aberto .capa .ph img{transform:scale(1)}
 
 <!-- 06 estação gaúcha -->
 <div class="slot"><section class="pg" id="p6">
-  <div class="ph" style="height:56rem"><img src="img2/c05w.jpg" alt="Queijo colonial e embutidos da Estação Gaúcha" style="object-position:55% 50%"></div>
-  <div class="in" style="padding-top:6rem">
+  <div class="ph" style="height:56rem"><img loading="lazy" decoding="async" src="img2/c05w.jpg" alt="Queijo colonial e embutidos da Estação Gaúcha" style="object-position:55% 50%"></div>
+  <div class="in" style="padding-top:6.4rem">
     <span class="k">A Estação Gaúcha</span>
     <h2>Depois,<br>o sotaque</h2>
-    <p class="lead" style="font-size:3.4rem;margin-top:3rem">Receitas que vieram para o Sul com os imigrantes alemães e italianos.</p>
+    <p class="lead">Receitas que vieram para o Sul com os imigrantes alemães e italianos.</p>
     <ul class="jn">
-      <li><b>Queijo colonial na chapa</b><span>Dourado, com chimia por cima.</span></li>
+      <li><b>Queijo colonial na chapa</b><span>Dourado, servido com chimia.</span></li>
       <li><b>Chimia</b><span>Vem do alemão <i>Schmier</i>, o que se passa no pão. É o doce de frutas em pasta das colônias.</span></li>
       <li><b>Cuca</b><span>Vem de <i>Kuchen</i>, bolo em alemão. A cobertura de farofa doce é a marca dela.</span></li>
     </ul>
@@ -300,14 +311,14 @@ body.aberto .capa .ph img{transform:scale(1)}
 
 <!-- 07 não deixe passar -->
 <div class="slot"><section class="pg" id="p7">
-  <div class="ph" style="height:48rem"><img src="img/cafe.jpg" alt="Café servido no brunch" style="object-position:50% 40%"></div>
+  <div class="ph" style="height:48rem"><img loading="lazy" decoding="async" src="img/cafe.jpg" alt="Café servido no brunch" style="object-position:50% 40%"></div>
   <div class="in" style="padding-top:6.4rem">
     <span class="k">Separamos para você</span>
-    <h2 style="font-size:9rem">Não deixe<br>passar</h2>
+    <h2>Não deixe<br>passar</h2>
     <ol class="dt4">
       <li><div class="h"><i>01</i>A cuca</div><p>Com um café preto do lado.</p></li>
-      <li><div class="h"><i>02</i>Espaço para a cozinha</div><p>Não vale se encher no bufê antes dos pratos quentes.</p></li>
-      <li><div class="h"><i>03</i>A janela</div><p>Dá para as árvores do Moinhos de Vento. Boa luz para fotos.</p></li>
+      <li><div class="h"><i>02</i>O ritmo da cozinha</div><p>Os pratos quentes chegam aos poucos, até as 15h30.</p></li>
+      <li><div class="h"><i>03</i>A janela</div><p>A Estação Gaúcha fica junto a ela. Boa luz para fotos.</p></li>
       <li><div class="h"><i>04</i>O queijo saindo da chapa</div><p>Rende o melhor vídeo do domingo.</p></li>
     </ol>
   </div>
@@ -316,14 +327,14 @@ body.aberto .capa .ph img{transform:scale(1)}
 
 <!-- 08 hotel -->
 <div class="slot"><section class="pg cs" id="p8">
-  <div class="ph duo" style="height:52rem"><img src="img2/quarto-det.jpg" alt="Quarto do Hilton Porto Alegre"><img src="img2/bar-det.jpg" alt="Paralelo 30, o bar do lobby"></div>
+  <div class="ph duo" style="height:52rem"><img loading="lazy" decoding="async" src="img2/quarto-det.jpg" alt="Quarto do Hilton Porto Alegre"><img loading="lazy" decoding="async" src="img2/bar-det.jpg" alt="Paralelo 30, o bar do lobby"></div>
   <div class="in" style="padding-top:6.4rem">
     <span class="k">O hotel</span>
-    <h2 style="font-size:9.4rem">Moinhos,<br>cinco estrelas</h2>
-    <p class="lead" style="font-size:3.4rem;margin-top:3rem">O Hilton Porto Alegre é o único cinco estrelas de bandeira internacional da cidade.</p>
-    <div class="rows" style="margin-top:5rem">
-      <div class="row"><span class="k">No alto</span><span class="v"><span class="sf">Rooftop</span><small>Com piscina climatizada e vista da cidade.</small></span></div>
-      <div class="row"><span class="k">Os quartos</span><span class="v"><span class="sf">Lubianca Arquitetos</span><small>Os 175 foram redesenhados, com mobiliário sob medida e elementos geométricos inspirados na lapidação do diamante.</small></span></div>
+    <h2>Moinhos,<br>cinco estrelas</h2>
+    <p class="lead">O Hilton Porto Alegre é o único cinco estrelas de bandeira internacional da cidade.</p>
+    <div class="rows">
+      <div class="row"><span class="k">Para relaxar</span><span class="v"><span class="sf">Piscina climatizada</span><small>Com vista panorâmica da cidade, sauna e academia.</small></span></div>
+      <div class="row"><span class="k">Os quartos</span><span class="v"><span class="sf">Lubianca Arquitetos</span><small>Assinam a renovação de todos os quartos.</small></span></div>
       <div class="row"><span class="k">No térreo</span><span class="v"><span class="sf">POA Bistrô e Paralelo 30</span><small>O restaurante e o bar do lobby.</small></span></div>
     </div>
   </div>
@@ -332,12 +343,12 @@ body.aberto .capa .ph img{transform:scale(1)}
 
 <!-- 09 fim de ano -->
 <div class="slot"><section class="pg cs" id="p9">
-  <div class="ph" style="height:58rem"><img src="img2/natal-brinde.jpg" alt="Brinde de Natal no Hilton Porto Alegre"></div>
-  <div class="in" style="padding-top:6rem">
+  <div class="ph" style="height:58rem"><img loading="lazy" decoding="async" src="img2/natal-brinde.jpg" alt="Brinde de Natal no Hilton Porto Alegre"></div>
+  <div class="in" style="padding-top:6.4rem">
     <span class="k">Para quem te segue</span>
     <h2>Fim de ano<br>no Hilton</h2>
     <p class="lead">Duas datas para passar adiante.</p>
-    <div class="rows" style="margin-top:4.6rem">
+    <div class="rows">
       <div class="row"><span class="k">25 de dezembro</span><span class="v"><span class="sf">Almoço de Natal</span><small>No Clos Du Moulin, das 12h às 15h.</small></span></div>
       <div class="row"><span class="k">31 de dezembro</span><span class="v"><span class="sf">Réveillon</span><small>Das 20h às 2h, com jantar, show de Adriana Deffenti, DJ e recreação para as crianças.</small></span></div>
       <div class="row"><span class="k">Reservas</span><span class="v"><a class="lk" href="https://wa.me/5551981641038" target="_blank" rel="noopener">WhatsApp (51) 98164-1038</a></span></div>
@@ -348,7 +359,7 @@ body.aberto .capa .ph img{transform:scale(1)}
 
 <!-- 10 para postar -->
 <div class="slot"><section class="pg ps2" id="p10">
-  <div class="ph" style="height:62rem"><img src="img2/c03.jpg" alt="Doces do bufê do brunch" style="object-position:50% 45%"></div>
+  <div class="ph" style="height:62rem"><img loading="lazy" decoding="async" src="img2/c03.jpg" alt="Doces do bufê do brunch" style="object-position:50% 45%"></div>
   <div class="in" style="padding-top:6.4rem">
     <span class="k">Instagram</span>
     <h2>Para contar<br>depois</h2>
@@ -365,11 +376,11 @@ body.aberto .capa .ph img{transform:scale(1)}
 
 <!-- 11 material de imprensa -->
 <div class="slot"><section class="pg" id="p11">
-  <div class="ph" style="height:48rem"><img src="img2/salao-det.jpg" alt="O bufê do Clos Du Moulin"></div>
-  <div class="in" style="padding-top:6rem">
-    <span class="k">Para baixar</span>
+  <div class="in">
+    <div class="rh"><span class="k">Guia do convidado</span><span class="s">Hilton Porto Alegre · Moinhos de Vento</span></div>
+    <span class="k" style="display:block;margin-top:9rem">Para baixar</span>
     <h2>Material<br>de imprensa</h2>
-    <p class="lead" style="font-size:3.4rem;margin-top:3rem">O release e as fotos do brunch e do hotel.</p>
+    <p class="lead">O release e as fotos do brunch e do hotel.</p>
     <ul class="mt" style="margin-top:4rem">
       <li><a href="release-brunch-hilton-porto-alegre.pdf" target="_blank" rel="noopener"><span><b>Release</b></span><i>Abrir ↗</i></a></li>
       <li><a href="fotos-brunch-hilton-porto-alegre.zip" download><span><b>Fotos do brunch</b></span><i>Baixar ↗</i></a></li>
@@ -385,25 +396,26 @@ body.aberto .capa .ph img{transform:scale(1)}
 <div class="slot"><section class="pg sg" id="p12">
   <div class="in">
     <p class="t" style="margin:0 0 10rem;font-style:italic">Bom domingo.</p>
-    <img class="logo" src="img/xarao.png" alt="xarão">
+    <img loading="lazy" decoding="async" class="logo" src="img/xarao.png" alt="xarão">
+    <p class="cs2">Comunicação e Relações Públicas</p>
     <div class="two">
       <div><p class="sf">Xarão</p><small>Direção</small><a class="lk" href="https://wa.me/5521975211952" target="_blank" rel="noopener">+55 21 97521-1952</a></div>
       <div><p class="sf">Rogério Potter</p><small>Atendimento e RP</small><a class="lk" href="https://wa.me/5551994384419" target="_blank" rel="noopener">+55 51 99438-4419</a></div>
     </div>
-    <span class="k as">Comunicação e Relações Públicas</span>
   </div>
 </section></div>
 
 <div class="nav" id="nav"><button class="ini" type="button" onclick="go(1)">← Início</button><button type="button" id="nx" onclick="go(cur()+1)">Role para baixo ↓</button></div>
 <script>
-function cp(b,t){var o=b.textContent;function ok(){b.textContent='Copiado';b.classList.add('ok');setTimeout(function(){b.textContent=o;b.classList.remove('ok')},1600)}function fb(){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();var r=false;try{r=document.execCommand('copy')}catch(e){}a.remove();if(r)ok()}if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(ok,fb)}else{fb()}}
+function cp(b,t){var o=b.textContent;function ok(){b.textContent='Copiado';b.classList.add('ok');setTimeout(function(){b.textContent=o;b.classList.remove('ok')},1600)}function hint(){b.textContent='Toque e segure no texto';setTimeout(function(){b.textContent=o},2500)}var a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;top:0;left:0;opacity:0;font-size:16px';document.body.appendChild(a);a.focus();a.select();try{a.setSelectionRange(0,t.length)}catch(e){}var r=false;try{r=document.execCommand('copy')}catch(e){}a.remove();if(r){ok();return}if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(ok,hint)}else{hint()}}
 function abre(){var i=document.getElementById('intro');i.classList.add('go');document.body.classList.add('aberto');try{sessionStorage.setItem('xg-marcella','1')}catch(e){}setTimeout(function(){i.classList.add('off')},700)}
 (function(){try{if(sessionStorage.getItem('xg-marcella')){document.getElementById('intro').classList.add('off');document.body.classList.add('aberto')}}catch(e){}})();
 var P=document.querySelectorAll('section.pg');
 function cur(){return Math.round(document.body.scrollTop/document.body.clientHeight)+1}
 function go(n){n=Math.max(1,Math.min(P.length,n));P[n-1].parentNode.scrollIntoView({behavior:'smooth',block:'start'})}
 document.querySelectorAll('a[href^="#p"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();go(+a.getAttribute('href').slice(2))})});
-document.body.addEventListener('scroll',function(){var c=cur(),n=document.getElementById('nav'),x=document.getElementById('nx');n.classList.toggle('on',c>1);x.style.display=c>=P.length?'none':'block';x.textContent=c>1?'Próxima ↓':'Role para baixo ↓'},{passive:true});
+document.body.addEventListener('scroll',function(){var c=cur();try{sessionStorage.setItem('xg-pg',c)}catch(e){};var n=document.getElementById('nav'),x=document.getElementById('nx');n.classList.toggle('on',c>1);x.style.display=c>=P.length?'none':'block';x.textContent=c>1?'Próxima ↓':'Role para baixo ↓'},{passive:true});
+(function(){try{var g=+sessionStorage.getItem('xg-pg');if(g>1&&sessionStorage.getItem('xg-marcella'))P[g-1].parentNode.scrollIntoView()}catch(e){}})();
 addEventListener('keydown',function(e){if(e.key=='ArrowDown'||e.key=='ArrowRight'){e.preventDefault();go(cur()+1)}if(e.key=='ArrowUp'||e.key=='ArrowLeft'){e.preventDefault();go(cur()-1)}});
 </script>
 </body></html>
