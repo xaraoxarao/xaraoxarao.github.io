@@ -251,7 +251,6 @@ html.mv .mz .a,html.mv .pg .in>.emb{}
 @media (prefers-reduced-motion:reduce){html.mv .pg .in>*,html.mv .cx>*,html.mv .mz img,html.mv .emb img{opacity:1!important;transform:none!important;transition:none!important}}
 </style></head><body>
 
-<div id="intro"><span class="t1">Hilton Porto Alegre · Clos Du Moulin</span><p class="t2">Marcella,</p><p class="t3">o domingo tem<br>uma mesa reservada<br>para vocês.</p><button type="button" onclick="abre()">Abrir o convite</button></div>
 
 <!-- 01 capa -->
 <div class="slot"><section class="pg capa" id="p1">
@@ -448,13 +447,13 @@ html.mv .mz .a,html.mv .pg .in>.emb{}
 <script>
 function cp(b,t){var o=b.textContent;function ok(){b.textContent='Copiado';b.classList.add('ok');setTimeout(function(){b.textContent=o;b.classList.remove('ok')},1600)}function hint(){b.textContent='Toque e segure no texto';setTimeout(function(){b.textContent=o},2500)}var a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;top:0;left:0;opacity:0;font-size:16px';document.body.appendChild(a);a.focus();a.select();try{a.setSelectionRange(0,t.length)}catch(e){}var r=false;try{r=document.execCommand('copy')}catch(e){}a.remove();if(r){ok();return}if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(ok,hint)}else{hint()}}
 function abre(){var i=document.getElementById('intro');i.classList.add('go');document.body.classList.add('aberto');try{sessionStorage.setItem('xg-marcella','1')}catch(e){}setTimeout(function(){i.classList.add('off')},700)}
-(function(){try{if(sessionStorage.getItem('xg-marcella')){document.getElementById('intro').classList.add('off');document.body.classList.add('aberto')}}catch(e){}})();
+setTimeout(function(){document.body.classList.add('aberto')},150);
 var P=document.querySelectorAll('section.pg');
 function cur(){return Math.round(document.body.scrollTop/document.body.clientHeight)+1}
 function go(n){n=Math.max(1,Math.min(P.length,n));P[n-1].parentNode.scrollIntoView({behavior:'smooth',block:'start'})}
 document.querySelectorAll('a[href^="#p"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();go(+a.getAttribute('href').slice(2))})});
 document.body.addEventListener('scroll',function(){var c=cur();try{sessionStorage.setItem('xg-pg',c)}catch(e){};var n=document.getElementById('nav'),x=document.getElementById('nx');n.classList.toggle('on',c>1);x.style.display=c>=P.length?'none':'block';x.textContent=c>1?'Próxima ↓':'Role para baixo ↓'},{passive:true});
-(function(){try{var g=+sessionStorage.getItem('xg-pg');if(g>1&&sessionStorage.getItem('xg-marcella'))P[g-1].parentNode.scrollIntoView()}catch(e){}})();
+(function(){try{var g=+sessionStorage.getItem('xg-pg');if(g>1)P[g-1].parentNode.scrollIntoView()}catch(e){}})();
 addEventListener('keydown',function(e){if(e.key=='ArrowDown'||e.key=='ArrowRight'){e.preventDefault();go(cur()+1)}if(e.key=='ArrowUp'||e.key=='ArrowLeft'){e.preventDefault();go(cur()-1)}});
 
 (function(){var H=document.documentElement;if(/[?&]pdf/.test(location.search)||!('IntersectionObserver' in window))return;H.classList.add('mv');
