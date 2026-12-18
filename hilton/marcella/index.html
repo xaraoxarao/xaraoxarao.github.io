@@ -168,7 +168,7 @@ h2{font-size:9.6rem;line-height:1.02;margin-top:2rem}
 .sg .two small{font:400 2.5rem/1.3 Hk;letter-spacing:0;text-transform:none}
 .row .k{font-size:2.6rem}
 .ph img{filter:none}
-.capa .ph img{transform:scale(1.08);transition:transform 6s cubic-bezier(.2,.6,.2,1);object-position:72% 50%}
+.capa .ph img{transform:scale(1.08);transition:transform 6s cubic-bezier(.2,.6,.2,1);object-position:50% 50%}
 body.aberto .capa .ph img{transform:scale(1)}
 @media(prefers-reduced-motion:reduce){.capa .ph img{transform:none;transition:none}}
 @media print{.capa .ph img{transform:none!important}}
@@ -250,7 +250,7 @@ html.mv .mz .a,html.mv .pg .in>.emb{}
 @media print{.fb{display:none!important}}
 @media (prefers-reduced-motion:reduce){html.mv .pg .in>*,html.mv .cx>*,html.mv .mz img,html.mv .emb img{opacity:1!important;transform:none!important;transition:none!important}}
 .capa .ph{position:relative}
-.capa .ph:after{content:"";position:absolute;left:0;right:0;bottom:0;height:46%;background:linear-gradient(to top,rgba(0,0,0,.6),rgba(0,0,0,0));pointer-events:none}
+.capa .ph:after{content:none}
 .cxn{position:absolute;left:10rem;right:10rem;bottom:6.4rem;z-index:1;color:#fff;text-align:left}
 .cxn span{display:block;font:400 3rem/1 Hk;opacity:.9}
 .cxn b{display:block;font:300 10.4rem/1.02 Nw,serif;letter-spacing:-.025em;margin-top:2rem}
@@ -351,16 +351,17 @@ html.mv .pg.on .fx img{opacity:1;transform:scale(1)}
 .cl p small{margin:.8rem 0 0}
 .fbs{display:none}
 @media print{.fbs{display:block;position:absolute;left:10rem;right:10rem;top:3.2rem;height:4.4rem;z-index:3}
-.fbs .tr,.fbs .pr{position:absolute;left:0;top:2.2rem;height:1px;background:rgba(0,0,0,.14);right:0}
+.fbs .tr,.fbs .pr{position:absolute;left:0;top:2.2rem;height:1px;background:#dbdbdb;right:0}
 .fbs .pr{right:auto;background:var(--ink)}
 .fbs img{position:absolute;top:0;width:4.4rem;height:4.4rem;border-radius:50%;object-fit:cover;box-shadow:0 0 0 .3rem #fff}
-.fbs.on-photo .tr{background:rgba(255,255,255,.5)}.fbs.on-photo .pr{background:#fff}}
+.fbs.on-photo .tr{background:#ececec}.fbs.on-photo .pr{background:#fff}}
+@media print{.cxn span,.cxn em{opacity:1!important}}
 </style></head><body>
 
 
 <!-- 01 capa -->
 <div class="slot"><section class="pg capa" id="p1">
-  <div class="ph"><img src="img2/fachada-dourada.jpg" alt="O Hilton Porto Alegre, no Moinhos de Vento" fetchpriority="high"><div class="cxn"><span>Para</span><b>Marcella Lorenzon</b><em>com Luciano, Fedderico e Santiano</em></div></div>
+  <div class="ph"><img src="img2/capa-fachada.jpg" alt="O Hilton Porto Alegre, no Moinhos de Vento" fetchpriority="high"><div class="cxn"><span>Para</span><b>Marcella Lorenzon</b><em>com Luciano, Fedderico e Santiano</em></div></div>
   <div class="cx">
     <span class="k">Guia do convidado</span>
     <h1>Brunch de domingo</h1>
