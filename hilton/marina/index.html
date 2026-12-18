@@ -245,6 +245,10 @@ h2,.bv h2,.chg h2,#p8 h2,.en h2{font-size:clamp(36px,10vw,65px)!important;line-h
 @media print{html{font-size:10px!important}body{height:auto;overflow:visible}.pg{break-after:auto}.slot{break-after:page}.slot:last-of-type{break-after:auto}.capa .ph img{animation:none}}
 @media(prefers-reduced-motion:reduce){#intro,.capa .ph img{animation:none;transition:none}html{scroll-behavior:auto}}
 a:focus-visible,button:focus-visible{outline:2px solid #8A6D3B;outline-offset:3px}
+</style><style>
+@media screen{#progress{position:fixed;top:calc(8px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);display:flex;gap:3px;padding:6px 9px;background:#fff;border-radius:20px;z-index:12}#progress button{border:0;background:transparent;padding:5px 2px;cursor:pointer}#progress button:before{content:"";display:block;width:7px;height:7px;border-radius:50%;background:#c9c9c9}#progress button[aria-current="step"]:before{background:#1F2B45;width:17px;border-radius:8px}.rh{padding-top:12rem}.rh .s{margin-top:3rem}.capa .bt a{text-transform:lowercase;letter-spacing:.08em;color:var(--ink)}}
+@media screen and (max-width:700px){.capa .k{font-size:13px}.capa .pa span{font-size:11px}.capa .pa .n{font-size:23px}.capa h1{font-size:13vw}.capa .bt a{font-size:15px}.rh .s{line-height:1.5}.rh .k{line-height:1.5}#p3 .rh{padding-bottom:3rem}}
+@media print{#progress{display:none}}
 </style></head><body>
 
 <div id="intro"><span class="t1">Hilton Porto Alegre</span><p class="t2">Marina e Gustavo,</p><p class="t3">Neste domingo,<br>o Hilton recebe<br>vocês novamente.</p><button type="button" onclick="document.getElementById('intro').classList.add('go');this.blur();document.getElementById('intro').setAttribute('inert','')">Abrir</button></div>
@@ -255,22 +259,22 @@ a:focus-visible,button:focus-visible{outline:2px solid #8A6D3B;outline-offset:3p
   <div class="cx">
     <span class="k" style="display:block">Guia do convidado</span>
     <div class="pa"><img src="img/casal.jpg" alt="Marina Vaucher e Gustavo Martins"><div><span>Para</span><p class="n">Marina &amp; Gustavo</p></div></div>
-    <h1>Domingo é<br>de vocês.</h1>
+    <h1>O domingo<br>é todo de vocês.</h1>
     <p class="sub">Uma noite no Hilton Porto Alegre.</p>
     <p class="dt">20 de dezembro · A partir das 15h</p>
   </div>
-  <p class="bt"><span>Hilton Porto Alegre</span> · Moinhos de Vento</p>
+  <p class="bt"><a href="https://xarao.com.br/">xarao.com.br</a></p>
 </section></div>
 
 <!-- 02 boas-vindas -->
 <div class="slot"><section class="pg bv" id="p2">
-  <div class="ph" style="height:62rem"><img src="img/q-sala.jpg" alt="Um dos apartamentos renovados do Hilton Porto Alegre" style="object-position:50% 55%"></div>
+  <div class="ph" style="height:62rem"><img src="img/capa-detalhe.jpg" alt="Detalhe de um apartamento renovado do Hilton Porto Alegre" style="object-position:50% 55%"></div>
   <div class="in" style="padding-top:6.4rem">
     <span class="k">Boas-vindas</span>
     <h2>Marina e Gustavo,</h2>
-    <p class="lead">Que bom receber vocês novamente no Hilton Porto Alegre!</p>
-    <p class="p">Em outubro, vocês fizeram parte da campanha dos novos apartamentos. Desta vez, o convite é para aproveitar o hotel como nossos hóspedes.</p>
-    <p class="p">Reunimos aqui tudo o que vocês precisam para aproveitar o domingo e a manhã de segunda.</p>
+    <p class="lead">É um prazer receber vocês no Hilton Porto Alegre.</p>
+    <p class="p">Em outubro, vocês fizeram parte da nossa campanha dos novos apartamentos. Agora chegou a hora de curtir o hotel como nossos hóspedes.</p>
+    <p class="p">Reunimos aqui algumas dicas para aproveitar o domingo e a manhã de segunda-feira.</p>
   </div>
   <div class="ft"><span>Guia do convidado</span><span>2 / 11</span></div>
 </section></div>
@@ -439,14 +443,15 @@ a:focus-visible,button:focus-visible{outline:2px solid #8A6D3B;outline-offset:3p
 </section></div>
 
 <script>function cp(b,t){var o=b.textContent;function ok(){b.textContent='Copiado ✓';b.classList.add('ok');setTimeout(function(){b.textContent=o;b.classList.remove('ok')},1600)}function fb(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();ok()}if(navigator.clipboard){navigator.clipboard.writeText(t).then(ok,fb)}else{fb()}}</script>
-<div class="nav" id="nav"><button class="ini" type="button" onclick="go(1)">← Início</button><button type="button" id="nx" onclick="go(cur()+1)">Role para baixo ↓</button></div>
+<nav id="progress" aria-label="Páginas do guia"></nav><div class="nav" id="nav"><button class="ini" type="button" onclick="go(1)">← Início</button><button type="button" id="nx" onclick="go(cur()+1)">Role para baixo ↓</button></div>
 <script>
 var P=document.querySelectorAll('section.pg');
 function cur(){var best=0,dist=Infinity;P.forEach(function(p,i){var d=Math.abs(p.getBoundingClientRect().top);if(d<dist){dist=d;best=i}});return best+1}
 function go(n){n=Math.max(1,Math.min(P.length,n));P[n-1].parentNode.scrollIntoView({behavior:'smooth',block:'start'})}
 document.querySelectorAll('a[href^="#p"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();go(+a.getAttribute('href').slice(2))})});
-function syncNav(){var c=cur(),n=document.getElementById('nav'),x=document.getElementById('nx');n.classList.toggle('on',c>1);x.style.display=c>=P.length?'none':'block';x.textContent=c>1?'Próxima ↓':'Role para baixo ↓'}
-document.body.addEventListener('scroll',syncNav,{passive:true});window.addEventListener('scroll',syncNav,{passive:true});
+var progress=document.getElementById('progress');P.forEach(function(p,i){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Página '+(i+1));b.onclick=function(){go(i+1)};progress.appendChild(b)});
+function syncNav(){var c=cur();Array.from(progress.children).forEach(function(b,i){if(i===c-1)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current')});var n=document.getElementById('nav'),x=document.getElementById('nx');n.classList.toggle('on',c>1);x.style.display=c>=P.length?'none':'block';x.textContent=c>1?'Próxima ↓':'Role para baixo ↓'}
+document.body.addEventListener('scroll',syncNav,{passive:true});window.addEventListener('scroll',syncNav,{passive:true});syncNav();
 addEventListener('keydown',function(e){if(e.target.matches('button,a,input,textarea'))return;if(e.key=='ArrowDown'||e.key=='ArrowRight'){e.preventDefault();go(cur()+1)}if(e.key=='ArrowUp'||e.key=='ArrowLeft'){e.preventDefault();go(cur()-1)}});
 </script>
 </body></html>
