@@ -262,6 +262,33 @@ html.mv .pg:not(.on) .cxn{opacity:0;transform:translateY(1.8rem)}
 html.mv .cxn{transition:opacity .9s ease .3s,transform 1s cubic-bezier(.2,.7,.2,1) .3s}
 .ix li i,.dt4 .h i{color:var(--ink)!important}
 html.mv .pg .in>*:not(.doc),html.mv .capa .cx>*,html.mv .cxn{transition-property:opacity,transform!important;transition-duration:.3s,1s!important}
+.bts{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:4.4rem}.bts .btn{margin-top:0!important}
+.btn.ln{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 .2rem var(--ink)}
+.cds{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;margin-top:5rem}
+.cd{position:relative;display:block;width:100%;height:30rem;text-align:left;background:#f4f2ee;border:0;border-radius:2rem;padding:3.2rem;cursor:pointer;overflow:hidden;font:inherit;color:var(--ink);-webkit-tap-highlight-color:transparent}
+.cd .n{display:block;font:400 2.2rem/1 Hk;color:var(--mu)}
+.cd .f{position:absolute;left:3.2rem;right:3.2rem;bottom:3.4rem;font:300 4.6rem/1.08 Nw,serif;letter-spacing:-.01em;transition:opacity .35s,transform .45s cubic-bezier(.2,.7,.2,1)}
+.cd .b{position:absolute;left:3.2rem;right:3.2rem;bottom:3.2rem;font:400 2.5rem/1.45 Hk;color:var(--tx);opacity:0;transform:translateY(1.4rem);transition:opacity .35s,transform .45s cubic-bezier(.2,.7,.2,1)}
+.cd .tg{position:absolute;right:3.2rem;top:3.2rem;font:400 2.2rem/1 Hk;color:var(--r)}
+.cd.v{background:#fff;box-shadow:inset 0 0 0 .2rem var(--ink)}
+.cd.v .f{opacity:0;transform:translateY(-1.4rem)}.cd.v .b{opacity:1;transform:none}.cd.v .tg{color:var(--mu)}
+.cd.v .tg{font-size:0}.cd.v .tg:after{content:"Voltar";font-size:2.2rem}
+.gal{display:grid;grid-template-columns:repeat(6,1fr);gap:.8rem;margin-top:4rem}
+.gal a{display:block;aspect-ratio:1;overflow:hidden;border-radius:.6rem}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.gal a:hover img{transform:scale(1.05)}
+#lbx{position:fixed;inset:0;z-index:60;background:rgba(18,17,16,.94);display:none;flex-direction:column;align-items:center;justify-content:center;padding:4vh 5vw}
+#lbx.on{display:flex}
+#lbx img{max-width:100%;max-height:70vh;object-fit:contain;border-radius:4px}
+#lbx p{color:#d9d5cc;font:400 14px/1.4 Hk;margin-top:16px;text-align:center;max-width:520px}
+#lbx .lbb{display:flex;gap:12px;margin-top:18px}
+#lbx .btn{font-size:15px;padding:14px 22px}
+#lbx .btn.ln{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px #fff}
+@media print{#lbx{display:none!important}.cd .tg{display:none}.cd .f{position:static;font-size:3.8rem;margin-top:2rem}.cd .b{position:static;opacity:1;transform:none;margin-top:1.6rem;font-size:2.3rem}.cd{height:auto;min-height:30rem}}
+.cd .n{position:absolute;left:3.2rem;top:3.2rem}
+.bts .btn{padding:2.8rem 3.6rem;font-size:2.6rem}
+#lbx .btn:after,#lbx .btn:before{display:none!important;content:none!important}
+@media print{.cds li{display:flex}.cd{display:flex!important;flex-direction:column;justify-content:flex-start;height:100%!important}.np{display:none}.cd .f,.cd .b,.cd .n{display:block}.cd .n{position:static}}
 </style></head><body>
 
 
@@ -291,7 +318,7 @@ html.mv .pg .in>*:not(.doc),html.mv .capa .cx>*,html.mv .cxn{transition-property
       <div><p class="sf">Rogério Potter</p><small>Atendimento e RP</small><a class="lk" href="https://wa.me/5551994384419" target="_blank" rel="noopener">Falar com o Potter</a></div>
     </div>
   </div>
-  <div class="ft"><span>Domingo, 20 de dezembro</span><span>2 / 12</span></div>
+  <div class="ft"><span>Domingo, 20 de dezembro</span><span>2 / 13</span></div>
 </section></div>
 
 <!-- 03 chegada -->
@@ -304,20 +331,21 @@ html.mv .pg .in>*:not(.doc),html.mv .capa .cx>*,html.mv .cxn{transition-property
       <div class="row"><span class="k">Endereço</span><span class="v" style="color:var(--ink)">Rua Olavo Barreto Viana, 18<br><span style="color:var(--tx)">Moinhos de Vento, Porto Alegre</span></span></div>
       <div class="row"><span class="k">Carro</span><span class="v">O hotel tem valet.</span></div>
     </div>
-    <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Hilton+Porto+Alegre+Rua+Olavo+Barreto+Viana+18+Porto+Alegre" target="_blank" rel="noopener">Como chegar</a>
+    <div class="bts"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Hilton+Porto+Alegre+Rua+Olavo+Barreto+Viana+18+Porto+Alegre" target="_blank" rel="noopener">Como chegar</a><a class="btn ln" href="https://m.uber.com/ul/?action=setPickup&amp;pickup=my_location&amp;dropoff%5Bnickname%5D=Hilton%20Porto%20Alegre&amp;dropoff%5Bformatted_address%5D=Rua%20Olavo%20Barreto%20Viana%2C%2018%2C%20Moinhos%20de%20Vento%2C%20Porto%20Alegre" target="_blank" rel="noopener">Uber</a><a class="btn ln" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Brunch%20no%20Hilton%20Porto%20Alegre&amp;dates=20261220T150000Z/20261220T183000Z&amp;location=Clos%20Du%20Moulin%2C%205%C2%BA%20andar%2C%20Hilton%20Porto%20Alegre%2C%20Rua%20Olavo%20Barreto%20Viana%2C%2018%2C%20Porto%20Alegre&amp;details=Mesa%20para%20quatro.%20Guia%3A%20https%3A//xarao.com.br/hilton/marcella/" target="_blank" rel="noopener">Salvar na agenda</a></div>
     <span class="k" style="display:block;margin-top:7rem">Neste guia</span>
     <ol class="ix">
       <li><a href="#p4"><i class="sf">04</i>Primeiro, o café</a></li>
       <li><a href="#p5"><i class="sf">05</i>Domingo também é dos guris</a></li>
       <li><a href="#p6"><i class="sf">06</i>Depois, o sotaque</a></li>
       <li><a href="#p7"><i class="sf">07</i>Não deixe passar</a></li>
-      <li><a href="#p8"><i class="sf">08</i>Além do brunch</a></li>
-      <li><a href="#p9"><i class="sf">09</i>Se perguntarem</a></li>
-      <li><a href="#p10"><i class="sf">10</i>Para contar depois</a></li>
-      <li><a href="#p11"><i class="sf">11</i>Material de imprensa</a></li>
+      <li><a href="#p8"><i class="sf">08</i>Repare nisso</a></li>
+      <li><a href="#p9"><i class="sf">09</i>Além do brunch</a></li>
+      <li><a href="#p10"><i class="sf">10</i>Se perguntarem</a></li>
+      <li><a href="#p11"><i class="sf">11</i>Para contar depois</a></li>
+      <li><a href="#p12"><i class="sf">12</i>Material de imprensa</a></li>
     </ol>
   </div>
-  <div class="ft"><span>Domingo, 20 de dezembro</span><span>3 / 12</span></div>
+  <div class="ft"><span>Domingo, 20 de dezembro</span><span>3 / 13</span></div>
 </section></div>
 
 <!-- 04 brunch -->
@@ -332,7 +360,7 @@ html.mv .pg .in>*:not(.doc),html.mv .capa .cx>*,html.mv .cxn{transition-property
       <div class="row"><span class="k">Da cozinha</span><span class="v">Risoto de queijo colonial com cogumelos e polenta com queijo serrano, em porções pequenas que passam pelas mesas.</span></div>
     </div>
   </div>
-  <div class="ft"><span>Domingo, 20 de dezembro</span><span>4 / 12</span></div>
+  <div class="ft"><span>Domingo, 20 de dezembro</span><span>4 / 13</span></div>
 </section></div>
 
 <!-- 05 os guris -->
@@ -343,7 +371,7 @@ html.mv .pg .in>*:not(.doc),html.mv .capa .cx>*,html.mv .cxn{transition-property
     <h2>Domingo também<br>é dos guris</h2>
     <p class="lead">O Clos Du Moulin tem brinquedoteca. O&nbsp;Fedderico e o Santiano brincam enquanto vocês aproveitam o brunch.</p>
   </div>
-  <div class="ft"><span>Domingo, 20 de dezembro</span><span>5 / 12</span></div>
+  <div class="ft"><span>Domingo, 20 de dezembro</span><span>5 / 13</span></div>
 </section></div>
 
 <!-- 06 estação gaúcha -->
@@ -359,7 +387,7 @@ html.mv .pg .in>*:not(.doc),html.mv .capa .cx>*,html.mv .cxn{transition-property
     </ul>
     <div class="ph emb"><img loading="lazy" decoding="async" src="img2/estacao-janela.jpg" alt="A Estação Gaúcha junto à janela do Clos Du Moulin"></div>
   </div>
-  <div class="ft"><span>Domingo, 20 de dezembro</span><span>6 / 12</span></div>
+  <div class="ft"><span>Domingo, 20 de dezembro</span><span>6 / 13</span></div>
 </section></div>
 
 <!-- 07 não deixe passar -->
@@ -374,11 +402,22 @@ html.mv .pg .in>*:not(.doc),html.mv .capa .cx>*,html.mv .cxn{transition-property
       <li><div class="h"><i>04</i>As sobremesas</div><p>A tartelette de chocolate com bergamota e a mousse de chocolate com paçoca.</p></li>
     </ol>
   </div>
-  <div class="ft"><span>Domingo, 20 de dezembro</span><span>7 / 12</span></div>
+  <div class="ft"><span>Domingo, 20 de dezembro</span><span>7 / 13</span></div>
 </section></div>
 
-<!-- 08 hotel -->
-<div class="slot"><section class="pg cs" id="p8">
+<!-- 08 curiosidades -->
+<div class="slot"><section class="pg t" id="p8">
+  <div class="in">
+    <span class="k" style="display:block">Curiosidades</span>
+    <h2>Repare<br>nisso</h2>
+    <p class="lead">Seis pistas para o domingo.<span class="np"> Toque em cada uma.</span></p>
+    <ul class="cds"><li><button type="button" class="cd" onclick="this.classList.toggle('v')"><span class="n">01</span><span class="f">Clos Du Moulin</span><span class="b"><i>Moulin</i> é moinho em francês. E o restaurante fica no Moinhos de Vento.</span><span class="tg">Toque para ver</span></button></li><li><button type="button" class="cd" onclick="this.classList.toggle('v')"><span class="n">02</span><span class="f">Moinhos de Vento</span><span class="b">O bairro herdou o nome do Caminho dos Moinhos, a estrada dos moinhos de vento das famílias açorianas. Hoje, Rua 24 de Outubro.</span><span class="tg">Toque para ver</span></button></li><li><button type="button" class="cd" onclick="this.classList.toggle('v')"><span class="n">03</span><span class="f">O moinho do Parcão</span><span class="b">A poucas quadras do hotel, o Parque Moinhos de Vento tem a réplica de um moinho açoriano. Um programa para os guris depois do brunch.</span><span class="tg">Toque para ver</span></button></li><li><button type="button" class="cd" onclick="this.classList.toggle('v')"><span class="n">04</span><span class="f">Paralelo 30</span><span class="b">É a latitude de Porto Alegre, que fica sobre o paralelo 30 sul. E é o nome do bar do lobby.</span><span class="tg">Toque para ver</span></button></li><li><button type="button" class="cd" onclick="this.classList.toggle('v')"><span class="n">05</span><span class="f">Entrevero</span><span class="b">Vem de <i>entreverar</i>, misturar.</span><span class="tg">Toque para ver</span></button></li><li><button type="button" class="cd" onclick="this.classList.toggle('v')"><span class="n">06</span><span class="f">Bergamota</span><span class="b">É como o gaúcho chama a tangerina. Na tartelette do brunch, vai com chocolate meio amargo.</span><span class="tg">Toque para ver</span></button></li></ul>
+  </div>
+  <div class="ft"><span>Domingo, 20 de dezembro</span><span>8 / 13</span></div>
+</section></div>
+
+<!-- 09 hotel -->
+<div class="slot"><section class="pg cs" id="p9">
   <div class="mz ht"><img class="a" loading="lazy" decoding="async" src="img2/h-quarto.jpg" alt="Quarto renovado do Hilton Porto Alegre" style="object-position:50% 58%"><img loading="lazy" decoding="async" src="img2/h-paralelo.jpg" alt="Paralelo 30, o bar do lobby" style="object-position:50% 60%"><img loading="lazy" decoding="async" src="img2/h-bistro.jpg" alt="POA Bistrô" style="object-position:40% 50%"><img loading="lazy" decoding="async" src="img2/h-lobby.jpg" alt="Lobby do Hilton Porto Alegre" style="object-position:45% 55%"></div>
   <div class="in" style="padding-top:6.4rem">
     <span class="k">O hotel</span>
@@ -389,11 +428,11 @@ html.mv .pg .in>*:not(.doc),html.mv .capa .cx>*,html.mv .cxn{transition-property
       <div class="row"><span class="k">No térreo</span><span class="v"><span class="sf">POA Bistrô e Paralelo 30</span><small>O restaurante e o bar do lobby.</small></span></div>
     </div>
   </div>
-  <div class="ft"><span>Domingo, 20 de dezembro</span><span>8 / 12</span></div>
+  <div class="ft"><span>Domingo, 20 de dezembro</span><span>9 / 13</span></div>
 </section></div>
 
 <!-- 09 fim de ano -->
-<div class="slot"><section class="pg cs t" id="p9">
+<div class="slot"><section class="pg cs t" id="p10">
   <div class="in">
     <span class="k">Para quem te segue</span>
     <h2>Se<br>perguntarem</h2>
@@ -405,11 +444,11 @@ html.mv .pg .in>*:not(.doc),html.mv .capa .cx>*,html.mv .cxn{transition-property
       <div class="row"><span class="k">Reservas</span><span class="v"><a class="lk" href="https://wa.me/5551981641038" target="_blank" rel="noopener">WhatsApp (51) 98164-1038</a></span></div>
     </div>
   </div>
-  <div class="ft"><span>Domingo, 20 de dezembro</span><span>9 / 12</span></div>
+  <div class="ft"><span>Domingo, 20 de dezembro</span><span>10 / 13</span></div>
 </section></div>
 
 <!-- 10 para postar -->
-<div class="slot"><section class="pg ps2 t" id="p10">
+<div class="slot"><section class="pg ps2 t" id="p11">
   <div class="in">
     <span class="k" style="display:block">Instagram</span>
     <h2>Para contar<br>depois</h2>
@@ -420,18 +459,19 @@ html.mv .pg .in>*:not(.doc),html.mv .capa .cx>*,html.mv .cxn{transition-property
       <li><p>Queijo colonial e cuca na Estação Gaúcha do @hiltonportoalegre.</p><button class="cpb" type="button" onclick="cp(this,'Queijo colonial e cuca na Estação Gaúcha do @hiltonportoalegre.')">Copiar</button></li>
       <li><p>Tartelette de chocolate com bergamota e mousse com paçoca no brunch de domingo do @hiltonportoalegre.</p><button class="cpb" type="button" onclick="cp(this,'Tartelette de chocolate com bergamota e mousse com paçoca no brunch de domingo do @hiltonportoalegre.')">Copiar</button></li>
     </ul>
-    <p class="mk">Se for postar, marque a gente também<b>@xaraoxarao</b><b>@rogeriopotter</b></p>
+    <p class="mk">Se for postar, marque a gente também<a href="https://instagram.com/xaraoxarao" target="_blank" rel="noopener"><b>@xaraoxarao</b></a><a href="https://instagram.com/rogeriopotter" target="_blank" rel="noopener"><b>@rogeriopotter</b></a></p>
   </div>
-  <div class="ft"><span>Domingo, 20 de dezembro</span><span>10 / 12</span></div>
+  <div class="ft"><span>Domingo, 20 de dezembro</span><span>11 / 13</span></div>
 </section></div>
 
 <!-- 11 material de imprensa -->
-<div class="slot"><section class="pg t" id="p11">
+<div class="slot"><section class="pg t" id="p12">
   <div class="in">
     <span class="k" style="display:block">Para baixar</span>
     <h2>Material<br>de imprensa</h2>
-    <p class="lead">O release e as fotos do brunch e do hotel.</p>
-    <ul class="mt" style="margin-top:4rem">
+    <p class="lead">O release e as fotos oficiais. Toque numa foto para ver e baixar.</p>
+    <div class="gal"><a href="fotos/foto-01.jpg" data-n="Hilton Porto Alegre - Fachada - Moinhos de Vento - Credito Yuri Pachini" data-c="Fachada do Hilton Porto Alegre · Foto: Yuri Pachini" onclick="return lb(this)"><img loading="lazy" decoding="async" src="fotos/mini/foto-01.jpg" alt="Fachada"></a><a href="fotos/foto-02.jpg" data-n="Hilton Porto Alegre - Lobby - Credito Yuri Pachini" data-c="Lobby · Foto: Yuri Pachini" onclick="return lb(this)"><img loading="lazy" decoding="async" src="fotos/mini/foto-02.jpg" alt="Lobby"></a><a href="fotos/foto-03.jpg" data-n="Hilton Porto Alegre - POA Bistro - Credito Yuri Pachini" data-c="POA Bistrô · Foto: Yuri Pachini" onclick="return lb(this)"><img loading="lazy" decoding="async" src="fotos/mini/foto-03.jpg" alt="POA Bistro"></a><a href="fotos/foto-04.jpg" data-n="Hilton Porto Alegre - Paralelo 30 bar do lobby - Credito Yuri Pachini" data-c="Paralelo 30, o bar do lobby · Foto: Yuri Pachini" onclick="return lb(this)"><img loading="lazy" decoding="async" src="fotos/mini/foto-04.jpg" alt="Paralelo 30 bar do lobby"></a><a href="fotos/foto-05.jpg" data-n="Hilton Porto Alegre - Quarto renovado - Credito Cristiano Bauce" data-c="Quarto renovado · Foto: Cristiano Bauce" onclick="return lb(this)"><img loading="lazy" decoding="async" src="fotos/mini/foto-05.jpg" alt="Quarto renovado"></a><a href="fotos/foto-06.jpg" data-n="Brunch Hilton Porto Alegre - Cafe da manha no bufe - Clos Du Moulin - Divulgacao Hilton Porto Alegre" data-c="Café da manhã no bufê do brunch · Divulgação Hilton Porto Alegre" onclick="return lb(this)"><img loading="lazy" decoding="async" src="fotos/mini/foto-06.jpg" alt="Cafe da manha no bufe"></a><a href="fotos/foto-07.jpg" data-n="Brunch Hilton Porto Alegre - Cupcakes do bufe - Clos Du Moulin - Divulgacao Hilton Porto Alegre" data-c="Cupcakes do bufê · Divulgação Hilton Porto Alegre" onclick="return lb(this)"><img loading="lazy" decoding="async" src="fotos/mini/foto-07.jpg" alt="Cupcakes do bufe"></a><a href="fotos/foto-08.jpg" data-n="Brunch Hilton Porto Alegre - Doces do bufe - Clos Du Moulin - Divulgacao Hilton Porto Alegre" data-c="Doces do bufê · Divulgação Hilton Porto Alegre" onclick="return lb(this)"><img loading="lazy" decoding="async" src="fotos/mini/foto-08.jpg" alt="Doces do bufe"></a><a href="fotos/foto-09.jpg" data-n="Brunch Hilton Porto Alegre - Estacao Gaucha junto a janela - Clos Du Moulin - Divulgacao Hilton Porto Alegre" data-c="Estação Gaúcha junto à janela · Divulgação Hilton Porto Alegre" onclick="return lb(this)"><img loading="lazy" decoding="async" src="fotos/mini/foto-09.jpg" alt="Estacao Gaucha junto a janela"></a><a href="fotos/foto-10.jpg" data-n="Brunch Hilton Porto Alegre - Estacao Gaucha queijos - Clos Du Moulin - Divulgacao Hilton Porto Alegre" data-c="Queijos da Estação Gaúcha · Divulgação Hilton Porto Alegre" onclick="return lb(this)"><img loading="lazy" decoding="async" src="fotos/mini/foto-10.jpg" alt="Estacao Gaucha queijos"></a><a href="fotos/foto-11.jpg" data-n="Brunch Hilton Porto Alegre - Estacao Gaucha queijos e embutidos - Clos Du Moulin - Divulgacao Hilton Porto Alegre" data-c="Queijos e embutidos da Estação Gaúcha · Divulgação Hilton Porto Alegre" onclick="return lb(this)"><img loading="lazy" decoding="async" src="fotos/mini/foto-11.jpg" alt="Estacao Gaucha queijos e embutidos"></a><a href="fotos/foto-12.jpg" data-n="Brunch Hilton Porto Alegre - Mousse de chocolate - Clos Du Moulin - Divulgacao Hilton Porto Alegre" data-c="Mousse de chocolate · Divulgação Hilton Porto Alegre" onclick="return lb(this)"><img loading="lazy" decoding="async" src="fotos/mini/foto-12.jpg" alt="Mousse de chocolate"></a><a href="fotos/foto-13.jpg" data-n="Brunch Hilton Porto Alegre - Paes artesanais - Clos Du Moulin - Divulgacao Hilton Porto Alegre" data-c="Pães artesanais · Divulgação Hilton Porto Alegre" onclick="return lb(this)"><img loading="lazy" decoding="async" src="fotos/mini/foto-13.jpg" alt="Paes artesanais"></a><a href="fotos/foto-14.jpg" data-n="Brunch Hilton Porto Alegre - Pao de queijo e croque monsieur - Clos Du Moulin - Divulgacao Hilton Porto Alegre" data-c="Pão de queijo e croque monsieur · Divulgação Hilton Porto Alegre" onclick="return lb(this)"><img loading="lazy" decoding="async" src="fotos/mini/foto-14.jpg" alt="Pao de queijo e croque monsieur"></a><a href="fotos/foto-15.jpg" data-n="Brunch Hilton Porto Alegre - Salao do Clos Du Moulin - Divulgacao Hilton Porto Alegre" data-c="Salão do Clos Du Moulin · Divulgação Hilton Porto Alegre" onclick="return lb(this)"><img loading="lazy" decoding="async" src="fotos/mini/foto-15.jpg" alt="Salao do Clos Du Moulin"></a><a href="fotos/foto-16.jpg" data-n="Brunch Hilton Porto Alegre - Suco no bufe - Clos Du Moulin - Divulgacao Hilton Porto Alegre" data-c="Suco no bufê · Divulgação Hilton Porto Alegre" onclick="return lb(this)"><img loading="lazy" decoding="async" src="fotos/mini/foto-16.jpg" alt="Suco no bufe"></a><a href="fotos/foto-17.jpg" data-n="Brunch Hilton Porto Alegre - Viennoiserie - Clos Du Moulin - Divulgacao Hilton Porto Alegre" data-c="Viennoiserie · Divulgação Hilton Porto Alegre" onclick="return lb(this)"><img loading="lazy" decoding="async" src="fotos/mini/foto-17.jpg" alt="Viennoiserie"></a></div>
+    <ul class="mt" style="margin-top:3rem">
       <li><a href="release-brunch-hilton-porto-alegre.pdf" target="_blank" rel="noopener"><span><b>Release</b></span><i>Abrir ↗</i></a></li>
       <li><a href="fotos-brunch-hilton-porto-alegre.zip" download><span><b>Fotos do brunch</b></span><i>Baixar ↗</i></a></li>
       <li><a href="fotos-hilton-porto-alegre.zip" download><span><b>Fotos do hotel</b></span><i>Baixar ↗</i></a></li>
@@ -439,11 +479,11 @@ html.mv .pg .in>*:not(.doc),html.mv .capa .cx>*,html.mv .cxn{transition-property
     </ul>
     <p class="cr" style="margin-top:3.6rem">Fotos: Yuri Pachini e Cristiano Bauce (hotel); divulgação Hilton Porto Alegre (brunch).</p>
   </div>
-  <div class="ft"><span>Domingo, 20 de dezembro</span><span>11 / 12</span></div>
+  <div class="ft"><span>Domingo, 20 de dezembro</span><span>12 / 13</span></div>
 </section></div>
 
 <!-- 12 assinatura -->
-<div class="slot"><section class="pg sg" id="p12">
+<div class="slot"><section class="pg sg" id="p13">
   <div class="in">
     <p class="t" style="margin:0 0 10rem;font-style:italic">Bom domingo para vocês quatro.</p>
     <img loading="lazy" decoding="async" class="logo" src="img/xarao.png" alt="xarão">
@@ -455,9 +495,13 @@ html.mv .pg .in>*:not(.doc),html.mv .capa .cx>*,html.mv .cxn{transition-property
   </div>
 </section></div>
 
+<div id="lbx" onclick="if(event.target===this)lbf()"><img alt=""><p></p><div class="lbb"><a class="btn" download>Baixar a foto</a><button class="btn ln" type="button" onclick="lbf()">Fechar</button></div></div>
 <div class="nav" id="nav"><button class="ini" type="button" onclick="go(1)">← Início</button><button type="button" id="nx" onclick="go(cur()+1)">Role para baixo ↓</button></div>
 <script>
 function cp(b,t){var o=b.textContent;function ok(){b.textContent='Copiado';b.classList.add('ok');setTimeout(function(){b.textContent=o;b.classList.remove('ok')},1600)}function hint(){b.textContent='Toque e segure no texto';setTimeout(function(){b.textContent=o},2500)}var a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;top:0;left:0;opacity:0;font-size:16px';document.body.appendChild(a);a.focus();a.select();try{a.setSelectionRange(0,t.length)}catch(e){}var r=false;try{r=document.execCommand('copy')}catch(e){}a.remove();if(r){ok();return}if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(ok,hint)}else{hint()}}
+function lb(a){var x=document.getElementById('lbx');x.querySelector('img').src=a.getAttribute('href');x.querySelector('p').textContent=a.dataset.c;var d=x.querySelector('a');d.href=a.getAttribute('href');d.setAttribute('download',a.dataset.n+'.jpg');x.classList.add('on');return false}
+function lbf(){document.getElementById('lbx').classList.remove('on')}
+addEventListener('keydown',function(e){if(e.key=='Escape')lbf()});
 function abre(){var i=document.getElementById('intro');i.classList.add('go');document.body.classList.add('aberto');try{sessionStorage.setItem('xg-marcella','1')}catch(e){}setTimeout(function(){i.classList.add('off')},700)}
 setTimeout(function(){document.body.classList.add('aberto')},150);
 var P=document.querySelectorAll('section.pg');
@@ -470,7 +514,7 @@ addEventListener('keydown',function(e){if(e.key=='ArrowDown'||e.key=='ArrowRight
 
 (function(){var H=document.documentElement;if(/[?&]pdf/.test(location.search)||!('IntersectionObserver' in window))return;H.classList.add('mv');
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('on')})},{threshold:.45});P.forEach(function(p){io.observe(p)});
-var fb=document.createElement('div');fb.className='fb';var S=[3,4,5,9,10],n=P.length,d='';S.forEach(function(k){d+='<i class="dt" data-k="'+k+'" style="left:calc('+((k-1)/(n-1))+'*(100% - 4.4rem) + 2.2rem)"></i>'});fb.innerHTML='<b class="tr"></b><b class="pr"></b>'+d+'<img src="img/marcella.jpg" alt="">';document.body.appendChild(fb);
+var fb=document.createElement('div');fb.className='fb';var S=[3,4,5,8,10,11],n=P.length,d='';S.forEach(function(k){d+='<i class="dt" data-k="'+k+'" style="left:calc('+((k-1)/(n-1))+'*(100% - 4.4rem) + 2.2rem)"></i>'});fb.innerHTML='<b class="tr"></b><b class="pr"></b>'+d+'<img src="img/marcella.jpg" alt="">';document.body.appendChild(fb);
 function pos(){var c=cur(),r=P[Math.max(0,c-1)].getBoundingClientRect(),fs=parseFloat(getComputedStyle(H).fontSize);fb.style.left=(r.left+10*fs)+'px';fb.style.width=(r.width-20*fs)+'px';fb.style.top=(Math.max(r.top,0)+3.2*fs)+'px';fb.style.setProperty('--p',n>1?(c-1)/(n-1):0);fb.classList.toggle('in',c>1&&document.body.classList.contains('aberto'));[].forEach.call(fb.querySelectorAll('.dt'),function(x){x.classList.toggle('d',+x.dataset.k<=c)})}
 document.body.addEventListener('scroll',pos,{passive:true});addEventListener('resize',pos);setInterval(pos,700);pos()})();
 </script>
