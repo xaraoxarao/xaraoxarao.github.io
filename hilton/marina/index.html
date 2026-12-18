@@ -280,6 +280,19 @@ body{padding-bottom:0}
 #progress button{padding:8px 3px}
 }
 .lk:after,.btn:after{content:"↗\FE0E";font-family:Arial,sans-serif}
+</style><style>
+@media screen{
+html.story,html.story body{height:100%;overflow:hidden;scroll-snap-type:none;padding:0}
+.story .slot{display:none;position:fixed;inset:0;overflow-y:auto;overscroll-behavior:contain;padding:42px 0 64px;background:#fff;min-height:0;align-items:flex-start}
+.story .slot.active{display:block}
+.story .pg{margin:auto!important;scroll-snap-align:none}
+.story #nav{display:flex!important;position:fixed;bottom:calc(8px + env(safe-area-inset-bottom));background:#fff;border:1px solid #ddd;border-radius:40px;padding:3px;gap:4px}
+.story #nav button{display:block!important;min-height:44px;font:500 13px/1 Hk;padding:10px 16px;background:#1F2B45}
+.story #nav button:disabled{opacity:.35}
+.story #progress{top:calc(4px + env(safe-area-inset-top))}
+.story .pg{border-top:0}
+}
+@media print{#nav,#progress{display:none!important}}
 </style></head><body>
 
 <div id="intro"><span class="t1">Hilton Porto Alegre</span><p class="t2">Marina e Gustavo,</p><p class="t3">Neste domingo,<br>o Hilton recebe<br>vocês novamente.</p><button type="button" onclick="document.getElementById('intro').classList.add('go');this.blur();document.getElementById('intro').setAttribute('inert','')">Abrir</button></div>
@@ -440,13 +453,10 @@ body{padding-bottom:0}
 <script>function cp(b,t){var o=b.textContent;function ok(){b.textContent='Copiado';b.classList.add('ok');setTimeout(function(){b.textContent=o;b.classList.remove('ok')},1600)}function hint(){b.textContent='Toque e segure no texto';setTimeout(function(){b.textContent=o},2500)}var a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;top:0;left:0;opacity:0;font-size:16px';document.body.appendChild(a);a.focus();a.select();try{a.setSelectionRange(0,t.length)}catch(e){}var r=false;try{r=document.execCommand('copy')}catch(e){}a.remove();if(r){ok();return}if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(ok,hint)}else{hint()}}</script>
 <nav id="progress" aria-label="Páginas do guia"></nav><div class="nav" id="nav"><button class="ini" type="button" onclick="go(1)">← Início</button><button type="button" id="nx" onclick="go(cur()+1)">Role para baixo ↓</button></div>
 <script>
-var P=document.querySelectorAll('section.pg');
-function cur(){var best=0,dist=Infinity;P.forEach(function(p,i){var d=Math.abs(p.getBoundingClientRect().top);if(d<dist){dist=d;best=i}});return best+1}
-function go(n){n=Math.max(1,Math.min(P.length,n));P[n-1].parentNode.scrollIntoView({behavior:'smooth',block:'start'})}
-document.querySelectorAll('a[href^="#p"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();go(+a.getAttribute('href').slice(2))})});
-var progress=document.getElementById('progress');P.forEach(function(p,i){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Página '+(i+1));b.onclick=function(){go(i+1)};progress.appendChild(b)});
-function syncNav(){var c=cur();Array.from(progress.children).forEach(function(b,i){if(i===c-1)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current')});var n=document.getElementById('nav'),x=document.getElementById('nx');n.classList.toggle('on',c>1);x.style.display=c>=P.length?'none':'block';x.textContent=c>1?'Próxima ↓':'Role para baixo ↓'}
-document.body.addEventListener('scroll',syncNav,{passive:true});window.addEventListener('scroll',syncNav,{passive:true});syncNav();
-addEventListener('keydown',function(e){if(e.target.matches('button,a,input,textarea'))return;if(e.key=='ArrowDown'||e.key=='ArrowRight'){e.preventDefault();go(cur()+1)}if(e.key=='ArrowUp'||e.key=='ArrowLeft'){e.preventDefault();go(cur()-1)}});
+var P=Array.from(document.querySelectorAll('section.pg')),S=P.map(p=>p.parentNode),I=0;
+var progress=document.getElementById('progress'),nav=document.getElementById('nav'),prev=nav.querySelector('.ini'),next=document.getElementById('nx');
+function cur(){return I+1}
+function go(n){I=Math.max(0,Math.min(P.length-1,n-1));S.forEach((s,i)=>{s.classList.toggle('active',i===I);if(i===I)s.scrollTop=0});Array.from(progress.children).forEach((b,i)=>{if(i===I)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current')});prev.disabled=I===0;next.disabled=I===P.length-1;next.textContent='Próxima →';prev.textContent='← Anterior';}
+if(!/[?&]pdf(?:[=&]|$)/.test(location.search)){document.documentElement.classList.add('story');P.forEach((p,i)=>{var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Página '+(i+1));b.onclick=()=>go(i+1);progress.appendChild(b)});prev.onclick=()=>go(I);next.onclick=()=>go(I+2);document.querySelectorAll('a[href^="#p"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();go(+a.getAttribute('href').slice(2))}));var sx=0,sy=0;document.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});document.addEventListener('touchend',e=>{if(e.target.closest('a,button,#intro'))return;var dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.5)go(I+(dx<0?2:0))},{passive:true});document.addEventListener('click',e=>{if(e.target.closest('a,button,#intro,#progress,#nav')||window.getSelection().toString())return;var x=e.clientX/window.innerWidth;if(x<.2)go(I);else if(x>.8)go(I+2)});document.addEventListener('keydown',e=>{if(e.target.closest('a,button,input,textarea'))return;if(e.key==='ArrowRight')go(I+2);if(e.key==='ArrowLeft')go(I)});go(1);}
 </script>
 </body></html>
