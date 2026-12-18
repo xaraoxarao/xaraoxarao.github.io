@@ -216,9 +216,38 @@ h2{font-size:9.6rem;line-height:1.02;margin-top:2rem}
 .en .sgb .as{display:block;margin-top:6rem;color:var(--mu);font-size:1.7rem}
 @media print{.cpb{display:none}}
 </style>
-<style>:root{--r:#1F2B45}.capa .pa .c{color:#8A6D3B}.esg{background:#1F2B45!important}</style></head><body>
+<style>:root{--r:#1F2B45}.capa .pa .c{color:#8A6D3B}.esg{background:#1F2B45!important}</style><style>
+@media screen and (max-width:700px){
+html{font-size:calc(100vw / 108);background:#fff;overflow:auto;height:auto}
+body{height:auto;overflow:visible;scroll-snap-type:none;padding-bottom:76px}
+.slot{display:block;min-height:0;scroll-snap-align:none}
+.pg{width:100%;height:auto;min-height:0;overflow:visible;scroll-snap-align:none;padding-bottom:10rem;border-top-width:.5rem}
+.in{padding-left:7rem;padding-right:7rem}
+.k,.row .k,.rh .s{font-size:11px;letter-spacing:.13em}
+.p,.row .v,.lead,.tl p,.jn span,.dt4 p,.nota,.cs .row .v small{font-size:16px!important;line-height:1.55}
+h2,.bv h2,.chg h2,#p8 h2,.en h2{font-size:clamp(36px,10vw,65px)!important;line-height:1.05}
+.capa h1{font-size:15vw}.capa .cx{padding:7rem 5rem}.capa .sub{font-size:20px}.capa .dt{font-size:14px}
+.capa .bt,.ft{position:static;margin:8rem 7rem 0;font-size:10px;letter-spacing:.12em}
+.capa .ph{height:72rem}.capa .pa img{box-shadow:none}
+.row,.chg .row,.cs .row,.jn li{grid-template-columns:1fr;gap:1.8rem}
+.ix li a{font-size:17px;line-height:1.45;padding:8px 0}
+.ix li i{font-size:14px;width:5rem}
+.btn,.chip,.chips.lg .chip,.lk{font-size:14px;min-height:44px;line-height:1.35}
+.btn{justify-content:center;padding:12px 16px!important}
+.go3,.rsv{flex-wrap:wrap;gap:10px}
+.dt4 .h{display:block;font-size:23px}.dt4 .h i{display:block;font-size:11px;margin-bottom:6px}.dt4 p{margin-left:0}
+.tl b,.jn b,.cs .row .v .sf{font-size:23px}
+.en .sgb{position:static;margin:12rem 7rem 0}.en .sgb .two{grid-template-columns:1fr;gap:5rem}
+.en .in>.k{padding-top:12rem!important}
+.nav{bottom:calc(10px + env(safe-area-inset-bottom));background:#fff;border:1px solid #ddd;border-radius:40px;padding:4px;gap:4px;white-space:nowrap}
+.nav button{font-size:13px;min-height:44px;padding:10px 14px;background:#1F2B45}
+}
+@media print{html{font-size:10px!important}body{height:auto;overflow:visible}.pg{break-after:auto}.slot{break-after:page}.slot:last-of-type{break-after:auto}.capa .ph img{animation:none}}
+@media(prefers-reduced-motion:reduce){#intro,.capa .ph img{animation:none;transition:none}html{scroll-behavior:auto}}
+a:focus-visible,button:focus-visible{outline:2px solid #8A6D3B;outline-offset:3px}
+</style></head><body>
 
-<div id="intro"><span class="t1">Hilton Porto Alegre</span><p class="t2">Marina e Gustavo,</p><p class="t3">Neste domingo,<br>o Hilton recebe<br>vocês novamente.</p><button type="button" onclick="document.getElementById('intro').classList.add('go')">Abrir</button></div>
+<div id="intro"><span class="t1">Hilton Porto Alegre</span><p class="t2">Marina e Gustavo,</p><p class="t3">Neste domingo,<br>o Hilton recebe<br>vocês novamente.</p><button type="button" onclick="document.getElementById('intro').classList.add('go');this.blur();document.getElementById('intro').setAttribute('inert','')">Abrir</button></div>
 
 <!-- 01 capa -->
 <div class="slot"><section class="pg capa" id="p1">
@@ -413,10 +442,11 @@ h2{font-size:9.6rem;line-height:1.02;margin-top:2rem}
 <div class="nav" id="nav"><button class="ini" type="button" onclick="go(1)">← Início</button><button type="button" id="nx" onclick="go(cur()+1)">Role para baixo ↓</button></div>
 <script>
 var P=document.querySelectorAll('section.pg');
-function cur(){return Math.round(document.body.scrollTop/document.body.clientHeight)+1}
+function cur(){var best=0,dist=Infinity;P.forEach(function(p,i){var d=Math.abs(p.getBoundingClientRect().top);if(d<dist){dist=d;best=i}});return best+1}
 function go(n){n=Math.max(1,Math.min(P.length,n));P[n-1].parentNode.scrollIntoView({behavior:'smooth',block:'start'})}
 document.querySelectorAll('a[href^="#p"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();go(+a.getAttribute('href').slice(2))})});
-document.body.addEventListener('scroll',function(){var c=cur(),n=document.getElementById('nav'),x=document.getElementById('nx');n.classList.toggle('on',c>1);x.style.display=c>=P.length?'none':'block';x.textContent=c>1?'Próxima ↓':'Role para baixo ↓'},{passive:true});
-addEventListener('keydown',function(e){if(e.key=='ArrowDown'||e.key=='ArrowRight'){e.preventDefault();go(cur()+1)}if(e.key=='ArrowUp'||e.key=='ArrowLeft'){e.preventDefault();go(cur()-1)}});
+function syncNav(){var c=cur(),n=document.getElementById('nav'),x=document.getElementById('nx');n.classList.toggle('on',c>1);x.style.display=c>=P.length?'none':'block';x.textContent=c>1?'Próxima ↓':'Role para baixo ↓'}
+document.body.addEventListener('scroll',syncNav,{passive:true});window.addEventListener('scroll',syncNav,{passive:true});
+addEventListener('keydown',function(e){if(e.target.matches('button,a,input,textarea'))return;if(e.key=='ArrowDown'||e.key=='ArrowRight'){e.preventDefault();go(cur()+1)}if(e.key=='ArrowUp'||e.key=='ArrowLeft'){e.preventDefault();go(cur()-1)}});
 </script>
 </body></html>
