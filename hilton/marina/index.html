@@ -637,106 +637,147 @@ html.st .pw.on .cxn{animation:up 1s cubic-bezier(.2,.7,.2,1) .25s both}
 .coach{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translate(-50%,12px);z-index:10;background:var(--ink);color:#fff;font:400 12.5px/1.3 Hk;padding:11px 16px;border-radius:30px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .4s,transform .4s}
 .coach.in{opacity:1;transform:translate(-50%,0)}
 .pg .bf{margin-top:.6em}</style><style>
-.cvh .cx1 h1{font-size:46px}
+.pg{border-top:0!important}
+.hd2 span,.hd2 span:last-child{color:#77736B!important;font-weight:400!important}
+.ct2 h2{color:var(--ink)!important}
 .cvh .cxph:after{display:none}
-.kv8{margin-top:26px}
-.kv8 div{display:grid;grid-template-columns:86px 1fr;column-gap:12px;padding:11px 0}
-.kv8 span{font:500 11px/1.35 Hk;color:var(--tx);padding-top:3px}
-.kv8 p{font:400 14.5px/1.45 Hk;color:#2B2A27;text-wrap:pretty}
-.kv8 b{font-weight:500;color:var(--ink)}
-.sab{position:absolute;left:26px;right:26px;bottom:62px;font:400 13px/1.5 Hk;color:#5F5B54;max-width:300px;text-wrap:pretty}
-.cpd{margin-top:22px;display:flex;justify-content:space-between;align-items:center;gap:14px}
-.cpd p{font:400 12px/1.45 Hk;color:#77736B}
-.cpd button{flex:none;background:var(--ink);color:#fff;border:0;border-radius:30px;padding:9px 14px 8px;font:500 11px/1 Hk;cursor:pointer}
-.cpd button.ok{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.cvh .cx1 h1{font-size:36px!important;letter-spacing:-.02em;margin-top:10px}
+.cvh .cx1{padding-top:30px}
+.cvh .cxt{font:400 13px/1.4 Hk!important;font-style:normal!important;color:#5F5B54!important;margin-top:14px}
+.cvh .cxd{font:400 13px/1.4 Hk!important;color:#5F5B54!important;margin-top:2px}
+.h2c{font-size:34px!important;line-height:1.02!important;letter-spacing:-.025em!important}
+.ld5{font:400 14px/1.5 Hk!important;color:#4A4843!important;max-width:320px}
+.kv8{margin-top:18px}
+.kv8 div{display:grid;grid-template-columns:96px 1fr;column-gap:12px;padding:9px 0}
+.kv8 span{font:500 11px/1.35 Hk;color:var(--tx);padding-top:2px}
+.kv8 p{font:400 14px/1.5 Hk;color:#4A4843;text-wrap:pretty}
+/* p2 carta */
+.ct2{position:absolute;left:26px;right:26px;top:236px}
+.ct2 h2{font-size:34px!important;line-height:1.02!important;letter-spacing:-.025em!important;margin:0 0 0 -2px!important}
+.ct2 p{font:400 14px/1.6 Hk;color:#4A4843;max-width:320px;margin-top:12px;text-wrap:pretty}
+.ct2 p.sd{margin-top:22px;color:var(--ink)}
+.ct2 .sg22{margin-top:22px!important}
+/* p3 chegada */
+.c3{margin-top:24px}
+.c3>div{padding:12px 0}
+.c3 span{display:block;font:500 11px/1 Hk;color:var(--tx);margin-bottom:7px}
+.c3 p{font:400 14px/1.5 Hk;color:#2B2A27;text-wrap:pretty}
+.c3 b{font-weight:500}
+.c3 nav{display:flex;gap:6px;margin-top:9px}
+.c3 nav a{display:inline-block;border:.5px solid #BDB8AE;border-radius:30px;padding:7px 14px 6px;font:500 11.5px/1 Hk;color:var(--ink);text-decoration:none;white-space:nowrap}
+.nb{white-space:nowrap}
+/* p5 */
+.gr5{display:grid;grid-template-columns:1fr 1fr;gap:22px 18px;margin-top:20px}.gr5 p{font:400 12.5px/1.45 Hk;color:#6A6760}.gr5 span{display:block;font:500 11px/1 Hk;color:var(--tx);margin-bottom:7px}.gr5 b{display:block;font-size:20px;line-height:1.1;font-weight:300;letter-spacing:-.01em;color:var(--ink);margin-bottom:5px}
+.ao5{font:400 13px/1.45 Hk;color:#4A4843;margin-top:24px}
+/* p6 */
+.q6{position:absolute;left:26px;right:40px;top:50%;transform:translateY(-55%)}
+.q6 p{font-size:27px;line-height:1.18;font-weight:300;letter-spacing:-.018em;color:var(--ink);text-wrap:balance}
+.q6 p i{font-style:italic;color:var(--tx)}
+.sab{position:absolute;left:26px;right:26px;bottom:62px;font:400 13px/1.5 Hk;color:#5F5B54}
+/* p8 roteiro */
+.big8{position:absolute;left:26px;right:26px;bottom:78px}.big8 div{margin-top:24px}.big8 div:first-child{margin-top:0}.big8 span{display:block;font:500 11px/1 Hk;color:var(--tx)}.big8 p{font-size:21px;line-height:1.22;font-weight:300;letter-spacing:-.012em;color:var(--ink);margin-top:8px;max-width:320px;text-wrap:balance}
+/* p9 */
+.dt9{margin-top:30px}.dt9 div{display:grid;grid-template-columns:78px 1fr;align-items:start;padding:0}.dt9 div+div{margin-top:30px}.dt9 b{font-size:42px;line-height:.85;font-weight:300;letter-spacing:-.03em;color:var(--ink)}.dt9 p{font:400 14px/1.5 Hk;color:#4A4843;padding-top:2px}.dt9 span{display:block;font:500 11px/1 Hk;color:var(--tx);margin-bottom:7px}
+.rs9{font:400 13px/1.4 Hk;color:#5F5B54;margin-top:26px}
+.cpd{margin-top:16px;display:flex;justify-content:space-between;align-items:center;gap:14px}
+.cpd p{font:400 11px/1.45 Hk;color:#8A8780}
+.cpd button{flex:none;background:none;color:var(--ink);border:.5px solid #BDB8AE;border-radius:30px;padding:7px 13px 6px;font:500 11px/1 Hk;cursor:pointer}
+.cpd button.ok{background:var(--ink);color:#fff}
 body.pdf .cpd{display:none}
-.du2 span{display:flex;gap:8px}.du2 img{width:86px;height:86px;border-radius:50%;object-fit:cover;display:block}.du2 i{display:block;font:400 11.5px/1 Hk;font-style:normal;color:var(--tx);margin-top:14px}.du2 em{display:block;font:400 11.5px/1 Hk;font-style:normal;color:#77736B;margin-top:6px}
-.pgme .h2b{font-size:44px!important}
-.kv8 div.wi{grid-template-columns:86px 1fr 62px;align-items:start}.kv8 div.wi img{width:62px;height:62px;object-fit:cover;border-radius:2px;margin-top:2px}
-.big8{margin-top:38px}.big8 div{margin-top:28px}.big8 span{display:block;font:500 11px/1 Hk;color:var(--tx)}.big8 p{font-size:25px;line-height:1.2;font-weight:300;letter-spacing:-.015em;color:var(--ink);margin-top:10px;max-width:330px;text-wrap:balance}
-.dt9{margin-top:34px}.dt9 div{display:grid;grid-template-columns:86px 1fr;align-items:start;padding:12px 0}.dt9 b{font-size:62px;line-height:.85;font-weight:300;letter-spacing:-.04em;color:var(--ink)}.dt9 p{font:400 14.5px/1.45 Hk;color:#2B2A27;padding-top:4px}.dt9 span{display:block;font:500 11px/1 Hk;color:var(--tx);margin-bottom:8px}
-.rs9{font:400 13px/1.4 Hk;color:#5F5B54;margin-top:22px}
-.gr5{display:grid;grid-template-columns:1fr 1fr;gap:22px 18px;margin-top:22px}.gr5 p{font:400 12.5px/1.45 Hk;color:#6A6760}.gr5 span{display:block;font:500 11px/1 Hk;color:var(--tx);margin-bottom:7px}.gr5 b{display:block;font-size:21px;line-height:1.1;font-weight:300;letter-spacing:-.01em;color:var(--ink);margin-bottom:5px}
-.ao5{font:400 13px/1.45 Hk;color:#2B2A27;margin-top:24px}
+/* p10 */
+.l10{margin-top:22px}
+.l10>span,.m10>span{display:block;font:500 11px/1 Hk;color:var(--tx);margin-bottom:4px}
+.l10 .lgr{display:grid;grid-template-columns:1fr auto;column-gap:16px;align-items:baseline;padding:10px 0!important;border:0!important}
+.l10 .lgr p{font:400 15.5px/1.3 News!important;letter-spacing:-.005em;color:var(--ink);text-wrap:balance}
+.l10 .lgr button,.l10 .lgr a.bt{background:none!important;color:var(--ink)!important;border:.5px solid #BDB8AE!important;border-radius:30px;padding:6px 11px 5px!important;font:500 10.5px/1 Hk!important;cursor:pointer;text-decoration:none}
+.l10 .lgr button.ok{background:var(--ink)!important;color:#fff!important}
+.m10{margin-top:26px}
+.m10 .rw10{display:grid;grid-template-columns:96px 1fr;column-gap:12px;padding:5px 0;align-items:baseline}
+.m10 i{font:400 12px/1.3 Hk;font-style:normal;color:#77736B}
+.m10 .tc10{display:flex;flex-wrap:wrap;gap:2px 14px}
+.m10 .tp{background:none!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding:0!important;font:400 13.5px/1.35 Hk!important;color:var(--ink)!important;cursor:pointer;text-align:left}
+.m10 .tp.ok{color:var(--tx)!important}
+body.pdf .m10 .nt{display:none}
+.m10 .nt{font:400 11px/1.4 Hk;color:#8A8780;margin-top:10px}
+/* p11 */
+.pgfim .wm20 img{width:150px!important}
+.fim2{left:26px!important;right:26px!important;width:auto!important;transform:none!important}
+.fim2 .fg{grid-template-columns:1fr 1fr!important;column-gap:20px!important}
+.fim2 .fg a{white-space:nowrap}
 .gpdf{display:block;margin-top:14px;font:500 12px/1 Hk;color:var(--tx);text-decoration:none}
 body.pdf .gpdf{display:none}
 </style></head><body data-g="https://xarao.com.br/hilton/marina/" data-f="img/marina-hilton.jpg"><div class="pw"><section class="pg pgcx cvh" id="p1">
- <div class="ph cxph"><img src="img/capa-quarto.jpg" alt="Quarto do Hilton Porto Alegre" style="width:100%!important;margin-left:0!important;object-position:50% 50%"></div>
+ <div class="ph cxph"><img src="img/capa-quarto.jpg" alt="Quarto do Hilton Porto Alegre" style="width:100%!important;margin-left:0!important;object-position:50% 40%"></div>
  <div class="cx1"><span>Guia do convidado</span>
   <h1 class="sf">Marina<br>e Gustavo</h1>
-  <p class="cxt sf">Uma noite no Hilton Porto Alegre.</p>
+  <p class="cxt">Uma noite no Hilton Porto Alegre.</p>
   <p class="cxd">Domingo, 20 de dezembro, a partir das 15h</p></div>
-</section></div><div class="pw"><section class="pg pgme" id="p2"><div class="hd2"><span>Uma noite no Hilton · Guia do convidado</span><span>Boas-vindas</span></div>
-<div class="in" style="padding-top:56px">
-  <div class="du2"><i>Hóspedes da noite</i><em>@gustavom7 e @marinavaucher</em></div>
-  <h2 class="sf h2b">Marina e Gustavo,<br>bem-vindos!</h2>
-  <p class="ld">De domingo para segunda, o quarto é de vocês no Hilton Porto Alegre, no Moinhos de&nbsp;Vento.</p>
-  <p class="bd">Obrigado por estarem com a gente. Aqui estão o caminho até o hotel, o voucher, o que o hotel tem de novo e o que vale mostrar.</p>
+</section></div><div class="pw"><section class="pg " id="p2"><div class="hd2"><span>Uma noite no Hilton · Guia do convidado</span></div>
+<div class="ct2">
+  <h2 class="sf">Bem-vindos.</h2>
+  <p class="sd">Marina e Gustavo,</p>
+  <p>De domingo para segunda, o quarto é de vocês no Hilton Porto Alegre, no Moinhos de&nbsp;Vento.</p>
+  <p>Obrigado por estarem com a gente.</p>
   <p class="sf sg22">Beijo,<br>Xarão e Potter</p>
  </div>
- <div class="ft2"><span><b>XARÃO</b> — Comunicação e Relações Públicas</span><span>02</span></div></section></div><div class="pw"><section class="pg pg3" id="p3"><div class="hd2"><span>Uma noite no Hilton · Guia do convidado</span><span>Como chegar</span></div>
+ <div class="ft2"><span><b>XARÃO</b> — Comunicação e Relações Públicas</span><span>02</span></div></section></div><div class="pw"><section class="pg " id="p3"><div class="hd2"><span>Uma noite no Hilton · Guia do convidado</span></div>
 <div class="in" style="padding-top:40px">
-  <h2 class="sf h2c">Como chegar.</h2>
-  <div class="rows">
-   <div class="rw"><i>01</i><div><span>Reserva</span><p>Nº 421000, em nome da Marina. Quarto Luxo para dois, com café da manhã.</p></div><nav><a href="https://xarao.com.br/hilton/marina/voucher.pdf" target="_blank" rel="noopener">Voucher</a></nav></div>
-   <div class="rw"><i>02</i><div><span>Endereço</span><p><b>Hilton Porto Alegre</b><br>Rua Olavo Barreto Viana, 18<br>Moinhos de Vento</p></div><nav><a href="https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff%5Bnickname%5D=Hilton%20Porto%20Alegre&dropoff%5Bformatted_address%5D=Rua%20Olavo%20Barreto%20Viana%2C%2018%2C%20Moinhos%20de%20Vento%2C%20Porto%20Alegre" target="_blank" rel="noopener">Uber</a><a href="https://www.google.com/maps/search/?api=1&query=Hilton%20Porto%20Alegre%2C%20Rua%20Olavo%20Barreto%20Viana%2C%2018%2C%20Moinhos%20de%20Vento%2C%20Porto%20Alegre" target="_blank" rel="noopener">Mapa</a></nav></div>
-   <div class="rw"><i>03</i><div><span>Horário</span><p>Check-in no domingo, a partir das 15h. Check-out na segunda, até o meio-dia.</p></div><nav></nav></div>
-   <div class="rw"><i>04</i><div><span>Qualquer coisa</span><p>Rogério Potter acompanha a estada de vocês. É só chamar.</p></div><nav><a href="https://wa.me/5551994384419" target="_blank" rel="noopener">WhatsApp</a></nav></div>
+  <h2 class="sf h2c">A chegada.</h2>
+  <div class="c3">
+   <div><span>Reserva</span><p>Nº 421000, em nome da Marina.<br>Quarto Luxo para dois, com café da manhã.</p><nav><a href="https://xarao.com.br/hilton/marina/voucher.pdf" target="_blank" rel="noopener">Voucher</a></nav></div>
+   <div><span>Endereço</span><p><b>Hilton Porto Alegre</b><br>Rua Olavo Barreto Viana, 18, Moinhos de Vento</p><nav><a href="https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff%5Bnickname%5D=Hilton%20Porto%20Alegre&dropoff%5Bformatted_address%5D=Rua%20Olavo%20Barreto%20Viana%2C%2018%2C%20Moinhos%20de%20Vento%2C%20Porto%20Alegre" target="_blank" rel="noopener">Uber</a><a href="https://www.google.com/maps/search/?api=1&query=Hilton%20Porto%20Alegre%2C%20Rua%20Olavo%20Barreto%20Viana%2C%2018%2C%20Moinhos%20de%20Vento%2C%20Porto%20Alegre" target="_blank" rel="noopener">Mapa</a></nav></div>
+   <div><span>Horário</span><p><span class="nb" style="display:inline;font:inherit;color:inherit;margin:0">Check-in</span> no domingo, a partir das 15h.<br><span class="nb" style="display:inline;font:inherit;color:inherit;margin:0">Check-out</span> na segunda, até o meio-dia.</p></div>
+   <div><span>Qualquer coisa</span><p>Rogério Potter acompanha a estada de vocês. É só chamar.</p><nav><a href="https://wa.me/5551994384419" target="_blank" rel="noopener">WhatsApp</a></nav></div>
   </div>
  </div>
- <div class="ft2"><span><b>XARÃO</b> — Comunicação e Relações Públicas</span><span>03</span></div></section></div><div class="pw"><section class="pg " id="p4"><div class="hd2"><span>Uma noite no Hilton · Guia do convidado</span><span>O quarto</span></div>
-<div class="ph" style="height:258px"><img src="img/quarto-cabeceira.jpg" alt="Quarto renovado do Hilton Porto Alegre" style="object-position:50% 50%"></div>
+ <div class="ft2"><span><b>XARÃO</b> — Comunicação e Relações Públicas</span><span>03</span></div></section></div><div class="pw"><section class="pg " id="p4"><div class="hd2"><span>Uma noite no Hilton · Guia do convidado</span></div>
+<div class="ph" style="height:300px"><img src="img/quarto-cabeceira.jpg" alt="Quarto renovado do Hilton Porto Alegre" style="object-position:50% 62%"></div>
  <div class="in" style="padding-top:22px">
   <h2 class="sf h2c">O quarto.</h2>
-  <p class="ld5" style="margin-top:8px">Os 175 quartos foram redesenhados pela Lubianca&nbsp;Arquitetos.</p>
-  <div class="kv8" style="margin-top:16px">
-   <div class="wi"><span>O desenho</span><p>Os grafismos dos revestimentos vêm da lapidação do diamante.</p><img src="img/lapidacao.jpg" alt="Detalhe do revestimento com o grafismo da lapidação"></div>
+  <p class="ld5" style="margin-top:8px">O quarto de vocês, como os outros 174, foi redesenhado pela Lubianca&nbsp;Arquitetos.</p>
+  <div class="kv8">
+   <div><span>O desenho</span><p>Os grafismos dos revestimentos vêm da lapidação do diamante.</p></div>
    <div><span>Sob medida</span><p>Aparadores, luminárias, mesas laterais e tapetes feitos para o hotel, com fornecedores brasileiros.</p></div>
    <div><span>A qualquer hora</span><p>Room service 24 horas.</p></div>
   </div>
  </div>
- <div class="ft2"><span><b>XARÃO</b> — Comunicação e Relações Públicas</span><span>04</span></div></section></div><div class="pw"><section class="pg " id="p5"><div class="hd2"><span>Uma noite no Hilton · Guia do convidado</span><span>O hotel</span></div>
-<div class="ph" style="height:230px"><img src="img/lbar.jpg" alt="Paralelo 30, o lobby bar" style="object-position:50% 50%"></div>
- <div class="in" style="padding-top:22px">
+ <div class="ft2"><span><b>XARÃO</b> — Comunicação e Relações Públicas</span><span>04</span></div></section></div><div class="pw"><section class="pg " id="p5"><div class="hd2"><span>Uma noite no Hilton · Guia do convidado</span></div>
+<div class="ph" style="height:170px"><img src="img/lbar-faixa.jpg" alt="Paralelo 30, o lobby bar" style="object-position:50% 50%"></div>
+ <div class="in" style="padding-top:24px">
   <h2 class="sf h2c">O hotel.</h2>
   <div class="gr5">
    <p><span>22º andar</span><b class="sf">Rooftop</b>Piscina climatizada e vista para o Parcão.</p>
-   <p><span>Bem-estar</span><b class="sf">Academia 24h</b>Sala de massagem e yoga para hóspedes.</p>
+   <p><span>Aberta 24h</span><b class="sf">Academia</b>Sala de massagem e yoga para hóspedes.</p>
    <p><span>No lobby</span><b class="sf">Paralelo 30</b>Drinks da estação, vinhos e cervejas artesanais.</p>
    <p><span>No térreo</span><b class="sf">POA Bistrô</b>Cozinha contemporânea do Sul, com deck.</p>
   </div>
   <p class="ao5">Ao lado, o Moinhos Shopping, por uma passagem interna.</p>
  </div>
- <div class="ft2"><span><b>XARÃO</b> — Comunicação e Relações Públicas</span><span>05</span></div></section></div><div class="pw"><section class="pg pgpo" id="p6"><div class="hd2"><span>Uma noite no Hilton · Guia do convidado</span><span>Você sabia?</span></div>
-<div class="in" style="padding-top:36px">
-  <h2 class="sf h2c">Você sabia?</h2>
-  <p class="po3 sf">O único cinco estrelas de bandeira internacional em Porto Alegre foi o <i>hotel oficial da CASACOR RS 2026</i> e fica a <i>poucos passos do Parcão.</i></p>
-  <p class="sab">A 15 minutos do aeroporto Salgado Filho e a uma passagem do Moinhos Shopping.</p>
- </div>
- <div class="ft2"><span><b>XARÃO</b> — Comunicação e Relações Públicas</span><span>06</span></div></section></div><div class="pw"><section class="pg " id="p7"><div class="hd2"><span>Uma noite no Hilton · Guia do convidado</span><span>A manhã</span></div>
-<div class="ph" style="height:215px"><img src="img/cafe.jpg" alt="Café da manhã do Hilton Porto Alegre" style="object-position:50% 45%"></div>
+ <div class="ft2"><span><b>XARÃO</b> — Comunicação e Relações Públicas</span><span>05</span></div></section></div><div class="pw"><section class="pg " id="p6"><div class="hd2"><span>Uma noite no Hilton · Guia do convidado</span></div>
+<div class="q6"><p class="sf">O único cinco estrelas de bandeira internacional em Porto Alegre. <i>Hotel oficial da CASACOR RS&nbsp;2026.</i></p></div>
+  <p class="sab">A 15 minutos do aeroporto Salgado Filho.</p>
+ <div class="ft2"><span><b>XARÃO</b> — Comunicação e Relações Públicas</span><span>06</span></div></section></div><div class="pw"><section class="pg " id="p7"><div class="hd2"><span>Uma noite no Hilton · Guia do convidado</span></div>
+<div class="ph" style="height:262px"><img src="img/cafe-detalhe.jpg" alt="Café da manhã do Hilton Porto Alegre" style="object-position:50% 45%"></div>
  <div class="in" style="padding-top:22px">
   <h2 class="sf h2c">Segunda<br>de manhã.</h2>
   <p class="ld5" style="margin-top:8px">O café da manhã é no Clos Du Moulin, no 5º&nbsp;andar.</p>
   <div class="kv8">
    <div><span>A novidade</span><p>A estação gaúcha, com queijos, embutidos, mel, geleias e cucas do Rio Grande do Sul.</p></div>
    <div><span>Na hora</span><p>Ovos e omeletes feitos na hora.</p></div>
-   <div><span>Sem pressa</span><p>O check-out vai até o meio-dia.</p></div>
   </div>
  </div>
- <div class="ft2"><span><b>XARÃO</b> — Comunicação e Relações Públicas</span><span>07</span></div></section></div><div class="pw"><section class="pg " id="p8"><div class="hd2"><span>Uma noite no Hilton · Guia do convidado</span><span>Não deixe passar</span></div>
-<div class="in" style="padding-top:48px">
+ <div class="ft2"><span><b>XARÃO</b> — Comunicação e Relações Públicas</span><span>07</span></div></section></div><div class="pw"><section class="pg " id="p8"><div class="hd2"><span>Uma noite no Hilton · Guia do convidado</span></div>
+<div class="in" style="padding-top:40px">
   <h2 class="sf h2c">Não deixe<br>passar.</h2>
-  <div class="big8">
-   <div><span>Prove</span><p class="sf">A cuca da estação gaúcha, no café de segunda.</p></div>
-   <div><span>Suba</span><p class="sf">Ao 22º andar no fim da tarde, para ver o Parcão de cima.</p></div>
-   <div><span>Mostre</span><p class="sf">A piscina com a cidade ao fundo.</p></div>
-  </div>
  </div>
- <div class="ft2"><span><b>XARÃO</b> — Comunicação e Relações Públicas</span><span>08</span></div></section></div><div class="pw"><section class="pg " id="p9"><div class="hd2"><span>Uma noite no Hilton · Guia do convidado</span><span>Fim de ano</span></div>
-<div class="in" style="padding-top:48px">
-  <h2 class="sf h2c">Para quem<br>te segue.</h2>
-  <p class="ld5" style="margin-top:10px">O fim de ano já tem endereço.</p>
+ <div class="big8">
+  <div><span>Domingo, fim da tarde</span><p class="sf">O 22º andar, para ver o Parcão de cima.</p></div>
+  <div><span>Domingo à noite</span><p class="sf">Um drink da estação no Paralelo 30, no lobby.</p></div>
+  <div><span>Segunda de manhã</span><p class="sf">A cuca da estação gaúcha, no café.</p></div>
+ </div>
+ <div class="ft2"><span><b>XARÃO</b> — Comunicação e Relações Públicas</span><span>08</span></div></section></div><div class="pw"><section class="pg " id="p9"><div class="hd2"><span>Uma noite no Hilton · Guia do convidado</span></div>
+<div class="in" style="padding-top:40px">
+  <h2 class="sf h2c">Para quem<br>segue vocês.</h2>
   <div class="dt9">
    <div><b class="sf">25</b><p><span>Dezembro</span>Almoço de Natal no Clos Du Moulin, do meio-dia às 15h.</p></div>
    <div><b class="sf">31</b><p><span>Dezembro</span>Réveillon a partir das 20h, com show de Adriana Deffenti e DJ. Festa até as 2h.</p></div>
@@ -744,17 +785,22 @@ body.pdf .gpdf{display:none}
   <p class="rs9">Reservas pelo WhatsApp (51) 98164-1038</p>
   <div class="cpd"><p>A dica pronta, para o story.</p><button type="button" data-t="Natal e Réveillon no @hiltonportoalegre: almoço de Natal no dia 25 e Réveillon no dia 31, com show de Adriana Deffenti. Reservas pelo WhatsApp (51) 98164-1038.">Copiar a dica</button></div>
  </div>
- <div class="ft2"><span><b>XARÃO</b> — Comunicação e Relações Públicas</span><span>09</span></div></section></div><div class="pw"><section class="pg " id="p10"><div class="hd2"><span>Uma noite no Hilton · Guia do convidado</span><span>Para postar</span></div>
-<div class="in" style="padding-top:20px">
+ <div class="ft2"><span><b>XARÃO</b> — Comunicação e Relações Públicas</span><span>09</span></div></section></div><div class="pw"><section class="pg " id="p10"><div class="hd2"><span>Uma noite no Hilton · Guia do convidado</span></div>
+<div class="in" style="padding-top:40px">
   <h2 class="sf h2c">Para postar.</h2>
-  <p class="ld5" style="margin-top:8px">Legendas prontas e os perfis certos para marcar.</p>
-  <div class="cx" style="margin-top:20px"><span>Legendas · escolha uma e toque em Copiar</span><div class="lgb lg9"><div class="lgr"><p>Domingo no Moinhos de Vento, com a vista do 22º andar do @hiltonportoalegre.</p><button type="button" data-t="Domingo no Moinhos de Vento, com a vista do 22º andar do @hiltonportoalegre.">Copiar</button></div><div class="lgr"><p>Café da manhã de segunda no @hiltonportoalegre, com cuca e queijo da estação gaúcha.</p><button type="button" data-t="Café da manhã de segunda no @hiltonportoalegre, com cuca e queijo da estação gaúcha.">Copiar</button></div></div></div>
-  <div class="cx"><span>Perfis · toque no @ para copiar</span><div class="tbx tb9"><span class="tgl">O hotel</span><div class="tc"><button type="button" class="tp" data-t="@hiltonportoalegre">@hiltonportoalegre</button></div><span class="tgl">Localização</span><div class="tc"><button type="button" class="tp" data-t="Hilton Porto Alegre">Hilton Porto Alegre</button></div><span class="tgl">Hashtags</span><div class="tc"><button type="button" class="tp" data-t="#HiltonPortoAlegre #MoinhosDeVento">#HiltonPortoAlegre #MoinhosDeVento</button></div><span class="tgl">Se for postar, marque a gente também</span><div class="tc"><button type="button" class="tp" data-t="@xaraoxarao">@xaraoxarao</button><button type="button" class="tp" data-t="@rogeriopotter">@rogeriopotter</button></div></div></div>
+  <div class="l10"><span>Legendas</span><div class="lgr"><p>Domingo no Moinhos de Vento, com a vista do 22º andar do @hiltonportoalegre.</p><button type="button" data-t="Domingo no Moinhos de Vento, com a vista do 22º andar do @hiltonportoalegre.">Copiar</button></div><div class="lgr"><p>Café da manhã de segunda no @hiltonportoalegre, com cuca e queijo da estação gaúcha.</p><button type="button" data-t="Café da manhã de segunda no @hiltonportoalegre, com cuca e queijo da estação gaúcha.">Copiar</button></div></div>
+  <div class="m10"><span>Para marcar</span>
+   <div class="rw10"><i>O hotel</i><div class="tc10"><button type="button" class="tp" data-t="@hiltonportoalegre">@hiltonportoalegre</button></div></div>
+   <div class="rw10"><i>Localização</i><div class="tc10"><button type="button" class="tp" data-t="Hilton Porto Alegre">Hilton Porto Alegre</button></div></div>
+   <div class="rw10"><i>Hashtags</i><div class="tc10"><button type="button" class="tp" data-t="#HiltonPortoAlegre">#HiltonPortoAlegre</button><button type="button" class="tp" data-t="#MoinhosDeVento">#MoinhosDeVento</button></div></div>
+   <div class="rw10"><i>A gente</i><div class="tc10"><button type="button" class="tp" data-t="@xaraoxarao">@xaraoxarao</button><button type="button" class="tp" data-t="@rogeriopotter">@rogeriopotter</button></div></div>
+   <p class="nt">Toque para copiar.</p>
+  </div>
  </div>
  <div class="ft2"><span><b>XARÃO</b> — Comunicação e Relações Públicas</span><span>10</span></div></section></div><div class="pw"><section class="pg pgfim" id="p11">
  <div class="wm20"><img src="img/xarao.png" alt="xarão"><p>Comunicação e Relações Públicas</p><a class="gpdf" href="https://xarao.com.br/hilton/marina/guia.pdf" target="_blank" rel="noopener">O seu guia em PDF ↓</a></div>
  <div class="fim2">
-  <div class="fg"><div><b class="sf">Xarão</b><i>Direção</i><a href="mailto:xarao@xarao.com.br">xarao@xarao.com.br</a><a href="https://wa.me/5521975211952" target="_blank" rel="noopener">+55 21 97521-1952</a></div><div><b class="sf">Rogério Potter</b><i>Atendimento e RP</i><a href="mailto:rogeriopotter.rp@gmail.com">rogeriopotter.rp@gmail.com</a><a href="https://wa.me/5551994384419" target="_blank" rel="noopener">+55 51 99438-4419</a></div></div>
+  <div class="fg"><div><b class="sf">Xarão</b><i>Direção</i><a href="mailto:xarao@xarao.com.br">xarao@xarao.com.br</a><a href="https://wa.me/5521975211952" target="_blank" rel="noopener">(21) 97521-1952</a></div><div><b class="sf">Rogério Potter</b><i>Atendimento e RP</i><a href="mailto:rogeriopotter.rp@gmail.com">rogeriopotter.rp@gmail.com</a><a href="https://wa.me/5551994384419" target="_blank" rel="noopener">(51) 99438-4419</a></div></div>
  </div>
 </section></div><div class="bars"></div><div class="hint">Toque para passar →</div><div class="nxt">Próxima →</div><script>
 (function(){
