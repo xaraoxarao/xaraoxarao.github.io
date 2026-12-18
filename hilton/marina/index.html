@@ -293,6 +293,23 @@ html.story,html.story body{height:100%;overflow:hidden;scroll-snap-type:none;pad
 .story .pg{border-top:0}
 }
 @media print{#nav,#progress{display:none!important}}
+</style><style>
+@media screen{
+.story .slot{top:42px;bottom:calc(64px + env(safe-area-inset-bottom));padding:0;overflow-y:auto}
+.story #nav{bottom:env(safe-area-inset-bottom);height:60px;border:0;border-radius:0;width:100%;justify-content:center;align-items:center;background:#fff}
+.story #nav button:disabled{visibility:hidden}
+}
+@media screen and (max-width:700px){
+.story .slot:first-child .pg{height:100%;min-height:0;padding:0;display:flex;flex-direction:column;overflow:auto}
+.story .capa .ph{height:35%;min-height:100px;flex-shrink:0}
+.story .capa .cx{padding:12px 16px 0;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.story .capa .pa{margin-top:12px;gap:10px}.story .capa .pa img{width:48px;height:48px}
+.story .capa .pa .n{font-size:21px;margin-top:3px}
+.story .capa h1{font-size:clamp(30px,10vw,48px);margin-top:12px}
+.story .capa .sub{font-size:17px;margin-top:9px}
+.story .capa .dt{font-size:13px;margin-top:10px}
+.story .capa .bt{margin:12px 0 10px;flex-shrink:0}
+}
 </style></head><body>
 
 <div id="intro"><span class="t1">Hilton Porto Alegre</span><p class="t2">Marina e Gustavo,</p><p class="t3">Neste domingo,<br>o Hilton recebe<br>vocês novamente.</p><button type="button" onclick="document.getElementById('intro').classList.add('go');this.blur();document.getElementById('intro').setAttribute('inert','')">Abrir</button></div>
