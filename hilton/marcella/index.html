@@ -106,7 +106,7 @@ h2{font-size:9.6rem;line-height:1.02;margin-top:2rem}
 /* mesa */
 .qt{font:italic 300 4.6rem/1.4 Nw,serif;color:var(--tx);margin-top:4.2rem}
 .qa{display:block;margin-top:2.6rem}
-.dc{list-style:none;margin-top:2rem;display:flex;flex-wrap:wrap;gap:1.4rem 3.6rem}.dc li{font:300 3.8rem/1.2 Nw,serif;color:var(--ink)}
+.cpt9{display:block;list-style:none;margin-top:2rem;display:flex;flex-wrap:wrap;gap:1.4rem 3.6rem}.dc li{font:300 3.8rem/1.2 Nw,serif;color:var(--ink)}
 .jn{list-style:none;margin-top:3rem;border-top:.2rem solid var(--ink)}
 .jn li{display:grid;grid-template-columns:43rem 1fr;gap:3rem;align-items:baseline;padding:2.2rem 0;border-bottom:.1rem solid #d8d5ce}
 .jn b{font:300 3.6rem/1.12 Nw,serif;color:var(--ink)}
@@ -482,6 +482,34 @@ html.sty .cnt{display:block;position:fixed;top:calc(13px + env(safe-area-inset-t
 .capa .pra{font:300 4.6rem/1.2 Nw,serif;color:var(--ink);margin-top:2.6rem}
 .capa .pra+h1{margin-top:1.4rem}
 html.sty .slot.on .capa .cx>*:nth-child(4){animation-delay:.85s}
+
+/* refinamento editorial 19/12 */
+h1 em,h2 em{font-style:italic;font-weight:300;letter-spacing:-.025em}
+h1,h2,.lead,.cpt9,.ix,.sf,.dt4 .h,.dr b{font-feature-settings:"kern","liga","onum"}
+.k,.row .v,.ft,.lk,.btn{font-feature-settings:"kern","lnum"}
+.pg h2{font-size:9.4rem;line-height:1;letter-spacing:-.028em;margin-top:1.8rem;margin-left:-.4rem}
+.la1 .ph{height:118rem}.la1 .cx{padding-top:5.6rem}.la1 h1{font-size:11.6rem;line-height:.98;margin-top:1.8rem!important}.la1 .dt{margin-top:3.4rem}
+/* uma grade: toda foto termina na mesma linha, todo texto sem foto comeca na mesma altura */
+.cv .bandc,.bandt,.bandw,.bandn,.duo2{height:86rem}
+.pg.t{justify-content:flex-start}.pg.t>.in{padding-top:17rem;padding-bottom:0}
+.pg .ph.fx~.in,.pg .duo2~.in{padding-top:6.4rem!important}
+.pg .lead{font-size:3.9rem;line-height:1.36;margin-top:3.4rem;max-width:84rem;color:#3a3a3a;text-wrap:pretty}
+.pg .rows{margin-top:4.6rem}.pg .row{margin-bottom:2.2rem}.row .k{font-size:2.5rem}
+.row .v{text-wrap:pretty}
+/* capitular, uma unica vez no guia */
+.cpt9{display:block;font:300 4.1rem/1.4 Nw,serif;color:#2c2c2c;margin-top:4.4rem;text-wrap:pretty;hanging-punctuation:first last}
+.cpt9::first-letter{-webkit-initial-letter:3;initial-letter:3;color:var(--r);font-weight:300;margin-right:1.4rem}
+.dr{margin-top:5rem}
+.dt4{margin-top:4.4rem}.dt4 li{margin-bottom:2.8rem}
+.chg .rows{margin-top:6rem}.chg .row{margin-bottom:3.2rem}
+.ps3 .lgr{padding-top:2.2rem;padding-bottom:2.2rem}.ps3 .lgr p{font-size:3.2rem;line-height:1.32}
+.ps3 .sv9 .lgr p{font-size:2.8rem;line-height:1.42}
+.ps3 .pf9 .tb9{border:0;padding:0;background:none;margin-top:1.4rem}.ps3 .pf9 .tb9 .tc{margin:0}.ps3 .pf9 .tgl{margin:2.6rem 0 1.4rem}
+.tri .tl{margin-top:6rem}.tri .tl b{letter-spacing:-.022em;font-size:4.3rem}.tri .tl li{margin-bottom:2rem}
+.dr{row-gap:4.4rem}.dr b{font-size:4.2rem}
+.la14 .ps{margin-top:7rem;font:italic 300 4.4rem/1.3 Nw,serif;color:var(--ink)}
+.cx9{margin-top:2.8rem}
+#p12 .lead{margin-top:2.6rem}
 </style></head><body>
 
 
@@ -491,7 +519,7 @@ html.sty .slot.on .capa .cx>*:nth-child(4){animation-delay:.85s}
   <div class="cx">
     <span class="k">Guia do convidado</span>
     <p class="pra"><i>Para</i> Marcella Lorenzon</p>
-    <h1>Brunch de domingo</h1>
+    <h1>Brunch<br><em>de domingo</em></h1>
     <p class="dt">Domingo, 20 de dezembro · das 12h às 15h30</p>
   </div>
   <p class="bt3"><span>Clos Du Moulin</span> · quinto andar</p>
@@ -503,9 +531,9 @@ html.sty .slot.on .capa .cx>*:nth-child(4){animation-delay:.85s}
     <span class="k" style="display:block">Brunch de domingo</span><span class="hs">Hilton Porto Alegre · Moinhos de Vento</span>
     <div class="who"><img src="img/marcella.jpg" alt="Marcella Lorenzon"><div><p class="n">Marcella Lorenzon</p><a class="c" href="https://instagram.com/marcellalorenzon" target="_blank" rel="noopener">@marcellalorenzon</a></div></div>
     <span class="k" style="display:block;margin-top:8rem">Boas-vindas</span>
-    <h2>Bem-vindos,<br>Marcella e família.</h2>
-    <p class="p"><span class="r">Chegou o domingo.</span> A mesa do brunch do Hilton Porto Alegre está reservada para vocês quatro: Marcella, Luciano, Fedderico e Santiano.</p>
-    <p class="p">Este guia reúne o que vocês precisam para o domingo: a chegada, o que provar, uma trilha para o caminho e o canto dos guris. Obrigado por estarem com a gente.</p>
+    <h2>Bem-vindos,<br><em>Marcella e família</em></h2>
+    <p class="p"><span class="r">Chegou o domingo.</span> No Hilton Porto Alegre, a mesa do brunch é para quatro: Marcella, Luciano, Fedderico e&nbsp;Santiano.</p>
+    <p class="p">Nas próximas páginas, a chegada, o que provar, uma trilha para o caminho e o canto dos guris. Que bom ter vocês com a&nbsp;gente.</p>
     <p class="sig">Beijos,</p>
     <div class="ass"><div><p class="sf">Xarão</p><small>Direção</small><a class="lk" href="https://wa.me/5521975211952" target="_blank" rel="noopener">Falar com o Xarão</a></div><div><p class="sf">Potter</p><small>Atendimento</small><a class="lk" href="https://wa.me/5551994384419" target="_blank" rel="noopener">Falar com o Potter</a></div></div>
   </div>
@@ -515,27 +543,27 @@ html.sty .slot.on .capa .cx>*:nth-child(4){animation-delay:.85s}
 <!-- 03 chegada -->
 <div class="slot"><section class="pg chg t" id="p3">
   <div class="in">
-    <span class="k" style="display:block">Domingo, 20 de dezembro · 12h</span>
-    <h2>A chegada</h2>
-    <h3>Clos Du Moulin, quinto andar</h3>
+    <span class="k" style="display:block">A chegada</span>
+    <h2>Meio-dia,<br><em>quinto andar</em></h2>
+    
     <div class="rows">
       <div class="row"><span class="k">Endereço</span><span class="v" style="color:var(--ink)">Rua Olavo Barreto Viana, 18<br><span style="color:var(--tx)">Moinhos de Vento, Porto Alegre</span></span></div>
-      <div class="row"><span class="k">Valet</span><span class="v">Na chegada, o carro fica com o valet do hotel, cortesia para vocês. Na saída, é só passar o tíquete na recepção, que libera o carro.</span></div>
-      <div class="row"><span class="k">A mesa</span><span class="v">Para quatro, em nome de Marcella Lorenzon e família. Do lobby, o elevador sobe direto ao Clos Du Moulin.</span></div>
+      <div class="row"><span class="k">Valet</span><span class="v">Cortesia para vocês. Na saída, a&nbsp;recepção valida o tíquete e&nbsp;libera o&nbsp;carro.</span></div>
+      <div class="row"><span class="k">A mesa</span><span class="v">Para quatro, em nome de Marcella Lorenzon. Do lobby, o&nbsp;elevador sobe direto ao Clos Du&nbsp;Moulin.</span></div>
     </div>
     <div class="bts"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Hilton+Porto+Alegre+Rua+Olavo+Barreto+Viana+18+Porto+Alegre" target="_blank" rel="noopener">Abrir no mapa</a><a class="btn ln" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Brunch%20no%20Hilton%20Porto%20Alegre&amp;dates=20261220T150000Z/20261220T183000Z&amp;location=Clos%20Du%20Moulin%2C%205%C2%BA%20andar%2C%20Hilton%20Porto%20Alegre%2C%20Rua%20Olavo%20Barreto%20Viana%2C%2018%2C%20Porto%20Alegre&amp;details=Mesa%20para%20quatro%2C%20em%20nome%20de%20Marcella%20Lorenzon%20e%20fam%C3%ADlia.%20Guia%3A%20https%3A//xarao.com.br/hilton/marcella/" target="_blank" rel="noopener">Guardar na agenda</a></div>
     <a class="lk" style="margin-top:3.4rem" href="https://wa.me/5521975211952?text=Oi%2C%20Xar%C3%A3o!%20Aqui%20%C3%A9%20a%20Marcella.%20Chegamos%20ao%20brunch%20por%20volta%20das%20" target="_blank" rel="noopener">Avisar a equipe XARÃO a que horas vocês chegam</a>
     <span class="k" style="display:block;margin-top:6rem">Neste guia</span>
     <ol class="ix">
-      <li><a href="#p4"><i class="sf">04</i>O domingo de vocês no Hilton</a></li>
-      <li><a href="#p5"><i class="sf">05</i>Uma trilha especial para vocês</a></li>
+      <li><a href="#p4"><i class="sf">04</i>Café ou almoço? Os dois</a></li>
+      <li><a href="#p5"><i class="sf">05</i>A manhã com Oasis</a></li>
       <li><a href="#p6"><i class="sf">06</i>Domingo também é dos guris</a></li>
       <li><a href="#p7"><i class="sf">07</i>A Estação Gaúcha</a></li>
       <li><a href="#p8"><i class="sf">08</i>Do bufê às mesas</a></li>
       <li><a href="#p9"><i class="sf">09</i>Não deixem passar</a></li>
       <li><a href="#p10"><i class="sf">10</i>Reparem nestes detalhes</a></li>
       <li><a href="#p11"><i class="sf">11</i>Dica para quem segue vocês</a></li>
-      <li><a href="#p12"><i class="sf">12</i>Para postar</a></li>
+      <li><a href="#p12"><i class="sf">12</i>Copia, cola e posta</a></li>
       <li><a href="#p13"><i class="sf">13</i>Fotos e imprensa</a></li>
     </ol>
   </div>
@@ -547,13 +575,12 @@ html.sty .slot.on .capa .cx>*:nth-child(4){animation-delay:.85s}
   <div class="ph fx bandc"><img src="img4/cafe-acervo.jpg" alt="Café servido no brunch do Hilton Porto Alegre" style="object-position:50% 30%"></div>
   <div class="in" style="padding-top:6rem">
     <span class="k" style="display:block">O brunch</span>
-    <h2>O domingo de<br>vocês no Hilton</h2>
-    <p class="lead">Das 12h às 15h30, o café da manhã tardio e o almoço completo numa refeição só, no tempo de vocês.</p>
+    <h2>Café ou almoço?<br><em>Os dois</em></h2>
+    <p class="lead">O brunch do Clos Du Moulin junta o&nbsp;café da manhã tardio e o almoço completo numa refeição só, no&nbsp;quinto andar do Hilton Porto&nbsp;Alegre.</p>
     <div class="rows">
-      <div class="row"><span class="k">O serviço</span><span class="v">O bufê completo e os pratos quentes, que passam pelas mesas em pequenas porções.</span></div>
-      <div class="row"><span class="k">O sotaque</span><span class="v">A Estação Gaúcha, o destaque do brunch.</span></div>
-      <div class="row"><span class="k">Os guris</span><span class="v">A brinquedoteca, dentro do Clos Du Moulin.</span></div>
-      <div class="row"><span class="k">A trilha</span><span class="v">Oasis no caminho. Está na próxima página.</span></div>
+      <div class="row"><span class="k">Quando</span><span class="v">Todos os domingos, das 12h às&nbsp;15h30.</span></div>
+      <div class="row"><span class="k">Para quem</span><span class="v">Hóspedes do hotel e toda a&nbsp;cidade.</span></div>
+      <div class="row"><span class="k">O destaque</span><span class="v">A Estação Gaúcha, com ingredientes e&nbsp;receitas do&nbsp;Sul.</span></div>
     </div>
   </div>
   <div class="ft"><span><b>XARÃO</b> — Comunicação e Relações Públicas</span><span>04</span></div>
@@ -563,7 +590,7 @@ html.sty .slot.on .capa .cx>*:nth-child(4){animation-delay:.85s}
 <div class="slot"><section class="pg tri t" id="p5">
   <div class="in">
     <span class="k" style="display:block">Para curtir no caminho</span>
-    <h2 class="hi">Que tal começar<br>a manhã com Oasis?</h2>
+    <h2>Que tal começar<br><em>a manhã com Oasis?</em></h2>
     <p class="lead">A gente sabe que vocês adoram.</p>
     <ol class="tl">
       <li><i>01</i><div><b>Morning Glory</b><span>Oasis · Para acordar o domingo.</span></div><a class="pl" href="https://open.spotify.com/track/3MT6rJBU7VUAPWtQsowIQv" target="_blank" rel="noopener">Dar o play</a></li>
@@ -581,8 +608,8 @@ html.sty .slot.on .capa .cx>*:nth-child(4){animation-delay:.85s}
   <div class="mtg"><div class="ph fx bandg"><img src="img3/brinquedoteca.jpg" alt="A brinquedoteca do Clos Du Moulin" style="object-position:72% 62%"></div><figure class="pol"><img src="img3/familia-recorte.jpg" alt="O Luciano com o Fedderico e o Santiano"></figure></div>
   <div class="in" style="padding-top:14.5rem">
     <span class="k">Os guris</span>
-    <h2>Domingo também<br>é dos guris</h2>
-    <p class="lead">Dentro do Clos Du Moulin, a brinquedoteca é o canto deles: mesinhas do tamanho certo, uma árvore de prateleiras e uma coruja e um macaco de pelúcia à espera de companhia. Enquanto o Fedderico e o Santiano descobrem o espaço, o brunch fica um pouco mais longo para vocês dois.</p>
+    <h2>Domingo também<br><em>é dos guris</em></h2>
+    <p class="lead">Mesinhas do tamanho certo, uma árvore de prateleiras, uma coruja e um macaco de pelúcia. A&nbsp;brinquedoteca fica dentro do Clos Du&nbsp;Moulin: enquanto o&nbsp;Fedderico e o&nbsp;Santiano exploram, o&nbsp;brunch dura um pouco mais para vocês&nbsp;dois.</p>
   </div>
   <div class="ft"><span><b>XARÃO</b> — Comunicação e Relações Públicas</span><span>06</span></div>
 </section></div>
@@ -592,8 +619,8 @@ html.sty .slot.on .capa .cx>*:nth-child(4){animation-delay:.85s}
   <div class="ph fx bandt"><img src="img3/tabua-close.jpg" alt="Queijos e embutidos da Serra na tábua da Estação Gaúcha" style="object-position:50% 50%"></div>
   <div class="in" style="padding-top:6rem">
     <span class="k">A Estação Gaúcha</span>
-    <h2>Depois,<br>o sotaque</h2>
-    <p class="lead">Uma marca do mundo inteiro, com o sotaque de onde está. A Estação Gaúcha é o destaque do brunch e existe para aproximar a mesa do Hilton Porto Alegre da cozinha daqui.</p>
+    <h2>Depois,<br><em>o sotaque</em></h2>
+    <p class="lead">Uma marca do mundo inteiro, com o&nbsp;sotaque de onde está. É&nbsp;na Estação Gaúcha que o&nbsp;brunch do Hilton encontra a&nbsp;cozinha das colônias.</p>
     <div class="rows">
       <div class="row"><span class="k">Na tábua</span><span class="v">Os queijos e embutidos da Serra.</span></div>
       <div class="row"><span class="k">Na chapa</span><span class="v">O queijo colonial, dourado, com chimia por cima. Chimia vem do alemão <i>Schmier</i>, o que se passa no pão.</span></div>
@@ -608,9 +635,8 @@ html.sty .slot.on .capa .cx>*:nth-child(4){animation-delay:.85s}
   <div class="duo2 fx"><img src="img2/ig-cafe.jpg" alt="Pão, frios, café e suco no brunch" style="object-position:50% 50%"><img src="img2/ig-frutas.jpg" alt="Frutas e suco de laranja no brunch" style="object-position:50% 50%"></div>
   <div class="in" style="padding-top:6rem">
     <span class="k">O brunch</span>
-    <h2>Do bufê<br>às mesas</h2>
-    <p class="qt">Uma refeição só, do café da manhã tardio ao almoço completo.</p>
-    <p class="p" style="margin-top:3.6rem">No bufê, os pães artesanais, a viennoiserie, os frios, as frutas e o café da manhã completo do hotel. Nas mesas, os pratos quentes chegam em pequenas porções ao longo de todo o serviço. Provem de tudo um pouco.</p>
+    <h2>Do bufê<br><em>às mesas</em></h2>
+    <p class="cpt9">No bufê ficam os pães artesanais, a viennoiserie, os frios, as frutas e o café da manhã completo do hotel. Os pratos quentes fazem o&nbsp;caminho contrário: saem da cozinha em pequenas porções e&nbsp;passam de mesa em mesa, do meio-dia ao fim do&nbsp;serviço.</p>
   </div>
   <div class="ft"><span><b>XARÃO</b> — Comunicação e Relações Públicas</span><span>08</span></div>
 </section></div>
@@ -619,11 +645,10 @@ html.sty .slot.on .capa .cx>*:nth-child(4){animation-delay:.85s}
 <div class="slot"><section class="pg" id="p9">
   <div class="duo2 fx"><img src="img2/quiche-faixa.jpg" alt="Quiches do bufê do brunch" style="object-position:40% 50%"><img src="img2/c10.jpg" alt="A cesta de pães do bufê" style="object-position:50% 50%"></div>
   <div class="in" style="padding-top:6rem">
-    <span class="k">Separamos para vocês</span>
-    <h2>Não deixem<br>passar</h2>
-    <p class="p" style="margin-top:3rem">Quatro paradas para o domingo.</p>
+    <span class="k">Quatro paradas</span>
+    <h2>Não deixem<br><em>passar</em></h2>
     <div class="dr">
-      <div><b>O queijo colonial na chapa</b><span>Dourado, com chimia por cima.</span></div>
+      <div><b>O queijo na chapa</b><span>Colonial, dourado, com chimia por&nbsp;cima.</span></div>
       <div><b>Os pratos quentes</b><span>Em pequenas porções, servidos nas mesas.</span></div>
       <div><b>A mesa de pães</b><span>Os artesanais e a viennoiserie.</span></div>
       <div><b>As sobremesas</b><span>No fim, o Sul aparece de novo.</span></div>
@@ -637,7 +662,7 @@ html.sty .slot.on .capa .cx>*:nth-child(4){animation-delay:.85s}
   <div class="ph fx bandw"><img src="img4/cabeceira.jpg" alt="Cabeceira azul e arandelas douradas de um quarto renovado do Hilton Porto Alegre" style="object-position:50% 45%"></div>
   <div class="in" style="padding-top:6rem">
     <span class="k">Curiosidades</span>
-    <h2>Reparem nestes<br>detalhes</h2>
+    <h2>Reparem<br><em>nestes detalhes</em></h2>
     <ol class="dt4">
       <li><div class="h"><i>01</i>Os quartos</div><p>Em 2026, o Hilton Porto Alegre renovou os 175 quartos, com peças desenhadas sob medida a partir da história e da arquitetura do Moinhos de Vento.</p></li>
       <li><div class="h"><i>02</i>O rooftop</div><p>No alto do hotel, a piscina climatizada com vista panorâmica da cidade.</p></li>
@@ -652,7 +677,7 @@ html.sty .slot.on .capa .cx>*:nth-child(4){animation-delay:.85s}
   <div class="ph fx bandn"><img src="img4/noel-carrinho.jpg" alt="O Papai Noel chega ao Hilton Porto Alegre" style="object-position:50% 50%"></div>
   <div class="in" style="padding-top:5.6rem">
     <span class="k">Ainda neste ano</span>
-    <h2>Dica para quem<br>segue vocês</h2>
+    <h2>Dica para<br><em>quem segue vocês</em></h2>
     <p class="lead">O Papai Noel já chegou ao Hilton Porto Alegre, e o fim de ano tem endereço no Moinhos de Vento.</p>
     <div class="rows">
       <div class="row"><span class="k">25 de dezembro</span><span class="v"><span class="sf">Almoço de Natal</span><small>No Clos Du Moulin, das 12h às 15h.</small></span></div>
@@ -666,19 +691,16 @@ html.sty .slot.on .capa .cx>*:nth-child(4){animation-delay:.85s}
 <!-- 12 para postar -->
 <div class="slot"><section class="pg ps3 t" id="p12">
   <div class="in">
-    <span class="k" style="display:block">Copia e cola</span>
-    <h2>Para postar.</h2>
-    <p class="lead">Pensamos até nas legendas. Estão prontas, com os perfis certos para marcar.</p>
-    <div class="cx9"><span>Legendas · escolha uma e toque em Copiar</span><div class="lg9">
+    <span class="k" style="display:block">Para postar</span>
+    <h2>Copia, cola <em>e posta</em></h2>
+    <p class="lead">Legendas, serviço completo e&nbsp;perfis, a&nbsp;um&nbsp;toque.</p>
+    <div class="cx9"><span>Legendas</span><div class="lg9">
       <div class="lgr"><p>Domingo em família no brunch do @hiltonportoalegre, no Moinhos de Vento.</p><button type="button" onclick="cp(this,'Domingo em família no brunch do @hiltonportoalegre, no Moinhos de Vento.')">Copiar</button></div>
       <div class="lgr"><p>Queijo colonial na chapa, cuca e broa de milho: a Estação Gaúcha do @hiltonportoalegre.</p><button type="button" onclick="cp(this,'Queijo colonial na chapa, cuca e broa de milho: a Estação Gaúcha do @hiltonportoalegre.')">Copiar</button></div>
       <div class="lgr"><p>Brunch de domingo com trilha do Oasis no @hiltonportoalegre.</p><button type="button" onclick="cp(this,'Brunch de domingo com trilha do Oasis no @hiltonportoalegre.')">Copiar</button></div>
     </div></div>
-    <div class="cx9"><span>Perfis · toque no @ para copiar</span><div class="tb9">
-      <span class="tgl">O hotel</span><div class="tc"><button class="tp" type="button" onclick="cp(this,'@hiltonportoalegre')">@hiltonportoalegre</button></div>
-      <span class="tgl">Vocês</span><div class="tc"><button class="tp" type="button" onclick="cp(this,'@marcellalorenzon')">@marcellalorenzon</button><button class="tp" type="button" onclick="cp(this,'@lucianopotter')">@lucianopotter</button></div>
-      <span class="tgl">Se for postar, marque a gente também</span><div class="tc"><button class="tp" type="button" onclick="cp(this,'@xaraoxarao')">@xaraoxarao</button><button class="tp" type="button" onclick="cp(this,'@rogeriopotter')">@rogeriopotter</button></div>
-    </div></div>
+    <div class="cx9 sv9"><span>O serviço completo</span><div class="lg9"><div class="lgr"><p>Brunch do Hilton Porto Alegre. Domingos, das 12h às 15h30, no Clos Du Moulin, 5º andar. Rua Olavo Barreto Viana, 18, Moinhos de Vento. R$ 119 + taxas por adulto. Até 6 anos não paga; de 7 a 12, paga 40%. Reservas: WhatsApp (51) 98164-1038.</p><button type="button" onclick="cp(this,'Brunch do Hilton Porto Alegre. Domingos, das 12h às 15h30, no Clos Du Moulin, 5º andar. Rua Olavo Barreto Viana, 18, Moinhos de Vento. R$ 119 + taxas por adulto. Até 6 anos não paga; de 7 a 12, paga 40%. Reservas: WhatsApp (51) 98164-1038.')">Copiar</button></div></div></div>
+    <div class="cx9 pf9"><span>Perfis</span><div class="tb9"><div class="tc"><button class="tp" type="button" onclick="cp(this,'@hiltonportoalegre')">@hiltonportoalegre</button><button class="tp" type="button" onclick="cp(this,'@marcellalorenzon')">@marcellalorenzon</button><button class="tp" type="button" onclick="cp(this,'@lucianopotter')">@lucianopotter</button></div><span class="tgl">Se for postar, marque a gente também</span><div class="tc"><button class="tp" type="button" onclick="cp(this,'@xaraoxarao')">@xaraoxarao</button><button class="tp" type="button" onclick="cp(this,'@rogeriopotter')">@rogeriopotter</button></div></div></div>
   </div>
   <div class="ft"><span><b>XARÃO</b> — Comunicação e Relações Públicas</span><span>12</span></div>
 </section></div>
@@ -688,8 +710,8 @@ html.sty .slot.on .capa .cx>*:nth-child(4){animation-delay:.85s}
   <div class="in" style="padding-top:9rem">
     <span class="k" style="display:block">Brunch de domingo</span><span class="hs">Hilton Porto Alegre · Moinhos de Vento</span>
     <span class="k" style="display:block;margin-top:7rem">Para baixar</span>
-    <h2>Fotos e imprensa</h2>
-    <p class="p">O release do brunch, as fotos oficiais do brunch e do hotel e o guia de vocês em PDF, tudo à mão para quando quiserem.</p>
+    <h2>Fotos <em>e imprensa</em></h2>
+    <p class="p">O release, as fotos oficiais do brunch e&nbsp;do hotel e&nbsp;este&nbsp;guia em&nbsp;PDF.</p>
     <div class="bts"><a class="btn" href="release-brunch-hilton-porto-alegre.pdf" target="_blank" rel="noopener">Release do brunch</a><a class="btn ln" href="fotos-brunch-hilton-porto-alegre.zip" download>Fotos do brunch</a><a class="btn ln" href="fotos-hilton-porto-alegre.zip" download>Fotos do hotel</a><a class="btn ln" href="guia.pdf" download="Guia do brunch - Marcella Lorenzon - Hilton Porto Alegre.pdf">O guia em PDF</a></div>
     <span class="k" style="display:block;margin-top:7rem">Assessoria de imprensa</span>
     <p class="sf ag">XARÃO<br>Comunicação e Relações Públicas</p>
@@ -697,7 +719,7 @@ html.sty .slot.on .capa .cx>*:nth-child(4){animation-delay:.85s}
       <div><p class="sf">Xarão</p><small>Direção</small><a class="lk" href="https://wa.me/5521975211952" target="_blank" rel="noopener">+55 21 97521-1952</a></div>
       <div><p class="sf">Rogério Potter</p><small>Atendimento</small><a class="lk" href="https://wa.me/5551994384419" target="_blank" rel="noopener">+55 51 99438-4419</a></div>
     </div>
-    <p class="ps">Bom domingo para vocês quatro. Para entrevistas, informações ou qualquer ajuda, fale com a gente.</p>
+    <p class="ps">Bom domingo para vocês quatro.</p>
   </div>
   <img class="logo" src="img/xarao.png" alt="xarão"><a class="lk ig" href="https://instagram.com/xaraoxarao" target="_blank" rel="noopener">@xaraoxarao</a>
 </section></div>
