@@ -678,6 +678,8 @@ html.sty .nxt{display:none!important}
 
 /* Marca editorial original, crédito do hotel e paginação */
 .ft .footer-brand{display:inline-flex;align-items:center;text-decoration:none;line-height:1}.ft .footer-brand img{display:block;width:14rem;height:auto;max-width:100%}.ft em{font-size:3.5rem!important;line-height:1.1!important}.ft>span:first-child{align-items:center}
+
+html.sty .coach{display:none!important}
 </style></head><body>
 
 
@@ -768,7 +770,7 @@ document.querySelectorAll('a[href^="#p"]').forEach(function(a){a.addEventListene
  var H=document.documentElement;H.classList.add('sty');ST=true;
  var B=document.createElement('div');B.className='bars off';B.innerHTML='<b class="tr"></b><b class="pr"></b><img class="face" alt="" src="img/marcella.jpg">';document.body.appendChild(B);
  var nx=document.createElement('div');nx.className='nxt';nx.textContent='Toque para abrir →';document.body.appendChild(nx);
- var co=document.createElement('div');co.className='coach';co.textContent='Toque à direita para avançar e à esquerda para voltar';document.body.appendChild(co);var cs=0;
+
  S.forEach(function(sl,k){var f=sl.querySelector('.ft span:last-child');if(f&&k<N-1){f.textContent='→';f.className='fnx'}});
  var A1=document.createElement('button'),A2=document.createElement('button');A1.type=A2.type='button';A1.className='arw pv';A2.className='arw nx';A1.setAttribute('aria-label','Página anterior');A2.setAttribute('aria-label','Próxima página');A1.textContent='←';A2.textContent='→';A1.onclick=function(){show(I-1)};A2.onclick=function(){show(I+1)};document.body.appendChild(A1);document.body.appendChild(A2);var C=document.createElement('div');C.className='cnt';document.body.appendChild(C);
  B.addEventListener('click',function(e){e.stopPropagation();var r=B.getBoundingClientRect();var q=(e.clientX-r.left)/r.width;show(Math.round(q*(N-1)))});
@@ -777,7 +779,7 @@ document.querySelectorAll('a[href^="#p"]').forEach(function(a){a.addEventListene
  function fit(){H.style.fontSize='';if(innerWidth>759)return;var g=P[I],b=innerWidth/108,i=0;H.style.fontSize=b+'px';while(i++<45&&over(g)){b*=.985;H.style.fontSize=b+'px'}}
  function over(g){var h=g.clientHeight,t=0;[].forEach.call(g.children,function(c){var y=getComputedStyle(c);if(y.position==='absolute'||y.display==='none')return;t+=/\b(ph|duo2|mtg|vin)\b/.test(c.className)?parseFloat(y.minHeight)||0:c.offsetHeight});return t>h+1}
  addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
- show=function(j){var o=I;I=Math.max(0,Math.min(N-1,j));if(I===o&&S[I].classList.contains('on'))return;S.forEach(function(sl,k){sl.classList.toggle('on',k===I);sl.classList.toggle('fw',k===I&&I>o);sl.classList.toggle('bw',k===I&&I<o)});A1.classList.toggle('off',I===0);A2.classList.toggle('off',I===N-1);C.textContent=I>0?String(I+1).padStart(2,'0')+' / '+N:'';var tc=document.querySelector('meta[name=theme-color]');if(tc)tc.content=I===0&&innerWidth<760?'#A3101F':'#ffffff';fit();B.style.setProperty('--p',N>1?I/(N-1):0);B.classList.toggle('off',I===0);nx.style.display='none';if(I===1&&!cs){cs=1;co.classList.add('in');setTimeout(function(){co.classList.remove('in')},4200)}try{history.replaceState(null,'','#'+(I+1))}catch(e){}};
+ show=function(j){var o=I;I=Math.max(0,Math.min(N-1,j));if(I===o&&S[I].classList.contains('on'))return;S.forEach(function(sl,k){sl.classList.toggle('on',k===I);sl.classList.toggle('fw',k===I&&I>o);sl.classList.toggle('bw',k===I&&I<o)});A1.classList.toggle('off',I===0);A2.classList.toggle('off',I===N-1);C.textContent=I>0?String(I+1).padStart(2,'0')+' / '+N:'';var tc=document.querySelector('meta[name=theme-color]');if(tc)tc.content=I===0&&innerWidth<760?'#A3101F':'#ffffff';fit();B.style.setProperty('--p',N>1?I/(N-1):0);B.classList.toggle('off',I===0);nx.style.display='none';try{history.replaceState(null,'','#'+(I+1))}catch(e){}};
  var m=parseInt((location.hash||'').replace(/[^0-9]/g,''),10);show(m>0?m-1:0);
  document.addEventListener('click',function(ev){if(ev.target.closest('a,button,#lbx'))return;var x=ev.clientX/window.innerWidth;show(x<0.3?I-1:I+1)});
  var sx=null,sy=null;document.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
