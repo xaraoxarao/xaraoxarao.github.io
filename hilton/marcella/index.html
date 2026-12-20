@@ -757,6 +757,12 @@ html.sty .coach{display:none!important}
  #p15 .vt0{margin-top:4rem}
 }
 @media print{.mobile-nav,.nav-hint,.go,.vt0{display:none!important}.pg{margin:0!important}.slot{break-after:page}.slot:last-of-type{break-after:auto}.fbs{display:none!important}}
+/* rodapé único no celular */
+@media screen and (max-width:759px){html.sty .ft{display:none!important}
+html.sty .mobile-nav:not([hidden]){display:flex!important;align-items:center;justify-content:space-between;gap:0;padding-left:calc(6px);padding-right:6px}
+.mobile-nav button{width:48px;min-width:48px;height:48px;padding:0!important;display:flex;align-items:center;justify-content:center;background:none;border:0}
+.mobile-nav svg{width:20px;height:20px;fill:none;stroke:#1c1b19;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.mobile-nav button:disabled svg{opacity:.25}
+.mobile-nav .mnl{height:13px;width:auto;display:block}.mobile-nav .mnh{font:italic 300 15px/1 Nw,serif;color:#1c1b19;white-space:nowrap}.mobile-nav .page-count{font:400 12px/1 Hk!important;color:#77736b;white-space:nowrap}}
 </style></head><body>
 
 
@@ -850,7 +856,7 @@ document.querySelectorAll('a[href^="#p"]').forEach(function(a){a.addEventListene
 
  S.forEach(function(sl,k){var f=sl.querySelector('.ft span:last-child');if(f&&k<N-1){f.textContent='→';f.className='fnx'}});
  var A1=document.createElement('button'),A2=document.createElement('button');A1.type=A2.type='button';A1.className='arw pv';A2.className='arw nx';A1.setAttribute('aria-label','Página anterior');A2.setAttribute('aria-label','Próxima página');A1.textContent='←';A2.textContent='→';A1.onclick=function(){show(I-1)};A2.onclick=function(){show(I+1)};document.body.appendChild(A1);document.body.appendChild(A2);var C=document.createElement('div');C.className='cnt';document.body.appendChild(C);
- var MN=document.createElement('nav');MN.className='mobile-nav';MN.setAttribute('aria-label','Navegação do guia');MN.innerHTML='<button type="button" aria-label="Página anterior">‹ Anterior</button><span class="page-count" aria-live="polite"></span><button type="button" aria-label="Próxima página">Próxima ›</button>';document.body.appendChild(MN);var MP=MN.firstElementChild,MC=MN.children[1],MX=MN.lastElementChild;MP.onclick=function(){show(I-1)};MX.onclick=function(){show(I+1)};
+ var MN=document.createElement('nav');MN.className='mobile-nav';MN.setAttribute('aria-label','Navegação do guia');MN.innerHTML='<button type="button" aria-label="Página anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><img class="mnl" src="img/xarao.png" alt="xarão"><em class="mnh">Hilton Porto Alegre</em><span class="page-count" aria-live="polite"></span><button type="button" aria-label="Próxima página"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>';document.body.appendChild(MN);var MP=MN.firstElementChild,MC=MN.querySelector('.page-count'),MX=MN.lastElementChild;MP.onclick=function(){show(I-1)};MX.onclick=function(){show(I+1)};
  B.addEventListener('click',function(e){e.stopPropagation();var r=B.getBoundingClientRect();var q=(e.clientX-r.left)/r.width;show(Math.round(q*(N-1)))});
  var wl=0,wa=0;window.addEventListener('wheel',function(e){if(Math.abs(e.deltaY)<Math.abs(e.deltaX))return;var t=Date.now();if(t<wl)return;wa+=e.deltaY;if(Math.abs(wa)>40){show(wa>0?I+1:I-1);wa=0;wl=t+750}},{passive:true});
  /* celular: só reduz a escala da página se o conteúdo não couber na altura disponível */
