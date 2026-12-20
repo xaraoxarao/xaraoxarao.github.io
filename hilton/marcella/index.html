@@ -551,6 +551,12 @@ html.sty .la2>.in{padding:9rem 9rem 12rem}html.sty .pg.la2{justify-content:cente
 @media print{.ft span:last-child{display:none}#p3 .arrival-photo{height:64rem!important;margin-bottom:5rem!important}.pg.mdl.t>.in{padding-top:9rem!important}}
 @media print{#p5 .vin{height:66rem!important}#p5 .dsc,#p5 .lz{top:auto!important;bottom:2rem!important}}
 .fecho .nms{flex-direction:column;align-items:center;gap:6.4rem!important;margin-top:14rem!important}.fecho .nms a:first-child b{font-size:6.4rem}.fecho .nms a+a b{font-size:4.2rem}.fecho .nms a+a span{font-size:3.2rem}
+.pg.crt{display:flex;flex-direction:column;justify-content:center}.crt>.in{padding:8rem 9rem 9rem!important}
+.cwho{display:flex;align-items:center;gap:4.4rem}.cwho img{width:25rem;height:25rem;border-radius:50%;object-fit:cover}.cwho .n{font:300 5.2rem/1.1 Nw,serif;color:var(--ink);margin:0}.cwho a{display:inline-block;font:400 3.5rem/1 Hk;color:var(--mu);margin-top:1.8rem}
+.ckr{font:italic 300 4.6rem/1.2 Nw,serif;color:var(--r);margin-top:8.5rem}.crt h2{font-size:10.4rem!important;line-height:1;margin-top:1.6rem!important;letter-spacing:-.025em;white-space:nowrap}
+.csal{font:300 5rem/1.35 Nw,serif;color:var(--ink);margin-top:5.4rem;letter-spacing:-.005em}.ctx{font:400 4.4rem/1.5 Hk;color:var(--tx);margin-top:2.8rem;text-wrap:pretty}
+.csig{margin-top:6rem;border-top:1px solid #dcd9d2;padding-top:4.6rem}.csig b{display:block;font:italic 300 6rem/1.1 Nw,serif;color:var(--ink)}.csig span{display:block;font:400 3.6rem/1.45 Hk;color:var(--mu);margin-top:2rem;max-width:74rem;text-wrap:balance}
+#p3 .car{margin-top:4.4rem}#p6 .lead{margin-top:3rem}.pg#p6 .p{margin-top:2.4rem!important;font-size:4.4rem!important}@media print{.crt h2{font-size:9.6rem!important}}.fecho .pas{bottom:12.6rem!important}
 /* foto inteira, uma por assunto */
 .inteira{height:84rem}#p10 .inteira{height:90rem}
 #p11 .inteira{height:78rem}#p11 .inteira img{object-position:62% 40%}
@@ -606,24 +612,13 @@ html.sty #p15>.in{padding:0 9rem 10rem}.fim .logo{left:9rem;bottom:11rem}.fim .i
 </section></div>
 
 <!-- 02 boas-vindas -->
-<div class="slot"><section class="pg bv la2" id="p2">
-  <div class="in" style="padding-top:9rem">
-    
-    <div class="who"><img src="img/marcella.jpg" alt="Marcella Lorenzon"><div><p class="n">Marcella Lorenzon</p><a class="c" href="https://instagram.com/marcellalorenzon" target="_blank" rel="noopener">@marcellalorenzon</a></div></div>
-    <span class="k" style="display:block;margin-top:8rem">Boas-vindas</span>
-    <h2>O domingo é de vocês.</h2><p class="p">Marcella, Luciano, Federico e Santiago,</p><p class="p">Que alegria receber vocês no Hilton Porto Alegre!</p><p class="p">Preparei este guia especialmente para os quatro, com <b>os destaques do brunch, as novidades do hotel e a programação de fim de ano.</b></p><p class="p">Aproveitem!</p><p class="sig">Beijos, Xarão</p>
-  </div>
-</section></div>
+<div class="slot"><section class="pg crt" id="p2"><div class="in"><div class="cwho"><img src="img/marcella.jpg" alt="Marcella Lorenzon"><div><p class="n">Marcella Lorenzon</p><a href="https://instagram.com/marcellalorenzon" target="_blank" rel="noopener">@marcellalorenzon</a></div></div><p class="ckr">Um convite do Hilton Porto Alegre</p><h2>O domingo é de vocês.</h2><p class="csal">Marcella, Luciano, Federico e Santiago,</p><p class="ctx">É uma alegria receber vocês no hotel. Aqui estão os destaques do brunch, as novidades da casa e a programação de fim de ano.</p><p class="ctx">Aproveitem!</p><div class="csig"><b>Beijos, Xarão</b><span>com Rogério Potter, pela assessoria de imprensa do Hilton Porto Alegre</span></div></div></section></div>
 
 <!-- 03 chegada -->
 <div class="slot"><section class="pg chg t" id="p3">
   <div class="in"><div class="arrival-photo"><img src="img5/c-topo.jpg" alt="Fachada do Hilton Porto Alegre" style="object-position:50% 10%"></div>
     <h2>A chegada</h2>
-    <div class="rows">
-      <div class="row"><span class="k">Endereço</span><span class="v" style="color:var(--ink)">Rua Olavo Barreto Viana, 18<br><span style="color:var(--tx)">Moinhos de Vento, Porto Alegre</span></span></div>
-      <div class="row"><span class="k">Estacionamento cortesia</span><span class="v">O estacionamento do Moinhos Shopping é cortesia do Hilton. Ao final do brunch, basta validar o ticket na recepção do hotel.</span></div>
-      <div class="row"><span class="k">A mesa</span><span class="v">Para quatro, em nome de Marcella Lorenzon e família. Do lobby, o elevador sobe direto ao quinto andar.</span></div>
-    </div>
+    <dl class="car"><dt>Endereço</dt><dd>Rua Olavo Barreto Viana, 18, Moinhos de Vento.</dd><dt>Estacionamento</dt><dd>Cortesia do Hilton, no Moinhos Shopping. Na saída, basta validar o ticket na recepção do hotel.</dd><dt>A mesa</dt><dd>Para quatro, em nome de Marcella Lorenzon. Do lobby, o elevador sobe direto ao quinto andar.</dd></dl>
     
     
   </div>
@@ -645,7 +640,7 @@ html.sty #p15>.in{padding:0 9rem 10rem}.fim .logo{left:9rem;bottom:11rem}.fim .i
 <!-- 06 os guris -->
 <div class="slot"><section class="pg gx" id="p6">
   <div class="mtg"><div class="ph fx bandg"><img src="img3/brinquedoteca.jpg" alt="A brinquedoteca do Clos Du Moulin" style="object-position:72% 62%"></div><figure class="pol"><img src="img5/familia.jpg" alt="Luciano com os filhos"></figure></div>
-  <div class="in" style="padding-top:6rem"><h2>O domingo também é dos meninos</h2><p class="p">O Hilton Porto Alegre tem um espaço especialmente dedicado aos pequenos. Depois de aproveitar as delícias do brunch, os meninos podem se divertir na brinquedoteca do hotel.</p></div>
+  <div class="in" style="padding-top:6rem"><h2>O domingo também é dos meninos</h2><p class="lead">O Hilton tem um espaço só para os pequenos.</p><p class="p">Depois do brunch, é a vez da brinquedoteca.</p></div>
   <div class="ft"><span>xarão</span><span>06</span></div>
 </section></div>
 
@@ -672,7 +667,7 @@ html.sty #p15>.in{padding:0 9rem 10rem}.fim .logo{left:9rem;bottom:11rem}.fim .i
 <div class="slot"><section class="pg mdl t" id="p14"><div class="in"><h2>Press kit</h2><p class="lead">Material oficial, com os créditos.</p><div class="pkl"><a href="release-brunch-hilton-porto-alegre.pdf" target="_blank" rel="noopener"><span><b>Release do brunch</b><em>PDF</em></span><u>Baixar</u></a><a href="fotos-brunch-hilton-porto-alegre.zip" download><span><b>Fotos do brunch</b><em>12 imagens em alta</em></span><u>Baixar</u></a><a href="fotos-hilton-porto-alegre.zip" download><span><b>Fotos do hotel</b><em>5 imagens em alta</em></span><u>Baixar</u></a><a href="guia.pdf" download="Guia do brunch - Marcella Lorenzon.pdf"><span><b>Este guia</b><em>PDF</em></span><u>Baixar</u></a></div></div><div class="ft"><span>xarão</span><span>0</span></div></section></div>
 
 <!-- 15 fechamento -->
-<div class="slot"><section class="pg fecho" id="p15"><div class="in"><img class="lgo" src="img/xarao.png" alt="xarão"><p class="bd">Bom domingo.</p><div class="nms"><a href="https://wa.me/5521975211952" target="_blank" rel="noopener"><b>Xarão</b><span>Direção · WhatsApp</span></a><a href="https://wa.me/5551994384419" target="_blank" rel="noopener"><b>Rogério Potter</b><span>Atendimento · WhatsApp</span></a></div></div><a class="pe" href="https://instagram.com/xaraoxarao" target="_blank" rel="noopener">@xaraoxarao</a></section></div>
+<div class="slot"><section class="pg fecho" id="p15"><div class="in"><img class="lgo" src="img/xarao.png" alt="xarão"><p class="bd">Bom domingo.</p><div class="nms"><a href="https://wa.me/5521975211952" target="_blank" rel="noopener"><b>Xarão</b><span>Direção · WhatsApp</span></a><a href="https://wa.me/5551994384419" target="_blank" rel="noopener"><b>Rogério Potter</b><span>Atendimento · WhatsApp</span></a></div></div><p class="pe pas">Assessoria de imprensa do Hilton Porto Alegre</p><a class="pe" href="https://instagram.com/xaraoxarao" target="_blank" rel="noopener">@xaraoxarao</a></section></div>
 
 <div id="lbx" onclick="if(event.target===this)lbf()"><img alt=""><p></p><div class="lbb"><a class="btn" download>Baixar a foto</a><button class="btn ln" type="button" onclick="lbf()">Fechar</button></div></div>
 <div class="nav" id="nav"><button class="ini" type="button" onclick="go(1)">← Início</button><button type="button" id="nx" onclick="go(cur()+1)">Role para baixo ↓</button></div>
