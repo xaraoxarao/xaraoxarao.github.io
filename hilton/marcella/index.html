@@ -501,6 +501,40 @@ html.sty .slot.on .capa .cx>*:nth-child(4){animation-delay:.85s}
 #p3 .rows{margin-top:3rem}
 #p3 .row{margin-bottom:2rem}
 #p3 .arrival-photo{height:19rem}
+<style>
+/* 20/12 · revisão final: a página ocupa a tela do celular; as fotos absorvem a diferença de altura */
+#p8 .duo2 img:first-child{object-position:76% 50%}#p8 .duo2 img:last-child{object-position:50% 100%}
+#p9 .duo2 img:first-child{object-position:21% 50%}
+#p10 .duo2 img:first-child{object-position:14% 50%}#p10 .duo2 img:last-child{object-position:84% 50%}
+#p11 .duo2 img:first-child{object-position:29% 50%}#p11 .duo2 img:last-child{object-position:28% 50%}
+#p3 .arrival-photo img{object-position:50% 5%}
+.sharecards article:last-child img{object-position:20% 50%}
+#p12 .cpb,.teamnote .cpb{padding-left:0}
+#p11 .acts{display:flex;justify-content:space-between;align-items:center;gap:3rem}
+@media screen and (max-width:759px){
+html.sty .slot{padding:calc(42px + env(safe-area-inset-top)) 0 calc(6px + env(safe-area-inset-bottom));align-items:stretch}
+html.sty .pg{width:100vw;height:auto;flex:none;display:flex;flex-direction:column}
+html.sty .pg>.in{flex:none;width:100%;padding:0 9rem 15rem}
+html.sty .pg>.ph,html.sty .pg>.duo2{flex:1 1 0;height:auto!important;min-height:44rem;max-height:118rem}
+html.sty .pg>.mtg{flex:1 1 0;min-height:52rem;max-height:104rem}html.sty .pg>.mtg .ph{height:100%}
+html.sty .duo2{grid-template-rows:minmax(0,1fr)}
+html.sty .bars{width:calc(100vw - 58px)}
+.ft{left:9rem;right:9rem;bottom:3.6rem;font-size:3.1rem;padding-top:2.6rem}
+.k,.row .k{font-size:3.35rem}.la2 .hs,.fim .hs{font-size:3.35rem}
+.pg .p{font-size:4.5rem;line-height:1.44}.pg .lead{font-size:4.6rem;max-width:none}
+.lk,.cpb,.ass .lk,.la2 .who .c,.fim .bts .btn,.tl .pl{font-size:3.4rem}
+.ass small,.teamnote{font-size:3.3rem}
+html.sty .capa.la1 .cx{flex:none;padding:6rem 6rem 24rem}html.sty .capa.la1 .ph{max-height:none}.capa.la1 .bt3{bottom:8rem}
+.capa .ad{font-size:3.6rem}
+html.sty .la2 .in{padding-bottom:33rem}.la2 .logo{left:9rem;bottom:20rem;width:24rem}.la2 .ass{margin-top:3rem}.la2 .sig{margin-top:3.4rem}
+html.sty #p7>.ph{max-height:98rem}html.sty #p8>.duo2{max-height:96rem}#p12 .p{font-size:4.15rem;line-height:1.7;text-wrap:wrap}html.sty .pg.t>.in{padding-top:5rem}
+#p3 .arrival-photo{height:30rem}#p3 .row .v{font-size:3.9rem;line-height:1.42}#p3 .row{grid-template-columns:26rem 1fr;column-gap:2rem}#p3 .row .k{line-height:1.25}#p3 .arrival-photo{margin-bottom:3.6rem}
+#p3 .ix li i{font-size:3.3rem}#p3 .ix li a{font-size:3.7rem;padding:1.6rem 0}#p3 .ix{column-gap:4rem}
+#p5 .tl li{grid-template-columns:6rem 1fr auto}#p5 .tl span{font-size:3.6rem}
+#p11 .row .v small{font-size:3.5rem;line-height:1.45}#p11 .row{grid-template-columns:27rem 1fr}#p11 .row .v .sf{font-size:4.4rem}#p11 .rows{margin-top:3.6rem}
+#p13 .sharecards p{font-size:3.6rem}#p13 .cpb{font-size:3.4rem}#p13 .tags{font-size:3.8rem}
+#p14 .in{padding-bottom:25rem}.fim .logo{left:9rem;bottom:11rem}.fim .ig{left:9rem;bottom:4rem;font-size:3.4rem}
+}
 </style></head><body>
 
 
@@ -615,12 +649,12 @@ html.sty .slot.on .capa .cx>*:nth-child(4){animation-delay:.85s}
       <div class="row"><span class="k">25 de dezembro</span><span class="v"><span class="sf">Almoço de Natal</span><small>No Clos Du Moulin, das 12h às 15h.</small></span></div>
       <div class="row"><span class="k">31 de dezembro</span><span class="v"><span class="sf">Réveillon</span><small>Das 20h às 2h, com jantar, show de Adriana Deffenti, DJ, brinde com espumante, recreação infantil e menu da madrugada.</small></span></div>
     </div>
-    <a class="lk" href="https://wa.me/5551981641038">Reservas e informações</a><button class="cpb" type="button" style="padding-left:0" onclick="cp(this,'No Hilton Porto Alegre, o fim de ano tem almoço de Natal no dia 25, no Clos Du Moulin, e Réveillon no dia 31, com show de Adriana Deffenti e DJ. Reservas pelo WhatsApp (51) 98164-1038.')">Copiar a dica</button>
+    <div class="acts"><a class="lk" href="https://wa.me/5551981641038" target="_blank" rel="noopener">Reservas e informações</a><button class="cpb" type="button" style="padding-left:0" onclick="cp(this,'No Hilton Porto Alegre, o fim de ano tem almoço de Natal no dia 25, no Clos Du Moulin, e Réveillon no dia 31, com show de Adriana Deffenti e DJ. Reservas pelo WhatsApp (51) 98164-1038.')">Copiar a dica</button></div>
   </div>
   <div class="ft"><span><b>XARÃO</b> — Comunicação e Relações Públicas</span><span>11</span></div>
 </section></div>
 
-<div class="slot"><section class="pg t" id="p12"><div class="in"><h2>Serviço</h2><p class="p">Brunch de domingo | Hilton Porto Alegre<br>Clos Du Moulin · 5º andar<br>Domingos, das 12h às 15h30<br>Rua Olavo Barreto Viana, 18 · Moinhos de Vento<br>R$ 119 por pessoa + taxas.<br>Crianças até 6 anos: cortesia.<br>De 7 a 12 anos: 40% do valor.<br>Bebidas alcoólicas e refrigerantes à parte. Valores diferenciados em datas especiais.<br>Aberto ao público, sem necessidade de hospedagem.<br>Reservas: (51) 98164-1038</p><button class="cpb" onclick="cp(this,&quot;Brunch de domingo | Hilton Porto Alegre\nClos Du Moulin · 5º andar\nDomingos, das 12h às 15h30\nRua Olavo Barreto Viana, 18 · Moinhos de Vento\nR$ 119 por pessoa + taxas.\nCrianças até 6 anos: cortesia.\nDe 7 a 12 anos: 40% do valor.\nBebidas alcoólicas e refrigerantes à parte. Valores diferenciados em datas especiais.\nAberto ao público, sem necessidade de hospedagem.\nReservas: (51) 98164-1038&quot;)">Copiar serviço</button></div><div class="ft"><span>XARÃO</span><span>12</span></div></section></div><!-- 13 para compartilhar -->
+<div class="slot"><section class="pg t" id="p12"><div class="in"><h2>Serviço</h2><p class="p">Brunch de domingo | Hilton Porto Alegre<br>Clos Du Moulin · 5º andar<br>Domingos, das 12h às 15h30<br>Rua Olavo Barreto Viana, 18 · Moinhos de Vento<br>R$ 119 por pessoa + taxas.<br>Crianças até 6 anos: cortesia.<br>De 7 a 12 anos: 40% do valor.<br>Bebidas alcoólicas e refrigerantes à parte. Valores diferenciados em datas especiais.<br>Aberto ao público, sem necessidade de hospedagem.<br>Reservas: (51) 98164-1038</p><button class="cpb" onclick="cp(this,&quot;Brunch de domingo | Hilton Porto Alegre\nClos Du Moulin · 5º andar\nDomingos, das 12h às 15h30\nRua Olavo Barreto Viana, 18 · Moinhos de Vento\nR$ 119 por pessoa + taxas.\nCrianças até 6 anos: cortesia.\nDe 7 a 12 anos: 40% do valor.\nBebidas alcoólicas e refrigerantes à parte. Valores diferenciados em datas especiais.\nAberto ao público, sem necessidade de hospedagem.\nReservas: (51) 98164-1038&quot;)">Copiar serviço</button></div><div class="ft"><span><b>XARÃO</b> — Comunicação e Relações Públicas</span><span>12</span></div></section></div><!-- 13 para compartilhar -->
 <div class="slot"><section class="pg ps3 t" id="p13"><div class="in"><h2>Para compartilhar</h2><div class="sharecards"><article><img src="img2/ig-cafe.jpg" alt=""><div><h3>O brunch de domingo</h3><p>Todos os domingos, das 12h às 15h30, o Hilton Porto Alegre oferece um brunch no restaurante Clos Du Moulin, aberto também a quem não está hospedado.</p><button class="cpb" onclick="cp(this,&quot;Todos os domingos, das 12h às 15h30, o Hilton Porto Alegre oferece um brunch no restaurante Clos Du Moulin, aberto também a quem não está hospedado.&quot;)">Copiar informação</button></div></article><article><img src="img2/quarto-inteiro.jpg" alt=""><div><h3>O hotel renovado</h3><p>O Hilton Porto Alegre acaba de concluir a renovação de seus 175 apartamentos, com projeto de interiores inspirado na lapidação dos diamantes.</p><button class="cpb" onclick="cp(this,&quot;O Hilton Porto Alegre acaba de concluir a renovação de seus 175 apartamentos, com projeto de interiores inspirado na lapidação dos diamantes.&quot;)">Copiar informação</button></div></article><article><img src="img4/noel-carrinho.jpg" alt=""><div><h3>Festas de fim de ano</h3><p>O Hilton Porto Alegre terá almoço de Natal no dia 25 e festa de Réveillon no dia 31, com show de Adriana Deffenti e DJ. Reservas: (51) 98164-1038.</p><button class="cpb" onclick="cp(this,&quot;O Hilton Porto Alegre terá almoço de Natal no dia 25 e festa de Réveillon no dia 31, com show de Adriana Deffenti e DJ. Reservas: (51) 98164-1038.&quot;)">Copiar informação</button></div></article></div><div class="tags"><b>@hiltonportoalegre</b><button class="cpb" onclick="cp(this,&quot;@hiltonportoalegre&quot;)">Copiar</button><span>#HiltonPortoAlegre #HiltonHotels</span><button class="cpb" onclick="cp(this,&quot;#HiltonPortoAlegre #HiltonHotels&quot;)">Copiar</button></div><p class="teamnote">Para acompanharmos os seus stories, por favor, inclua as marcações ocultas da equipe: @xaraoxarao e @rogeriopotter. <button class="cpb" onclick="cp(this,&quot;@xaraoxarao @rogeriopotter&quot;)">Copiar</button></p></div><div class="ft"><span><b>XARÃO</b> — Comunicação e Relações Públicas</span><span>13</span></div>
 </section></div>
 
@@ -665,7 +699,11 @@ document.querySelectorAll('a[href^="#p"]').forEach(function(a){a.addEventListene
  var A1=document.createElement('button'),A2=document.createElement('button');A1.type=A2.type='button';A1.className='arw pv';A2.className='arw nx';A1.setAttribute('aria-label','Página anterior');A2.setAttribute('aria-label','Próxima página');A1.textContent='←';A2.textContent='→';A1.onclick=function(){show(I-1)};A2.onclick=function(){show(I+1)};document.body.appendChild(A1);document.body.appendChild(A2);var C=document.createElement('div');C.className='cnt';document.body.appendChild(C);
  B.addEventListener('click',function(e){e.stopPropagation();var r=B.getBoundingClientRect();var q=(e.clientX-r.left)/r.width;show(Math.round(q*(N-1)))});
  var wl=0,wa=0;window.addEventListener('wheel',function(e){if(Math.abs(e.deltaY)<Math.abs(e.deltaX))return;var t=Date.now();if(t<wl)return;wa+=e.deltaY;if(Math.abs(wa)>40){show(wa>0?I+1:I-1);wa=0;wl=t+750}},{passive:true});
- show=function(j){var o=I;I=Math.max(0,Math.min(N-1,j));if(I===o&&S[I].classList.contains('on'))return;S.forEach(function(sl,k){sl.classList.toggle('on',k===I);sl.classList.toggle('fw',k===I&&I>o);sl.classList.toggle('bw',k===I&&I<o)});A1.classList.toggle('off',I===0);A2.classList.toggle('off',I===N-1);C.textContent=I>0?String(I+1).padStart(2,'0')+' / '+N:'';B.style.setProperty('--p',N>1?I/(N-1):0);B.classList.toggle('off',I===0);nx.style.display=I===0?'':'none';if(I===1&&!cs){cs=1;co.classList.add('in');setTimeout(function(){co.classList.remove('in')},4200)}try{history.replaceState(null,'','#'+(I+1))}catch(e){}};
+ /* celular: só reduz a escala da página se o conteúdo não couber na altura disponível */
+ function fit(){H.style.fontSize='';if(innerWidth>759)return;var g=P[I],b=innerWidth/108,i=0;H.style.fontSize=b+'px';while(i++<45&&over(g)){b*=.985;H.style.fontSize=b+'px'}}
+ function over(g){var h=g.clientHeight,t=0;[].forEach.call(g.children,function(c){var y=getComputedStyle(c);if(y.position==='absolute'||y.display==='none')return;t+=/\b(ph|duo2|mtg)\b/.test(c.className)?parseFloat(y.minHeight)||0:c.offsetHeight});return t>h+1}
+ addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
+ show=function(j){var o=I;I=Math.max(0,Math.min(N-1,j));if(I===o&&S[I].classList.contains('on'))return;S.forEach(function(sl,k){sl.classList.toggle('on',k===I);sl.classList.toggle('fw',k===I&&I>o);sl.classList.toggle('bw',k===I&&I<o)});A1.classList.toggle('off',I===0);A2.classList.toggle('off',I===N-1);C.textContent=I>0?String(I+1).padStart(2,'0')+' / '+N:'';fit();B.style.setProperty('--p',N>1?I/(N-1):0);B.classList.toggle('off',I===0);nx.style.display=I===0?'':'none';if(I===1&&!cs){cs=1;co.classList.add('in');setTimeout(function(){co.classList.remove('in')},4200)}try{history.replaceState(null,'','#'+(I+1))}catch(e){}};
  var m=parseInt((location.hash||'').replace(/[^0-9]/g,''),10);show(m>0?m-1:0);
  document.addEventListener('click',function(ev){if(ev.target.closest('a,button,#lbx'))return;var x=ev.clientX/window.innerWidth;show(x<0.3?I-1:I+1)});
  var sx=null,sy=null;document.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
