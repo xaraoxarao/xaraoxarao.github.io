@@ -13,7 +13,7 @@ const desce=()=>bar.classList.toggle('desce',scrollY>innerHeight*.85);
 addEventListener('scroll',()=>{if(atual!==null)pos[atual]=scrollY;desce()},{passive:true});
 
 function abre(){
- let h=decodeURIComponent(location.hash.slice(1));if(!ids.includes(h))h=ids[0];
+ let h=location.hash.slice(1);if(!ids.includes(h))h=ids[0];
  const mudou=h!==atual;fechaMenu(false);
  if(mudou){
   const primeira=atual===null;atual=null;
@@ -53,11 +53,11 @@ function mostra(k){qual=k;const m=M[k];
  passa.forEach(b=>b.hidden=!m);fx.scrollTop=0;const t=$('h2',fc);if(t){t.tabIndex=-1;fx.setAttribute('aria-label',t.textContent)}}
 function abreFicha(k){mostra(k);if(!fx.open){fx.showModal();document.body.classList.add('para');history.pushState({ficha:k},'')}const t=$('h2',fc);if(t)t.focus({preventScroll:true})}
 const recolhe=()=>{if(fx.open){fx.close();document.body.classList.remove('para')}};
-const fechaFicha=()=>history.state&&history.state.ficha?history.back():recolhe();
-addEventListener('popstate',()=>{if(history.state&&history.state.ficha){if(!fx.open){mostra(history.state.ficha);fx.showModal();document.body.classList.add('para')}}else recolhe()});
+let saindo=false;const fechaFicha=()=>{if(saindo)return;if(history.state&&history.state.ficha){saindo=true;history.back()}else recolhe()};
+addEventListener('popstate',()=>{saindo=false;if(history.state&&history.state.ficha){if(!fx.open){mostra(history.state.ficha);fx.showModal();document.body.classList.add('para')}}else recolhe()});
 fx.addEventListener('cancel',e=>{e.preventDefault();fechaFicha()});
 fx.addEventListener('click',e=>{if(e.target===fx||e.target.closest('[data-fecha]'))return fechaFicha();const b=e.target.closest('[data-passo]');if(b)passo(+b.dataset.passo)});
-function passo(d){const n=ordem.indexOf(qual);if(n<0)return;const k=ordem[(n+d+ordem.length)%ordem.length];mostra(k);history.replaceState({ficha:k},'')}
+function passo(d){const n=ordem.indexOf(qual);if(n<0)return;const k=ordem[(n+d+ordem.length)%ordem.length];mostra(k);history.replaceState({ficha:k},'');if(!fx.contains(document.activeElement)){const h=fx.querySelector('[data-fecha]');h&&h.focus({preventScroll:true})}}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-ficha]');if(b&&!e.metaKey&&!e.ctrlKey){e.preventDefault();abreFicha(b.dataset.ficha)}});
 
 /* cronologia */
@@ -89,3 +89,5 @@ if(history.state&&history.state.ficha)history.replaceState(null,'');
 $('.pular').addEventListener('click',e=>{e.preventDefault();e.stopPropagation();const t=$('#'+atual+' :is(h1,h2)');t.tabIndex=-1;t.focus()});
 abre();
 })();
+
+addEventListener('keydown',async e=>{if(!(e.ctrlKey||e.metaKey)||e.key.toLowerCase()!=='p')return;e.preventDefault();const l=[...document.querySelectorAll('img[loading=lazy]')];l.forEach(i=>i.loading='eager');await Promise.all(l.map(i=>i.decode().catch(()=>{})));print()});
