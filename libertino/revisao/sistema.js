@@ -1,7 +1,7 @@
 /* XARÃO Editorial System: navegação, ficha, cronologia e filtro. Lógica do Benjamin, consolidada. */
 (function(){
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
-const caps=$$('.v'),ids=caps.map(c=>c.id),links=$$('.menu a'),menu=$('.menu'),btMenu=$('.abre-menu'),bar=$('.bar'),titulo=document.title;
+const caps=$$('.v'),ids=caps.map(c=>c.id),links=$$('.menu a'),menu=$('.menu'),btMenu=$('.bar .abre-menu'),bar=$('.bar'),titulo=document.title;
 history.scrollRestoration='manual';
 
 /* posição de leitura guardada por capítulo, inclusive ao recarregar */
@@ -20,8 +20,12 @@ function abre(){
   caps.forEach(c=>c.classList.toggle('on',c.id===h));
   document.documentElement.classList.toggle('casa',h===ids[0]);
   let l=null;links.forEach(a=>{if(a.hash==='#'+h){a.setAttribute('aria-current','page');l=a}else a.removeAttribute('aria-current')});
-  $('.onde').innerHTML=h!==ids[0]&&l?($('b',l).outerHTML+$('.curto',l).textContent):document.body.dataset.cliente;
-  document.title=h!==ids[0]&&l?$('.longo',l).firstChild.textContent+' · '+document.body.dataset.cliente+' · XARÃO':titulo;
+  const nome=a=>$('span',a).textContent,n=ids.indexOf(h);
+  $('.onde').innerHTML=n&&l?$('b',l).outerHTML+nome(l):'Relatório final';
+  const ant=$('.vai .ant'),prox=$('.vai .prox');
+  ant.textContent=n?'← Anterior':'';if(n)ant.hash=ids[n-1];
+  const s=links.find(a=>a.hash==='#'+ids[n+1]);prox.textContent=s?'Próximo: '+nome(s)+' →':'';if(s)prox.hash=s.hash;
+  document.title=n&&l?nome(l)+' · '+document.body.dataset.cliente+' · XARÃO':titulo;
   const y=clique?0:(pos[h]||0);
   if(!primeira&&h!==ids[0]){const t=$('#'+h+' h2');if(t)t.focus({preventScroll:true})}
   scrollTo(0,y);atual=h;
@@ -33,9 +37,11 @@ addEventListener('hashchange',abre);
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;clique=true;destino=a.dataset.ir||null;if(a.hash.slice(1)===(atual||''))setTimeout(abre)});
 
 /* menu */
-function fechaMenu(foco){if(!menu.classList.contains('aberto'))return;menu.classList.remove('aberto');$('main').inert=false;btMenu.setAttribute('aria-expanded','false');btMenu.textContent='Índice';document.body.classList.remove('para');if(foco)btMenu.focus()}
-btMenu.onclick=()=>{if(menu.classList.contains('aberto'))return fechaMenu(true);menu.classList.add('aberto');$('main').inert=true;btMenu.setAttribute('aria-expanded','true');btMenu.textContent='Fechar';document.body.classList.add('para');const a=$('[aria-current]',menu);if(a)a.scrollIntoView({block:'nearest'})};
-matchMedia('(min-width:1120px)').addEventListener('change',()=>fechaMenu(false));
+let origem=null;
+function fechaMenu(foco){if(!menu.classList.contains('aberto'))return;menu.classList.remove('aberto');bar.classList.remove('aberta');$('main').inert=false;btMenu.setAttribute('aria-expanded','false');btMenu.textContent='Índice';document.body.classList.remove('para');if(foco)(origem||btMenu).focus({preventScroll:true})}
+function abreMenu(b){origem=b;menu.classList.add('aberto');bar.classList.add('aberta');$('main').inert=true;btMenu.setAttribute('aria-expanded','true');btMenu.textContent='Fechar ✕';document.body.classList.add('para');menu.scrollTop=0;btMenu.focus({preventScroll:true})}
+btMenu.onclick=()=>menu.classList.contains('aberto')?fechaMenu(true):abreMenu(btMenu);
+$$('[data-indice]').forEach(b=>b.onclick=()=>abreMenu(b));
 
 /* ficha */
 const fx=$('#ficha'),fc=$('article',fx),conta=$('header p',fx),passa=$$('[data-passo]',fx),M=JSON.parse($('#materias').textContent),ordem=Object.keys(M);let qual=null;

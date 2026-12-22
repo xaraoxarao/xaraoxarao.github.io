@@ -1,11 +1,35 @@
 /* Libertino: só o que é dele */
 :root{--accent:#a31223}
-.topo{display:flex;justify-content:center;padding:68px 0}.topo img{width:auto;height:28px}
-.hero{position:relative;height:calc(100vh - 164px);min-height:520px;max-height:1000px;display:grid;grid-template-columns:1fr 1fr;gap:2px;overflow:hidden;background:var(--noite)}
-.hero>picture img,.hero>img{width:100%;height:100%;min-height:0;object-fit:cover;object-position:var(--p)}
-.hero .logo{position:absolute;width:57%;height:auto;left:3.4%;top:6%}
+/* capa: quatro fotos verticais com o logo atravessando, como no Benjamin */
+.topo{position:relative;display:flex;justify-content:center;align-items:center;height:84px}.topo img{width:auto;height:26px}
+.topo .abre-menu{position:absolute;right:var(--mb)}
+.hero{position:relative;height:calc(100svh - 84px);min-height:440px;max-height:860px;display:grid;grid-template-columns:repeat(4,1fr);gap:2px;overflow:hidden;background:var(--noite)}
+.hero>img{width:100%;height:100%;min-height:0;object-fit:cover;object-position:var(--p)}
+.hero .logo{position:absolute;width:92%;height:auto;left:4%;top:7%}
+/* abertura */
+.abre{display:grid;grid-template-columns:5fr 6fr;gap:var(--g) 8%;padding:clamp(56px,7vw,104px) var(--m) 0;align-items:start}
+.kk{font:500 var(--ui)/1.4 var(--sans);color:var(--accent);margin-bottom:12px}
+.linha{font:400 var(--ui)/1.55 var(--sans);color:var(--soft);margin-top:22px}
+.ab-x{padding-top:30px}.ab-x .lead{max-width:640px}.ab-x p:not(.lead):not(.comecar){max-width:640px}
+.comecar .pdf{background:none!important;color:var(--ink)!important;padding:0;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+.quatro{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--g);margin:clamp(48px,5vw,76px) var(--m) 0}
+.quatro dt{font-weight:300;font-size:34px;line-height:1.1}.quatro dd{font:400 14.5px/1.45 var(--sans);color:var(--soft);margin-top:6px;max-width:210px}
+/* a frase sozinha e o manifesto */
+.frase{min-height:min(78svh,720px);display:grid;place-items:center;text-align:center;padding:var(--e3) var(--m)}
+.frase p{font-weight:300;font-size:var(--t2);line-height:1.12;letter-spacing:-.02em;max-width:17em;text-wrap:balance}
+.frase cite{display:block;font:400 var(--ui)/1.5 var(--sans);color:var(--soft);margin-top:26px}
+.manif>p:not(.leg){font-weight:300;font-size:clamp(22px,1.9vw,27px);line-height:1.34;max-width:22em;text-wrap:pretty}.manif>p+p{margin-top:.72em}.manif .leg{margin-top:26px!important}
 @media(max-width:899px){
- .topo{padding:36px 0}.topo img{height:21px}
- .hero{height:auto;min-height:0;max-height:none}.hero>img:not(.logo){height:auto;aspect-ratio:195/400;object-position:var(--pm)}
- .hero .logo{width:84%;left:7%;top:7%}
+ .topo{height:70px}.topo img{height:21px}
+ .hero{height:auto;min-height:0;max-height:none;grid-template-columns:1fr 1fr}.hero>img:not(.logo){height:auto;aspect-ratio:195/290}
+ .hero .logo{width:90%;left:5%;top:3.5%}
+ .abre{grid-template-columns:1fr}.ab-x{padding-top:6px}
+ .quatro{grid-template-columns:1fr 1fr;row-gap:26px}
+ .frase{min-height:62svh}
 }
+/* mosaico das fotos */
+.mosaico{display:grid;grid-template-columns:3fr 5fr 3fr;grid-template-rows:1fr 1fr;gap:6px;margin-top:30px!important;position:static!important}
+.g .mosaico>img{height:100%!important;max-height:none!important;min-height:0;object-fit:cover;aspect-ratio:auto}
+.mosaico>img:nth-child(1){grid-area:1/1/3/2}.mosaico>img:nth-child(2){grid-area:1/2}.mosaico>img:nth-child(3){grid-area:2/2}.mosaico>img:nth-child(4){grid-area:1/3/3/4}.mosaico figcaption{grid-column:1/-1;padding-top:4px}
+@media screen and (min-width:900px){.mosaico{grid-template-rows:repeat(2,max(210px,calc(50svh - var(--bar)/2 - 50px)))}}
+@media(max-width:899px){.mosaico{grid-template-columns:1fr 1fr;grid-template-rows:auto}.mosaico>img:nth-child(n){grid-area:auto;aspect-ratio:.8}.mosaico>img:nth-child(2){order:-1;grid-column:1/-1;aspect-ratio:1.5}.mosaico>img:nth-child(3){order:3;grid-column:1/-1;aspect-ratio:1.5}.mosaico figcaption{order:4}}
