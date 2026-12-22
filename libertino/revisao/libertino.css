@@ -1,0 +1,11 @@
+/* Libertino: só o que é dele */
+:root{--accent:#a31223}
+.topo{display:flex;justify-content:center;padding:68px 0}.topo img{width:auto;height:28px}
+.hero{position:relative;height:calc(100vh - 164px);min-height:520px;max-height:1000px;display:grid;grid-template-columns:1fr 1fr;gap:2px;overflow:hidden;background:var(--noite)}
+.hero>picture img,.hero>img{width:100%;height:100%;min-height:0;object-fit:cover;object-position:var(--p)}
+.hero .logo{position:absolute;width:57%;height:auto;left:3.4%;top:6%}
+@media(max-width:899px){
+ .topo{padding:36px 0}.topo img{height:21px}
+ .hero{height:auto;min-height:0;max-height:none}.hero>img:not(.logo){height:auto;aspect-ratio:195/400;object-position:var(--pm)}
+ .hero .logo{width:84%;left:7%;top:7%}
+}
