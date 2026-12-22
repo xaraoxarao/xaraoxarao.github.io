@@ -42,7 +42,7 @@ const fx=$('#ficha'),fc=$('article',fx),conta=$('header p',fx),passa=$$('[data-p
 const esc=s=>{const d=document.createElement('i');d.textContent=s;return d.innerHTML};
 function mostra(k){qual=k;const m=M[k];
  if(m){const n=ordem.indexOf(k);conta.textContent=(n+1)+' de '+ordem.length;
-  fc.innerHTML='<p class="src">'+esc(m.v)+'<span>'+esc(m.d)+'</span></p><h2 tabindex="-1">'+esc(m.t)+'</h2>'+(m.p?'<div class="tx"><p>'+esc(m.p)+'</p></div>':'')+(m.a?'<div class="tx bast"><p><span class="dt">O caminho</span>'+esc(m.a)+'</p></div>':'')+(m.u?'<a class="lk" href="'+esc(m.u)+'" target="_blank" rel="noopener">Ler no site do veículo</a>':'')+'<a class="lk" href="'+m.i[m.i.length-1][0]+'" target="_blank" rel="noopener">Abrir a página em tamanho real</a>'+m.i.map(i=>'<figure><img src="'+i[0]+'" width="'+i[1]+'" height="'+i[2]+'" alt="'+esc(i[3])+'"></figure>').join('');
+  fc.innerHTML='<p class="src">'+esc(m.v)+'<span>'+esc(m.d)+'</span></p><h2 tabindex="-1">'+esc(m.t)+'</h2>'+(m.p?'<div class="tx"><p>'+esc(m.p)+'</p></div>':'')+(m.a?'<div class="tx bast"><p><span class="dt">O caminho</span>'+esc(m.a)+'</p></div>':'')+(m.u?'<a class="lk" href="'+esc(m.u)+'" target="_blank" rel="noopener">Ler no site do veículo</a>':'')+m.i.map(i=>'<figure><a href="'+i[0]+'" target="_blank" rel="noopener"><img src="'+i[0]+'" width="'+i[1]+'" height="'+i[2]+'" alt="'+esc(i[3])+'"></a><a class="lk" href="'+i[0]+'" target="_blank" rel="noopener">Abrir em tamanho real</a></figure>').join('');
  }else{conta.textContent='';fc.replaceChildren($('#'+k).content.cloneNode(true))}
  passa.forEach(b=>b.hidden=!m);fx.scrollTop=0;const t=$('h2',fc);if(t){t.tabIndex=-1;fx.setAttribute('aria-label',t.textContent)}}
 function abreFicha(k){mostra(k);if(!fx.open){fx.showModal();document.body.classList.add('para');history.pushState({ficha:k},'')}const t=$('h2',fc);if(t)t.focus({preventScroll:true})}
@@ -68,6 +68,9 @@ $$('.filtro').forEach(f=>{const s={ano:'',tipo:''},alvo=document.getElementById(
   $$('.mes',alvo).forEach(m=>{let n=0;$$('li',m).forEach(l=>{const ok=!s.tipo||l.dataset.tipo.split(' ').includes(s.tipo);l.hidden=!ok;n+=ok});m.hidden=!n||(!!s.ano&&m.dataset.ano!==s.ano)});
   $$('[data-parte]',alvo).forEach(p=>p.hidden=!!s.ano&&p.dataset.parte!==s.ano||(p.classList.contains('so-tudo')&&!!s.tipo));
   const y=alvo.getBoundingClientRect().top+scrollY-bar.offsetHeight-f.offsetHeight-10;if(scrollY>y)scrollTo(0,y)};const i=$('[data-inicial]',f);if(i)i.click()});
+
+/* impressão: carrega o que ainda não apareceu na tela */
+addEventListener('beforeprint',()=>$$('img[loading=lazy]').forEach(i=>i.loading='eager'));
 
 /* setas do teclado passam de capítulo; dentro da ficha, de matéria */
 addEventListener('keydown',e=>{if(e.defaultPrevented||e.metaKey||e.ctrlKey||e.altKey)return;const d={ArrowRight:1,ArrowLeft:-1}[e.key];
