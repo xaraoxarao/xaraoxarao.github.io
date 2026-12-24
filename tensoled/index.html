@@ -650,7 +650,18 @@ exports.init = init;
             const templateConfig = {
                 rememberExpirationKey: "staticrypt_expiration_tensoled",
                 rememberPassphraseKey: "staticrypt_passphrase_tensoled",
-                replaceHtmlCallback: null,
+                replaceHtmlCallback: (h) => {
+                    // capa do computador com o logo da TENSOLED no meio (24/12/2026)
+                    const capa = "/tensoled/capa-computador.jpg", r = h.indexOf('class="xcov"');
+                    if (r > -1) {
+                        const fim = h.indexOf("</picture>", r), q = h.indexOf('<img src="data:image/', r);
+                        if (q > -1 && q < fim) h = h.slice(0, q + 10) + capa + h.slice(h.indexOf('"', q + 10));
+                    }
+                    document.write(h);
+                    document.close();
+                    const im = document.querySelector(".xcov picture img");
+                    if (im && im.getAttribute("src") !== capa) im.src = capa;
+                },
                 clearLocalStorageCallback: null,
             };
 
