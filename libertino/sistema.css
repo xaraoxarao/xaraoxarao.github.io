@@ -6,7 +6,7 @@
 /* 1 medidas */
 :root{
  --ink:#141312;--soft:#56524e;--accent:#a31223;--fio:#dcd8d3;--papel:#fff;--noite:#0c0a09;
- --serif:"Newsreader Variable",Georgia,serif;--sans:"Hanken Grotesk Variable","Helvetica Neue",Arial,sans-serif;
+ --serif:Xt,Georgia,serif;--sans:Xs,"Helvetica Neue",Arial,sans-serif;
  --mb:clamp(20px,4.6vw,76px);--m:max(var(--mb),calc((100vw - 1000px)/2));--g:clamp(18px,2.2vw,34px);--bar:68px;
  --t2:clamp(38px,4.1vw,58px);--t3:clamp(27px,2.4vw,34px);--t4:21px;--lead:22px;--body:18px;--nota:18px;--ui:15px;--leg:13.5px;
  --e1:14px;--e2:28px;--e3:clamp(40px,4.2vw,64px);--e4:clamp(60px,6.4vw,100px)}
