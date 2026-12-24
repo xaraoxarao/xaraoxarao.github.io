@@ -40,7 +40,7 @@ var E=new TextEncoder(),hx=function(u){return Array.from(new Uint8Array(u)).map(
 async function d(p,h,n){var k=await crypto.subtle.importKey('raw',E.encode(p),'PBKDF2',false,['deriveBits']);return hx(await crypto.subtle.deriveBits({name:'PBKDF2',hash:h,iterations:n,salt:E.encode(K.s)},k,256))}
 async function ok(h){return hx(await crypto.subtle.digest('SHA-256',E.encode('xarao:'+h)))===K.v}
 function vai(h){try{localStorage.setItem(K.p,h);localStorage.setItem(K.e,String(Date.now()+2592e6))}catch(e){}i.blur();setTimeout(function(){location.replace(K.u)},innerWidth<=900?400:0)}
-try{var g0=localStorage.getItem(K.p),x0=+localStorage.getItem(K.e);if(g0&&x0>Date.now())ok(g0).then(function(y){if(y)location.replace(K.u)})}catch(e){}
+try{localStorage.removeItem(K.p);localStorage.removeItem(K.e)}catch(e){}
 if(matchMedia('(min-width:901px) and (hover:hover)').matches)i.focus();
 var t=0,ult='';async function h3(p){var h=await d(p,'SHA-1',1000);h=await d(h,'SHA-256',14000);return d(h,'SHA-256',585000)}
 async function tenta(av){var p=nz(i.value);if(!p||(!av&&(p===ult||p.length<4)))return;ult=p;var h=null;try{h=await h3(p);if(!await ok(h))h=null}catch(e){}if(nz(i.value)!==p)return;if(h)return vai(h);if(av){i.value='';ult='';i.placeholder='Senha incorreta';a.textContent='Senha incorreta';i.focus()}}
