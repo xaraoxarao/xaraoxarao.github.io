@@ -18,15 +18,17 @@ if(!capa)return desiste();
 var antes=velho.getBoundingClientRect().height||76;
 
 var css=d.createElement('style');css.textContent=
-':root{--xw:clamp(118px,13.4vw,257px);--xb:clamp(84px,7.4vw,146px);--xh:calc(var(--xw)*.2733);--xl:20px;--cw:90px}'+
+':root{--xw:clamp(118px,13.4vw,257px);--xb:clamp(84px,7.4vw,146px);--xh:calc(var(--xw)*.2733);--xg:calc((var(--xb) - var(--xh))/2 + 1px);--xl:20px;--cw:90px}'+
 (sis?'.bar{visibility:hidden!important;pointer-events:none!important;box-shadow:none!important}.bar>:not(.menu){visibility:hidden!important}.bar .menu{visibility:visible!important;pointer-events:auto!important}.bar .menu.aberto *{visibility:visible}:root{--bar:var(--xb)!important}.topo{height:var(--xb)!important;visibility:hidden!important}.topo *{visibility:hidden!important}':'header.top{display:none!important}.tabs{display:none!important}')+
 '.xa{'+(sis?'position:fixed;left:0;right:0':'position:sticky')+';top:0;z-index:'+(sis?60:19)+';height:var(--xb);background:#fff;box-sizing:border-box;margin:0;padding:0}'+
 '.xa a,.xa button,.xa-pe{all:unset;box-sizing:border-box;cursor:pointer;color:#111;font-family:inherit;font-weight:400;font-size:clamp(16px,1.1vw,20px);line-height:1;-webkit-tap-highlight-color:transparent}'+
-'.xa .h{position:absolute;left:var(--xl);top:calc((var(--xb) - var(--xh))/2 - 1px);width:var(--xw);height:var(--xh)}.xa .h img{display:block;width:100%;height:100%}.xa .h:after{content:"";position:absolute;inset:-14px}'+
-'.xa .c{position:absolute;bottom:calc((var(--xb) - var(--xh))/2 + 1px);width:var(--cw);height:auto;left:50%;margin:0 0 0 calc(var(--cw)/-2);max-width:none;visibility:hidden}'+
-'.xa .i{position:absolute;right:var(--xl);bottom:calc((var(--xb) - var(--xh))/2 + 1px);line-height:.74;white-space:nowrap}.xa .i:after{content:"";position:absolute;inset:-20px -14px}'+
+'.xa .h{position:absolute;left:var(--xl);top:calc(var(--xb) - var(--xg) - var(--xh));width:var(--xw);height:var(--xh)}.xa .h img{display:block;width:100%;height:100%}.xa .h:after{content:"";position:absolute;inset:-14px}'+
+'.xa .c{position:absolute;bottom:var(--xg);width:var(--cw);height:auto;left:50%;margin:0 0 0 calc(var(--cw)/-2);max-width:none;visibility:hidden}'+
+'.xa .i{position:absolute;right:var(--xl);bottom:var(--xg);line-height:.74;white-space:nowrap}.xa .i:after{content:"";position:absolute;inset:-20px -14px}'+
 '.xa-on .xa .c{visibility:visible}.xa-pe{display:none}'+
-'@media(max-width:899px){.xa .i{display:none}.xa .c{left:auto;right:var(--xl);margin:0}'+
+'@media(max-width:899px){.xa:after{content:"";position:absolute;left:0;right:0;top:100%;height:26px;background:linear-gradient(#fff,rgba(255,255,255,0));pointer-events:none;opacity:var(--xv,0)}}'+
+'@media(max-width:899px){:root{--xg:calc((var(--xb) - var(--xw)*.2077)/2)}.xa .i{display:none}.xa .c{left:auto;right:var(--xl);margin:0;visibility:visible}.xa .h,.xa .c{will-change:transform}'+
+(id==='benjamin'?'.mos{gap:0!important}.mos img.mwm{top:50%!important;bottom:auto!important;transform:translateY(-50%)!important}':'')+
 '.xa-pe{display:block;position:fixed;left:0;right:0;bottom:0;z-index:'+(sis?60:19)+';background:#fff;text-align:center;height:calc(54px + env(safe-area-inset-bottom));padding:18px 0 0;visibility:hidden}'+
 '.xa-on .xa-pe,.xa-ab .xa-pe{visibility:visible}body{padding-bottom:calc(54px + env(safe-area-inset-bottom))}'+'.menu{padding-bottom:84px!important}}'+(sis?'.menu{z-index:55!important}':'')+
 '.xa a:focus-visible,.xa button:focus-visible{outline:2px solid #111;outline-offset:6px}.xa-pe:focus-visible{outline:2px solid #111;outline-offset:-8px}'+
@@ -69,7 +71,21 @@ function fim(){var c=capa.getBoundingClientRect();
  var f=innerWidth<900?C.fc:C.f,q=$('picture img',capa)||$('img',capa);
  if(f&&q&&q.naturalHeight){var b=q.getBoundingClientRect(),z=Math.max(b.width/q.naturalWidth,b.height/q.naturalHeight)*q.naturalHeight,o=parseFloat((getComputedStyle(q).objectPosition||'50% 50%').split(' ')[1])/100;if(isNaN(o))o=.5;return Math.min(b.bottom,b.top+(b.height-z)*o+z*f)}
  return c.top+c.height*.96}
-function troca(){R.classList.toggle('xa-on',!casa.offsetWidth||fim()<=H.getBoundingClientRect().bottom)}
+var calmo=matchMedia('(prefers-reduced-motion: reduce)');
+function troca(){var b=H.getBoundingClientRect().bottom,f=casa.offsetWidth?fim():-1e4,on=f<=b;R.classList.toggle('xa-on',on);divide(b,f,on);veste(b)}
+/* celular: o logo grande encosta no alto e o alto se divide, seguindo o dedo */
+function divide(b,f,on){var h=$('.h',H),c=$('.c',H);
+ if(innerWidth>899){h.style.transform=c.style.transform=c.style.clipPath=c.style.opacity='';return}
+ var a=logo?logo.getBoundingClientRect().height:0;a=Math.max(36,Math.min(90,a||44));
+ var p=calmo.matches?(on?1:0):Math.max(0,Math.min(1,(b-(f-a))/Math.max(84,a*1.9)));
+ p=p<.5?4*p*p*p:1-Math.pow(2-2*p,3)/2;
+ var w=innerWidth,xl=parseFloat(getComputedStyle(R).getPropertyValue('--xl'))||18,hw=h.offsetWidth,cw=c.offsetWidth,hx=(w/2-hw/2-xl)*(1-p),cx=(w/2+cw/2-(w-xl))*(1-p);
+ h.style.transform='translate3d('+hx+'px,0,0)';c.style.transform='translate3d('+cx+'px,0,0)';
+ c.style.clipPath='inset(-6px 0 -6px '+Math.max(0,Math.min(cw,xl+hx+hw+10-(w-xl-cw+cx)))+'px)';c.style.opacity=p?1:0}
+/* o texto some no branco antes de chegar perto do xarão; foto não */
+function veste(b){var x=parseFloat(getComputedStyle(R).getPropertyValue('--xl'))+24,e=d.elementsFromPoint?d.elementsFromPoint(x,b+13).filter(function(e){return!H.contains(e)})[0]:null;
+ var q=(casa.offsetWidth&&capa.getBoundingClientRect().bottom>b)||(e&&(/^(IMG|VIDEO|PICTURE|FIGURE|CANVAS|svg)$/.test(e.tagName)));if(!q&&e&&e!==d.body&&e!==R){for(var n=e;n&&n!==main&&n!==d.body;n=n.parentElement){var k=getComputedStyle(n).backgroundColor;if(k&&!/rgba\(0, 0, 0, 0\)|transparent|rgb\(255, 255, 255\)/.test(k)){q=true;break}}}
+ H.style.setProperty('--xv',q?0:1)}
 
 /* o que gruda no alto passa a grudar embaixo da faixa nova */
 function gruda(){if(sis)return;$$('main *').forEach(function(e){if(e._xg)return;var s=getComputedStyle(e);if(s.position==='sticky'){var t=parseFloat(s.top);if(t>1&&t<240){e._xg=1;e.style.setProperty('top',(t+H.offsetHeight-antes)+'px','important')}}})}
