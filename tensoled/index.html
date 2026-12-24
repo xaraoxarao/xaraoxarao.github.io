@@ -651,14 +651,24 @@ exports.init = init;
                 rememberExpirationKey: "staticrypt_expiration_tensoled",
                 rememberPassphraseKey: "staticrypt_passphrase_tensoled",
                 replaceHtmlCallback: (h) => {
-                    // capa do computador com o logo da TENSOLED no meio (24/12/2026)
+                    // alto das páginas: o xarão da senha vira a abertura; o cabeçalho único vem de /alto/alto.js
+                    try {
+                        const w = document.querySelector(".wm"), r = w.getBoundingClientRect(), b = h.search(/<body[^>]*>/i);
+                        const z = h.lastIndexOf("</" + "body>");
+                        if (/[?&]alto/.test(location.search) && b > -1 && z > b) {
+                            h = h.slice(0, z) + '<script src="/alto/alto.js?v=1" data-cliente="tensoled"><' + "/script>" + h.slice(z);
+                            if (location.hash.length < 2) {
+                                const e = h.indexOf(">", b) + 1;
+                                h = h.slice(0, e) + '<div id="xa-veu" aria-hidden="true" style="position:fixed;inset:0;z-index:99999;background:#fff"><img alt="" src="' + w.src + '" style="position:absolute;max-width:none;margin:0;left:' + r.left + 'px;top:' + r.top + 'px;width:' + r.width + 'px;height:' + r.height + 'px"></div><script>setTimeout(function(){var v=document.getElementById("xa-veu");v&&!v.dataset.ok&&v.remove()},9000)<' + "/script>" + h.slice(e);
+                            }
+                        }
+                    } catch (e) {}
                     const capa = "/tensoled/capa-computador.jpg", r = h.indexOf('class="xcov"');
                     if (r > -1) {
                         const fim = h.indexOf("</picture>", r), q = h.indexOf('<img src="data:image/', r);
                         if (q > -1 && q < fim) h = h.slice(0, q + 10) + capa + h.slice(h.indexOf('"', q + 10));
                     }
-                    document.write(h);
-                    document.close();
+                    document.write(h); document.close();
                     const im = document.querySelector(".xcov picture img");
                     if (im && im.getAttribute("src") !== capa) im.src = capa;
                 },
