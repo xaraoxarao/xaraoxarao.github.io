@@ -830,13 +830,13 @@ html.sty .bars .tr,html.sty .bars .pr{top:22px!important}
 @media screen and (max-width:759px){html.sty .pg.mdl#p4>.brunch-photo{height:94rem!important;max-height:94rem!important}}
 
 #intro{padding:0!important;background:var(--r)}#intro img{width:min(62vw,420px);height:auto}
-.capa.la1 .bt3 img{width:26rem!important}.lgf{width:36rem;height:auto;display:block;margin:12rem auto 0}
+.capa.la1 .bt3 img{width:22rem!important}.lgf{width:36rem;height:auto;display:block;margin:12rem auto 0}
 .mdl#so .car dt,.mdl#so .car dd,.mdl#p12 .car dt,.mdl#p12 .car dd{padding:2.1rem 0!important}
 #p12 .in{padding-top:10rem!important}#p12 .car{margin-top:2.6rem!important}#p14 .in{padding-top:16rem!important}#p14 .pkl a{padding:4.4rem 0!important}
 #p2 .mini a{padding:1.7rem 0!important}html.sty .slot{cursor:default!important}
 @media print{#intro{display:none!important}}
 /* logo: abertura e rodape */
-@media screen{.capa.la1 .bt3{display:none!important}}@media screen and (max-width:759px){.lgf{display:none!important}}
+.lgf{display:none!important}
 /* um botao so */
 #p3 .car .ir .arrival-map,#p14 .pkl u,.pg .cpp,#p15 .nms a{display:inline-flex!important;align-items:center;justify-content:center;gap:1.2rem;width:auto!important;min-width:23rem;height:9rem;padding:0 3.2rem!important;margin:0!important;border:1.5px solid var(--r)!important;border-radius:9rem!important;background:none!important;color:var(--r)!important;font:400 3.4rem/1 Hk,sans-serif!important;text-decoration:none!important;white-space:nowrap}
 #p14 .pkl u svg{stroke:var(--r)!important;width:3.4rem!important;height:3.4rem!important}.pg .cpp.ok{background:var(--r)!important;color:#fff!important}
@@ -847,7 +847,6 @@ html.sty .bars .tr,html.sty .bars .pr{top:22px!important}
 </style></head><body>
 
 
-<div id="intro" aria-hidden="true"><img src="img/xarao-branco.png" alt="xarão"></div>
 <div class="slot"><section class="pg capa la1" id="p1">
   <div class="ph"><img src="img/fachada.jpg" alt="Fachada do Hilton Porto Alegre" fetchpriority="high"></div>
   <div class="cx">
@@ -899,7 +898,7 @@ function lb(a){var x=document.getElementById('lbx');x.querySelector('img').src=a
 function lbf(){document.getElementById('lbx').classList.remove('on')}
 addEventListener('keydown',function(e){if(e.key=='Escape')lbf()});
 function abre(){var i=document.getElementById('intro');i.classList.add('go');document.body.classList.add('aberto');try{sessionStorage.setItem('xg-vicente','1')}catch(e){}setTimeout(function(){i.classList.add('off')},700)}
-setTimeout(function(){document.body.classList.add('aberto')},150);(function(){var i=document.getElementById('intro');if(/[?&]pdf/.test(location.search)||(location.hash&&location.hash!=='#1')){i.classList.add('off');return}i.onclick=abre;setTimeout(abre,1700)})();
+setTimeout(function(){document.body.classList.add('aberto')},150);
 var P=document.querySelectorAll('section.pg'),S=[].slice.call(document.querySelectorAll('.slot')),N=S.length,I=0,ST=false;
 function cur(){return I+1}
 function show(j){}
