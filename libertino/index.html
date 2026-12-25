@@ -656,7 +656,7 @@ exports.init = init;
                         const w = document.querySelector(".wm"), r = w.getBoundingClientRect(), b = h.search(/<body[^>]*>/i);
                         const z = h.lastIndexOf("</" + "body>");
                         if (b > -1 && z > b) {
-                            h = h.slice(0, z) + '<script src="/alto/alto.js?v=3" data-cliente="libertino"><' + "/script>" + h.slice(z);
+                            h = h.slice(0, z) + '<script src="/alto/alto.js?v=4" data-cliente="libertino"><' + "/script>" + h.slice(z);
                             if (location.hash.length < 2) {
                                 const e = h.indexOf(">", b) + 1;
                                 h = h.slice(0, e) + '<div id="xa-veu" aria-hidden="true" style="position:fixed;inset:0;z-index:99999;background:#fff"><img alt="" src="' + w.src + '" style="position:absolute;max-width:none;margin:0;left:' + r.left + 'px;top:' + r.top + 'px;width:' + r.width + 'px;height:' + r.height + 'px"></div><script>setTimeout(function(){var v=document.getElementById("xa-veu");v&&!v.dataset.ok&&v.remove()},9000)<' + "/script>" + h.slice(e);
