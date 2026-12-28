@@ -104,7 +104,15 @@ if(!veu)return;
 if(!casa.offsetWidth||location.hash.length>1||matchMedia('(prefers-reduced-motion: reduce)').matches||!Element.prototype.animate)return desiste();
 veu.setAttribute('data-ok','1');R.classList.add('xa-abrindo');
 var ims=$$('img',capa).concat([$('.h img',H)]).map(function(i){return i.decode?i.decode().catch(function(){}):0});
-Promise.race([Promise.all(ims),new Promise(function(r){setTimeout(r,2500)})]).then(function(){requestAnimationFrame(function(){
+/* com data-entrar, nada sobe sozinho: a pessoa clica em Entrar, rola ou desce com o teclado */
+function entra(){if(!veu.hasAttribute('data-entrar'))return;return new Promise(function(r){var y0=null,n=['click','wheel','touchstart','touchmove','keydown'];
+ function vai(){n.forEach(function(t){removeEventListener(t,ouve,{passive:false,capture:true})});r()}
+ function ouve(e){var t=e.type;if(t==='touchstart'){y0=e.touches[0].clientY;return}
+  if(t==='keydown'){if(!/^(Enter| |ArrowDown|PageDown)$/.test(e.key))return;e.preventDefault();return vai()}
+  if(t==='click'){if(veu.contains(e.target))vai();return}
+  e.preventDefault();if(t==='wheel'?e.deltaY>0:(y0!==null&&y0-e.touches[0].clientY>24))vai()}
+ n.forEach(function(t){addEventListener(t,ouve,{passive:false,capture:true})})})}
+Promise.race([Promise.all(ims),new Promise(function(r){setTimeout(r,2500)})]).then(entra).then(function(){requestAnimationFrame(function(){
  scrollTo(0,0);tudo();
  var g=$('img',veu),a=g.getBoundingClientRect(),z=$('.h',H).getBoundingClientRect(),y=innerHeight-capa.getBoundingClientRect().top,
  para=function(e){e.preventDefault()};['wheel','touchmove'].forEach(function(t){addEventListener(t,para,{passive:false})});
