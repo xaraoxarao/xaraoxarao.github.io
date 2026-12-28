@@ -4,7 +4,7 @@
 var d=document,R=d.documentElement,S=d.currentScript,W=window,veu=d.getElementById('xa-veu');
 function desiste(){veu&&veu.remove()}
 try{
-var P={libertino:{n:'Libertino',w:.76,c:.8},benjamin:{n:'Benjamin',w:.56,c:.62},tensoled:{n:'TENSOLED',w:.6,c:.68,f:.524,fc:.475},'7200':{n:'HOME 7200',w:.29,c:.34,f:.745,fc:.782}},
+var P={libertino:{n:'Libertino',w:.76,c:.8},benjamin:{n:'Benjamin',w:.56,c:.62},tensoled:{n:'TENSOLED',w:.6,c:.68,f:.524,fc:.475},'7200':{n:'HOME 7200',w:.48,c:.62,f:.745,fc:.782}},
  id=S.getAttribute('data-cliente'),C=P[id],$=function(s,r){return(r||d).querySelector(s)},$$=function(s,r){return[].slice.call((r||d).querySelectorAll(s))},
  sis=!!$('.bar .abre-menu'),main=$('main'),velho=sis?$('.bar'):($('header.top')||$$('body>header').filter(function(h){return h.querySelector('img[alt*="xar" i],svg')})[0]),
  bt=!velho?null:sis?$('.bar .abre-menu'):($('.tix',velho)||$$('a,button',velho).filter(function(e){return/^\s*[☰≡]?\s*Índice\s*$/.test(e.textContent)})[0]||null),casa=sis?$('.v'):($('#home')||$('main>section'));
