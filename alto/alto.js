@@ -26,7 +26,8 @@ var css=d.createElement('style');css.textContent=
 '.xa .c{position:absolute;bottom:var(--xg);width:var(--cw);height:auto;left:auto;right:calc(var(--xl) + var(--xi,60px) + clamp(40px,3.6vw,64px));margin:0;max-width:none;visibility:visible}.xa .h,.xa .c{will-change:transform}'+
 '.xa .i{position:absolute;right:var(--xl);bottom:var(--xg);line-height:.74;white-space:nowrap}.xa .i:after{content:"";position:absolute;inset:-20px -14px}'+
 '.xa-pe{display:none}'+
-'@media(max-width:899px){.xa:after{content:"";position:absolute;left:0;right:0;top:100%;height:26px;background:linear-gradient(#fff,rgba(255,255,255,0));pointer-events:none;opacity:var(--xv,0)}}'+
+'@media(min-width:900px){:root{--xb:calc(var(--xw)*.602);--xg:calc(var(--xw)*.2 - 1px)}}'+
+'.xa:after{content:"";position:absolute;left:0;right:0;top:100%;height:26px;background:linear-gradient(#fff,rgba(255,255,255,0));pointer-events:none;opacity:var(--xv,0)}'+
 '@media(max-width:899px){:root{--xg:calc((var(--xb) - var(--xw)*.2077)/2)}.xa .i{display:none}.xa .c{right:var(--xl)}'+
 (id==='benjamin'?'.mos{gap:0!important}.mos img.mwm{top:50%!important;bottom:auto!important;transform:translateY(-50%)!important}':'')+
 '.xa-pe{display:block;position:fixed;left:0;right:0;bottom:0;z-index:'+(sis?60:19)+';background:#fff;text-align:center;height:calc(54px + env(safe-area-inset-bottom));padding:18px 0 0;visibility:hidden}'+
@@ -44,6 +45,8 @@ main.parentNode.insertBefore(H,main);
 var B=d.createElement('button');B.className='xa-pe';B.type='button';B.textContent='Índice';d.body.appendChild(B);
 var I=$('.i',H);
 I.onclick=B.onclick=function(){bt&&bt.click()};
+/* o logo do cliente no alto também volta ao início */
+(function(c){c.style.cursor='pointer';c.setAttribute('role','link');c.tabIndex=0;c.alt=C.n+', início';c.onclick=function(){if(+(c.style.opacity||1)>.5)$('.h',H).click()};c.onkeydown=function(e){if(e.key==='Enter')c.onclick()}})($('.c',H));
 function indice(){R.classList.toggle('xa-sem',!bt||(id==='7200'&&!!casa.offsetWidth&&getComputedStyle(bt).display==='none'))}
 if(sis){var lb=function(){var a=bt.getAttribute('aria-expanded')==='true';I.textContent=B.textContent=a?'Fechar':'Índice';R.classList.toggle('xa-ab',a)};new MutationObserver(lb).observe(bt,{attributes:true,attributeFilter:['aria-expanded']});lb();
  addEventListener('keydown',function(e){if(e.key==='Escape'&&bt.getAttribute('aria-expanded')==='true')bt.click()})}
