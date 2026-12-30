@@ -33,6 +33,8 @@ var css=d.createElement('style');css.textContent=
 '.xa-pe{display:block;position:fixed;left:0;right:0;bottom:0;z-index:'+(sis?60:19)+';background:#fff;text-align:center;height:calc(54px + env(safe-area-inset-bottom));padding:18px 0 0;visibility:hidden}'+
 '.xa-on .xa-pe,.xa-ab .xa-pe{visibility:visible}body{padding-bottom:calc(54px + env(safe-area-inset-bottom))}'+'.menu{padding-bottom:84px!important}}'+(sis?'.menu{z-index:55!important}':'')+
 '.xa a:focus-visible,.xa button:focus-visible{outline:2px solid #111;outline-offset:6px}.xa-pe:focus-visible{outline:2px solid #111;outline-offset:-8px}'+
+/* na capa o xarão fica sozinho; o Índice entra quando a pessoa desce */
+'html:not(.xa-on):not(.xa-ab) .xa .i{visibility:hidden}'+
 '.xa-sem .xa .i,.xa-sem .xa-pe{display:none!important}'+(sis?'':'.xa-sem body{padding-bottom:0!important}')+
 '.xa-abrindo .xa,.xa-abrindo .xa-pe{visibility:hidden!important}.xa-abrindo .xa *{visibility:hidden!important}'+
 '@media print{.xa,.xa-pe{display:none!important}}';
